@@ -1,0 +1,33 @@
+donor_id,cell_type,n_cells,AP1S1,AP1S2,share_AP1S2
+H18.30.002,astrocyte,5479,145.0,4358.0,0.9677992449478126
+H18.30.002,central nervous system macrophage,60,2.0,69.0,0.971830985915493
+H18.30.002,committed oligodendrocyte precursor,357,6.0,87.0,0.9354838709677419
+H18.30.002,endothelial cell,122,9.0,61.0,0.8714285714285714
+H18.30.002,ependymal cell,181,4.0,104.0,0.9629629629629629
+H18.30.002,fibroblast,133,4.0,6.0,
+H18.30.002,microglial cell,2248,41.0,556.0,0.931323283082077
+H18.30.002,oligodendrocyte,7567,356.0,7478.0,0.9545570589737044
+H18.30.002,oligodendrocyte precursor cell,4717,377.0,1154.0,0.7537557152188112
+H18.30.002,pericyte,55,2.0,7.0,
+H18.30.002,vascular associated smooth muscle cell,20,1.0,4.0,
+H19.30.001,astrocyte,333,9.0,126.0,0.9333333333333333
+H19.30.001,central nervous system macrophage,6,0.0,3.0,
+H19.30.001,committed oligodendrocyte precursor,42,0.0,7.0,
+H19.30.001,endothelial cell,11,0.0,4.0,
+H19.30.001,fibroblast,52,1.0,2.0,
+H19.30.001,microglial cell,492,21.0,26.0,0.5531914893617021
+H19.30.001,oligodendrocyte,3004,123.0,622.0,0.8348993288590604
+H19.30.001,oligodendrocyte precursor cell,729,34.0,53.0,0.6091954022988506
+H19.30.001,pericyte,8,0.0,1.0,
+H19.30.001,vascular associated smooth muscle cell,2,0.0,0.0,
+H19.30.002,astrocyte,518,12.0,130.0,0.9154929577464789
+H19.30.002,central nervous system macrophage,8,0.0,0.0,
+H19.30.002,committed oligodendrocyte precursor,23,2.0,4.0,
+H19.30.002,endothelial cell,9,0.0,1.0,
+H19.30.002,ependymal cell,9,2.0,3.0,
+H19.30.002,fibroblast,15,0.0,2.0,
+H19.30.002,microglial cell,318,7.0,21.0,0.75
+H19.30.002,oligodendrocyte,2111,90.0,437.0,0.8292220113851992
+H19.30.002,oligodendrocyte precursor cell,305,19.0,32.0,0.6274509803921569
+H19.30.002,pericyte,8,0.0,0.0,
+H19.30.002,vascular associated smooth muscle cell,3,0.0,0.0,

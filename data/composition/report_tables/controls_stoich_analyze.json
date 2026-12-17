@@ -1,0 +1,25 @@
+{
+ "C1_planted_deltas": {
+  "expected": {
+   "d1": 2.0,
+   "d2": 0.0,
+   "d3": -4.0
+  },
+  "got": {
+   "d1": 2.0,
+   "d2": 0.0,
+   "d3": -4.0
+  },
+  "pass": true
+ },
+ "C2_zero_case": {
+  "note": "donor d2 has an exactly zero delta",
+  "got": 0.0,
+  "pass": true
+ },
+ "C3_nan_donor_dropped": {
+  "n_pairs": 0,
+  "expected": 0,
+  "pass": true
+ }
+}

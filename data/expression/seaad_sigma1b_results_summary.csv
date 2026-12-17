@@ -1,0 +1,91 @@
+block,metric,group,n_donors,statistic,value,source_file
+OUTPUT1_aged_normal_vs_dementia,sigma1b_share,normal_aged,42.0,median,0.900715296734405,output1_normal_vs_dementia.csv
+OUTPUT1_aged_normal_vs_dementia,sigma1b_share,normal_aged,42.0,q25,0.8824117979727673,output1_normal_vs_dementia.csv
+OUTPUT1_aged_normal_vs_dementia,sigma1b_share,normal_aged,42.0,q75,0.9243821658775884,output1_normal_vs_dementia.csv
+OUTPUT1_aged_normal_vs_dementia,sigma1b_share,dementia,40.0,median,0.9141028874038584,output1_normal_vs_dementia.csv
+OUTPUT1_aged_normal_vs_dementia,sigma1b_share,dementia,40.0,q25,0.8814639830508474,output1_normal_vs_dementia.csv
+OUTPUT1_aged_normal_vs_dementia,sigma1b_share,dementia,40.0,q75,0.9235188524071614,output1_normal_vs_dementia.csv
+OUTPUT1_aged_normal_vs_dementia,sigma1b_share,normal_minus_dementia,82.0,hodges_lehmann_shift,-0.0049855335557923,output1_normal_vs_dementia.csv
+OUTPUT1_aged_normal_vs_dementia,sigma1b_share,both,82.0,mannwhitney_U,776.0,output1_normal_vs_dementia.csv
+OUTPUT1_aged_normal_vs_dementia,sigma1b_share,both,82.0,p_two_sided,0.5558108999981344,output1_normal_vs_dementia.csv
+OUTPUT1_aged_normal_vs_dementia,sigma1b_share,both,82.0,p_bonferroni_4tests,1.0,output1_normal_vs_dementia.csv
+OUTPUT1_aged_normal_vs_dementia,sigma1b_share,both,82.0,rank_biserial,-0.0761904761904761,output1_normal_vs_dementia.csv
+OUTPUT1_aged_normal_vs_dementia,FTH1_cpm,normal_aged,42.0,median,687.9717166313762,output1_normal_vs_dementia.csv
+OUTPUT1_aged_normal_vs_dementia,FTH1_cpm,normal_aged,42.0,q25,514.6614977681718,output1_normal_vs_dementia.csv
+OUTPUT1_aged_normal_vs_dementia,FTH1_cpm,normal_aged,42.0,q75,1023.0111227460704,output1_normal_vs_dementia.csv
+OUTPUT1_aged_normal_vs_dementia,FTH1_cpm,dementia,40.0,median,636.6729103142316,output1_normal_vs_dementia.csv
+OUTPUT1_aged_normal_vs_dementia,FTH1_cpm,dementia,40.0,q25,469.1107726944368,output1_normal_vs_dementia.csv
+OUTPUT1_aged_normal_vs_dementia,FTH1_cpm,dementia,40.0,q75,833.422960470801,output1_normal_vs_dementia.csv
+OUTPUT1_aged_normal_vs_dementia,FTH1_cpm,normal_minus_dementia,82.0,hodges_lehmann_shift,98.214608326912,output1_normal_vs_dementia.csv
+OUTPUT1_aged_normal_vs_dementia,FTH1_cpm,both,82.0,mannwhitney_U,1007.0,output1_normal_vs_dementia.csv
+OUTPUT1_aged_normal_vs_dementia,FTH1_cpm,both,82.0,p_two_sided,0.1224472268927791,output1_normal_vs_dementia.csv
+OUTPUT1_aged_normal_vs_dementia,FTH1_cpm,both,82.0,p_bonferroni_4tests,0.4897889075711165,output1_normal_vs_dementia.csv
+OUTPUT1_aged_normal_vs_dementia,FTH1_cpm,both,82.0,rank_biserial,0.1988095238095237,output1_normal_vs_dementia.csv
+OUTPUT1_aged_normal_vs_dementia,NCOA4_cpm,normal_aged,42.0,median,21.2521597531278,output1_normal_vs_dementia.csv
+OUTPUT1_aged_normal_vs_dementia,NCOA4_cpm,normal_aged,42.0,q25,19.001212816049037,output1_normal_vs_dementia.csv
+OUTPUT1_aged_normal_vs_dementia,NCOA4_cpm,normal_aged,42.0,q75,24.32523955361376,output1_normal_vs_dementia.csv
+OUTPUT1_aged_normal_vs_dementia,NCOA4_cpm,dementia,40.0,median,23.5955356845588,output1_normal_vs_dementia.csv
+OUTPUT1_aged_normal_vs_dementia,NCOA4_cpm,dementia,40.0,q25,21.806347419910416,output1_normal_vs_dementia.csv
+OUTPUT1_aged_normal_vs_dementia,NCOA4_cpm,dementia,40.0,q75,26.281308545949585,output1_normal_vs_dementia.csv
+OUTPUT1_aged_normal_vs_dementia,NCOA4_cpm,normal_minus_dementia,82.0,hodges_lehmann_shift,-2.3900775064971764,output1_normal_vs_dementia.csv
+OUTPUT1_aged_normal_vs_dementia,NCOA4_cpm,both,82.0,mannwhitney_U,543.0,output1_normal_vs_dementia.csv
+OUTPUT1_aged_normal_vs_dementia,NCOA4_cpm,both,82.0,p_two_sided,0.0059492907843335,output1_normal_vs_dementia.csv
+OUTPUT1_aged_normal_vs_dementia,NCOA4_cpm,both,82.0,p_bonferroni_4tests,0.0237971631373343,output1_normal_vs_dementia.csv
+OUTPUT1_aged_normal_vs_dementia,NCOA4_cpm,both,82.0,rank_biserial,-0.3535714285714285,output1_normal_vs_dementia.csv
+OUTPUT1_aged_normal_vs_dementia,WIPI2_cpm,normal_aged,42.0,median,41.48514625068175,output1_normal_vs_dementia.csv
+OUTPUT1_aged_normal_vs_dementia,WIPI2_cpm,normal_aged,42.0,q25,38.201326838914376,output1_normal_vs_dementia.csv
+OUTPUT1_aged_normal_vs_dementia,WIPI2_cpm,normal_aged,42.0,q75,43.22521331497824,output1_normal_vs_dementia.csv
+OUTPUT1_aged_normal_vs_dementia,WIPI2_cpm,dementia,40.0,median,42.00129980291375,output1_normal_vs_dementia.csv
+OUTPUT1_aged_normal_vs_dementia,WIPI2_cpm,dementia,40.0,q25,38.713946178773895,output1_normal_vs_dementia.csv
+OUTPUT1_aged_normal_vs_dementia,WIPI2_cpm,dementia,40.0,q75,44.482140096199096,output1_normal_vs_dementia.csv
+OUTPUT1_aged_normal_vs_dementia,WIPI2_cpm,normal_minus_dementia,82.0,hodges_lehmann_shift,-0.8884701339809489,output1_normal_vs_dementia.csv
+OUTPUT1_aged_normal_vs_dementia,WIPI2_cpm,both,82.0,mannwhitney_U,719.0,output1_normal_vs_dementia.csv
+OUTPUT1_aged_normal_vs_dementia,WIPI2_cpm,both,82.0,p_two_sided,0.2636305660174337,output1_normal_vs_dementia.csv
+OUTPUT1_aged_normal_vs_dementia,WIPI2_cpm,both,82.0,p_bonferroni_4tests,1.0,output1_normal_vs_dementia.csv
+OUTPUT1_aged_normal_vs_dementia,WIPI2_cpm,both,82.0,rank_biserial,-0.1440476190476191,output1_normal_vs_dementia.csv
+OUTPUT2_aged_brain_stability,sigma1b_share,normal_aged_80plus,39.0,median_share,0.8948751642575559,output2_aged_stability.csv
+OUTPUT2_aged_brain_stability,sigma1b_share,normal_aged_80plus,39.0,q25,0.8787405299503125,output2_aged_stability.csv
+OUTPUT2_aged_brain_stability,sigma1b_share,normal_aged_80plus,39.0,q75,0.9182763832148676,output2_aged_stability.csv
+OUTPUT2_aged_brain_stability,sigma1b_share,normal_aged_80plus,39.0,min,0.7633674630261661,output2_aged_stability.csv
+OUTPUT2_aged_brain_stability,sigma1b_share,normal_aged_80plus,39.0,max,0.9506310319227914,output2_aged_stability.csv
+OUTPUT2_aged_brain_stability,sigma1b_share,normal_aged_80plus,39.0,frac_donors_inside_ref_IQR,0.4615384615384615,output2_aged_stability.csv
+OUTPUT2_aged_brain_stability,sigma1b_share,normal_aged_80plus,39.0,frac_donors_above_ref_q75,0.0256410256410256,output2_aged_stability.csv
+OUTPUT2_aged_brain_stability,sigma1b_share,normal_aged_80plus,39.0,frac_donors_below_ref_q25,0.5128205128205128,output2_aged_stability.csv
+OUTPUT2_aged_brain_stability,sigma1b_share,normal_aged_80plus,39.0,wilcoxon_vs_ref_median_p,5.268517270451412e-06,output2_aged_stability.csv
+OUTPUT2_aged_brain_stability,sigma1b_share,reference_human_nucleus,658.0,ref_median,0.9217,fig2_modality.csv (value as supplied in task spec; file NOT present in this container)
+OUTPUT2_aged_brain_stability,sigma1b_share,reference_human_nucleus,658.0,ref_q25,0.8965,fig2_modality.csv (value as supplied in task spec; file NOT present in this container)
+OUTPUT2_aged_brain_stability,sigma1b_share,reference_human_nucleus,658.0,ref_q75,0.9405,fig2_modality.csv (value as supplied in task spec; file NOT present in this container)
+OUTPUT2_aged_brain_stability,sigma1b_share,normal_aged_80plus,39.0,median_position_vs_ref_IQR,below,output2_aged_stability.csv
+SECONDARY_age_trend_exact_age_normals,sigma1b_share,70-89 restricted,19.0,ols_slope_per_year,-0.0036818001552588,secondary_age_trend.csv
+SECONDARY_age_trend_exact_age_normals,sigma1b_share,70-89 restricted,19.0,ols_stderr,0.0018638684677298,secondary_age_trend.csv
+SECONDARY_age_trend_exact_age_normals,sigma1b_share,70-89 restricted,19.0,ols_p,0.0646935699590375,secondary_age_trend.csv
+SECONDARY_age_trend_exact_age_normals,sigma1b_share,70-89 restricted,19.0,ols_r2,0.1866816219813566,secondary_age_trend.csv
+SECONDARY_age_trend_exact_age_normals,sigma1b_share,70-89 restricted,19.0,spearman_rho,-0.4713702126229848,secondary_age_trend.csv
+SECONDARY_age_trend_exact_age_normals,sigma1b_share,70-89 restricted,19.0,spearman_p,0.0416216303228151,secondary_age_trend.csv
+SECONDARY_age_trend_exact_age_normals,sigma1b_share,29-89 full range,22.0,ols_slope_per_year,0.0003333915105152,secondary_age_trend.csv
+SECONDARY_age_trend_exact_age_normals,sigma1b_share,29-89 full range,22.0,ols_stderr,0.000510073202849,secondary_age_trend.csv
+SECONDARY_age_trend_exact_age_normals,sigma1b_share,29-89 full range,22.0,ols_p,0.5208045081773209,secondary_age_trend.csv
+SECONDARY_age_trend_exact_age_normals,sigma1b_share,29-89 full range,22.0,ols_r2,0.0209138962066127,secondary_age_trend.csv
+SECONDARY_age_trend_exact_age_normals,sigma1b_share,29-89 full range,22.0,spearman_rho,-0.1851649550547002,secondary_age_trend.csv
+SECONDARY_age_trend_exact_age_normals,sigma1b_share,29-89 full range,22.0,spearman_p,0.4093862133927014,secondary_age_trend.csv
+SECONDARY_binary_split_underpowered,sigma1b_share,normal_70_79_exact,3.0,median,0.9296833064949008,secondary_binary_split.csv
+SECONDARY_binary_split_underpowered,sigma1b_share,normal_80plus,39.0,median,0.8948751642575559,secondary_binary_split.csv
+SECONDARY_binary_split_underpowered,sigma1b_share,both,42.0,mannwhitney_U,102.0,secondary_binary_split.csv
+SECONDARY_binary_split_underpowered,sigma1b_share,both,42.0,p_two_sided,0.0303135888501742,secondary_binary_split.csv
+MOUSE_TMS_whole_cell_separate,sigma1b_share,TMS_oligodendrocyte,7.0,median_share,0.0670114046893815,mouse_tms_age_trend.csv
+MOUSE_TMS_whole_cell_separate,sigma1b_share,TMS_oligodendrocyte,7.0,spearman_rho,-0.1157275124715689,mouse_tms_age_trend.csv
+MOUSE_TMS_whole_cell_separate,sigma1b_share,TMS_oligodendrocyte,7.0,spearman_p,0.8048478404268485,mouse_tms_age_trend.csv
+MOUSE_TMS_whole_cell_separate,sigma1b_share,TMS_oligodendrocyte,7.0,ols_slope_per_month,-0.0011838990090985,mouse_tms_age_trend.csv
+MOUSE_TMS_whole_cell_separate,sigma1b_share,TMS_oligodendrocyte,7.0,ols_p,0.573979931842266,mouse_tms_age_trend.csv
+MOUSE_TMS_whole_cell_separate,sigma1b_share,TMS_oligodendrocyte,7.0,age_months_min,3.0,mouse_tms_age_trend.csv
+MOUSE_TMS_whole_cell_separate,sigma1b_share,TMS_oligodendrocyte,7.0,age_months_max,20.0,mouse_tms_age_trend.csv
+COHORT,count,SEA-AD 10x 3' v3 nucleus,,donors_in_census_SEAAD_primary_ODC,89,seaad_odc_donor_manifest.csv / verify_obs.py
+COHORT,count,SEA-AD 10x 3' v3 nucleus,,oligodendrocyte_nuclei,231258,seaad_odc_donor_manifest.csv / verify_obs.py
+COHORT,count,SEA-AD 10x 3' v3 nucleus,,OPC_nuclei,55485,seaad_odc_donor_manifest.csv / verify_obs.py
+COHORT,count,SEA-AD 10x 3' v3 nucleus,,astrocyte_nuclei,0,seaad_odc_donor_manifest.csv / verify_obs.py
+COHORT,count,SEA-AD 10x 3' v3 nucleus,,donors_passing_100_nuclei,85,seaad_odc_donor_manifest.csv / verify_obs.py
+COHORT,count,SEA-AD 10x 3' v3 nucleus,,aged_normal_n,42,seaad_odc_donor_manifest.csv / verify_obs.py
+COHORT,count,SEA-AD 10x 3' v3 nucleus,,dementia_n,40,seaad_odc_donor_manifest.csv / verify_obs.py
+COHORT,count,SEA-AD 10x 3' v3 nucleus,,normal_aged_80plus_n,39,seaad_odc_donor_manifest.csv / verify_obs.py
+COHORT,count,SEA-AD 10x 3' v3 nucleus,,exact_age_normal_70_89_n,19,seaad_odc_donor_manifest.csv / verify_obs.py
+COHORT,count,SEA-AD 10x 3' v3 nucleus,,censored_80plus_normal_excluded_from_trend,23,seaad_odc_donor_manifest.csv / verify_obs.py

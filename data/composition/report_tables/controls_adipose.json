@@ -1,0 +1,190 @@
+{
+ "C5_gene_completeness_human_adipocyte": {
+  "match_counts": {
+   "AP1S1": 1,
+   "AP1S2": 1,
+   "AP1B1": 1,
+   "AP1S3": 1
+  },
+  "pass": true
+ },
+ "C5b_family_human_adipocyte": {
+  "family_present": [
+   "AP1B1",
+   "AP1G1",
+   "AP1G2",
+   "AP1M1",
+   "AP1M2",
+   "AP1S1",
+   "AP1S2",
+   "AP1S3",
+   "AP2B1",
+   "AP2M1",
+   "AP2S1",
+   "AP3B1",
+   "AP3B2",
+   "AP3M1",
+   "AP3M2",
+   "AP3S1",
+   "AP3S2",
+   "AP4B1",
+   "AP4M1",
+   "AP4S1",
+   "AP5B1",
+   "AP5M1",
+   "AP5S1"
+  ],
+  "named": [
+   "AP1S1",
+   "AP1S2",
+   "AP1B1",
+   "AP1S3"
+  ]
+ },
+ "C6_roundtrip_human_adipocyte": {
+  "n_cells_checked": 400,
+  "max_abs_diff": 0.0,
+  "pass": true
+ },
+ "C5_gene_completeness_human_preadipocyte": {
+  "match_counts": {
+   "AP1S1": 1,
+   "AP1S2": 1,
+   "AP1B1": 1,
+   "AP1S3": 1
+  },
+  "pass": true
+ },
+ "C5b_family_human_preadipocyte": {
+  "family_present": [
+   "AP1B1",
+   "AP1G1",
+   "AP1G2",
+   "AP1M1",
+   "AP1M2",
+   "AP1S1",
+   "AP1S2",
+   "AP1S3",
+   "AP2B1",
+   "AP2M1",
+   "AP2S1",
+   "AP3B1",
+   "AP3B2",
+   "AP3M1",
+   "AP3M2",
+   "AP3S1",
+   "AP3S2",
+   "AP4B1",
+   "AP4M1",
+   "AP4S1",
+   "AP5B1",
+   "AP5M1",
+   "AP5S1"
+  ],
+  "named": [
+   "AP1S1",
+   "AP1S2",
+   "AP1B1",
+   "AP1S3"
+  ]
+ },
+ "C6_roundtrip_human_preadipocyte": {
+  "n_cells_checked": 400,
+  "max_abs_diff": 0.0,
+  "pass": true
+ },
+ "C5_gene_completeness_mouse_adipocyte": {
+  "match_counts": {
+   "Ap1s1": 1,
+   "Ap1s2": 1,
+   "Ap1b1": 1,
+   "Ap1s3": 1
+  },
+  "pass": true
+ },
+ "C5b_family_mouse_adipocyte": {
+  "family_present": [
+   "Ap1b1",
+   "Ap1g1",
+   "Ap1g2",
+   "Ap1m1",
+   "Ap1m2",
+   "Ap1s1",
+   "Ap1s2",
+   "Ap1s3",
+   "Ap2b1",
+   "Ap2m1",
+   "Ap2s1",
+   "Ap3b1",
+   "Ap3b2",
+   "Ap3m1",
+   "Ap3m2",
+   "Ap3s1",
+   "Ap3s2",
+   "Ap4b1",
+   "Ap4m1",
+   "Ap4s1",
+   "Ap5b1",
+   "Ap5m1",
+   "Ap5s1"
+  ],
+  "named": [
+   "Ap1s1",
+   "Ap1s2",
+   "Ap1b1",
+   "Ap1s3"
+  ]
+ },
+ "C6_roundtrip_mouse_adipocyte": {
+  "n_cells_checked": 400,
+  "max_abs_diff": 0.0,
+  "pass": true
+ },
+ "C5_gene_completeness_mouse_preadipocyte": {
+  "match_counts": {
+   "Ap1s1": 1,
+   "Ap1s2": 1,
+   "Ap1b1": 1,
+   "Ap1s3": 1
+  },
+  "pass": true
+ },
+ "C5b_family_mouse_preadipocyte": {
+  "family_present": [
+   "Ap1b1",
+   "Ap1g1",
+   "Ap1g2",
+   "Ap1m1",
+   "Ap1m2",
+   "Ap1s1",
+   "Ap1s2",
+   "Ap1s3",
+   "Ap2b1",
+   "Ap2m1",
+   "Ap2s1",
+   "Ap3b1",
+   "Ap3b2",
+   "Ap3m1",
+   "Ap3m2",
+   "Ap3s1",
+   "Ap3s2",
+   "Ap4b1",
+   "Ap4m1",
+   "Ap4s1",
+   "Ap5b1",
+   "Ap5m1",
+   "Ap5s1"
+  ],
+  "named": [
+   "Ap1s1",
+   "Ap1s2",
+   "Ap1b1",
+   "Ap1s3"
+  ]
+ },
+ "C6_roundtrip_mouse_preadipocyte": {
+  "n_cells_checked": 400,
+  "max_abs_diff": 0.0,
+  "pass": true
+ }
+}

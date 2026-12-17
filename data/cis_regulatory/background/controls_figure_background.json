@@ -1,0 +1,20 @@
+{
+ "C1_pct_median": {
+  "got": 50.0,
+  "expected": 50.0,
+  "pass": true
+ },
+ "C2_pct_zero_case": {
+  "got": 33.333333333333336,
+  "expected": 33.333333333333336,
+  "pass": true
+ },
+ "C3_sets_nonempty": {
+  "wide": 274,
+  "upstream": 131,
+  "pass": true
+ },
+ "C4_target_present": {
+  "pass": true
+ }
+}

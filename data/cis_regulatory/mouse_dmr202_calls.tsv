@@ -1,0 +1,35 @@
+ModelsTrack record shape check (mouse DMR_202/ODC, chrX block 163,800,000):
+  n_records: 20
+  first 3: [['', 'ODC_445402', '+', 'purple', 163807158, 1], ['', 'ODC_445403', '+', 'purple', 163807564, 3], ['', 'ODC_445404', '+', 'purple', 163807860, 1]]
+
+=== DMR_202/ODC ===
+  ODC_445421      mm10 X:163880787-163881206  -> 1 overlap
+       163880787-163881206  len=420  id=ODC_445421
+  element1_mouse  mm10 X:163885491-163886448  -> none
+  element2_mouse  mm10 X:163663402-163664215  -> none
+  ODC_320611      mm10 5:137051350-137051850  -> 1 overlap
+       137051352-137051836  len=485  id=ODC_320611
+=== DMR_202/OPC ===
+  ODC_445421      mm10 X:163880787-163881206  -> 1 overlap
+       163880787-163881206  len=420  id=OPC_753846
+  element1_mouse  mm10 X:163885491-163886448  -> 1 overlap
+       163885623-163886230  len=608  id=OPC_753849
+  element2_mouse  mm10 X:163663402-163664215  -> 1 overlap
+       163663631-163663881  len=251  id=OPC_753777
+  ODC_320611      mm10 5:137051350-137051850  -> 1 overlap
+       137051352-137051836  len=485  id=OPC_543181
+=== DMR_202/ASC ===
+  ODC_445421      mm10 X:163880787-163881206  -> 1 overlap
+       163880787-163881206  len=420  id=ASC_463069
+  element1_mouse  mm10 X:163885491-163886448  -> 1 overlap
+       163885623-163886230  len=608  id=ASC_463070
+  element2_mouse  mm10 X:163663402-163664215  -> 3 overlap
+       163663631-163663881  len=251  id=ASC_463039
+       163663977-163664111  len=135  id=ASC_463040
+       163664119-163664121  len=3  id=ASC_463041
+  ODC_320611      mm10 5:137051350-137051850  -> none
+=== DMR_202/MGC ===
+  ODC_445421      mm10 X:163880787-163881206  -> none
+  element1_mouse  mm10 X:163885491-163886448  -> none
+  element2_mouse  mm10 X:163663402-163664215  -> none
+  ODC_320611      mm10 5:137051350-137051850  -> none

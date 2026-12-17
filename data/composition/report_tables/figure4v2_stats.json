@@ -1,0 +1,140 @@
+{
+ "controls": {
+  "C1_lineage_map_completeness": {
+   "n_gabaergic_labels": 10,
+   "assigned_CGE": 4,
+   "assigned_MGE": 3,
+   "explicitly_excluded": 3,
+   "unaccounted": [],
+   "pass": true
+  },
+  "C2_planted_median": {
+   "expected": 0.4,
+   "got": 0.4,
+   "zero_case": 0.0,
+   "pass": true
+  },
+  "C3_mannwhitney_complete_separation": {
+   "U": 9.0,
+   "expected_U": 9.0,
+   "pass": true
+  },
+  "C4_rat_has_no_CGE_rows": {
+   "rat_CGE_rows": 0,
+   "expected": 0,
+   "pass": true
+  },
+  "C5_star_mapping": {
+   "expected": {
+    "0.0": "***",
+    "0.0005": "***",
+    "0.001": "**",
+    "0.009": "**",
+    "0.01": "*",
+    "0.049": "*",
+    "0.05": "n.s.",
+    "0.1": "n.s.",
+    "1.0": "n.s."
+   },
+   "got": {
+    "0.0": "***",
+    "0.0005": "***",
+    "0.001": "**",
+    "0.009": "**",
+    "0.01": "*",
+    "0.049": "*",
+    "0.05": "n.s.",
+    "0.1": "n.s.",
+    "1.0": "n.s."
+   },
+   "note": "includes the zero case and both sides of every boundary",
+   "pass": true
+  }
+ },
+ "stats": {
+  "human_CGE": {
+   "n_donor_subclass_values": 18,
+   "n_subclasses": 4,
+   "median": 0.9355096375445213,
+   "q1": 0.9003502526412495,
+   "q3": 0.9491847971706993,
+   "min": 0.8412249705535925,
+   "max": 0.9724371373307544
+  },
+  "human_MGE": {
+   "n_donor_subclass_values": 15,
+   "n_subclasses": 3,
+   "median": 0.4782608695652174,
+   "q1": 0.41175187153329973,
+   "q3": 0.5793610446570974,
+   "min": 0.3512851897184822,
+   "max": 0.714867617107943
+  },
+  "macaque_CGE": {
+   "n_donor_subclass_values": 12,
+   "n_subclasses": 4,
+   "median": 0.9147344982816206,
+   "q1": 0.8993404146268182,
+   "q3": 0.9311370070641494,
+   "min": 0.8091397849462365,
+   "max": 0.9575
+  },
+  "macaque_MGE": {
+   "n_donor_subclass_values": 9,
+   "n_subclasses": 3,
+   "median": 0.5699815837937385,
+   "q1": 0.4745762711864407,
+   "q3": 0.6422413793103449,
+   "min": 0.3780487804878049,
+   "max": 0.7576335877862596
+  },
+  "mouse_CGE": {
+   "n_donor_subclass_values": 6,
+   "n_subclasses": 3,
+   "median": 0.5953020134228189,
+   "q1": 0.5698364371749856,
+   "q3": 0.7934426229508196,
+   "min": 0.5263157894736842,
+   "max": 0.8731825525040388
+  },
+  "mouse_MGE": {
+   "n_donor_subclass_values": 4,
+   "n_subclasses": 2,
+   "median": 0.326934725848564,
+   "q1": 0.3024746600741656,
+   "q3": 0.3506888020595592,
+   "min": 0.2978986402966625,
+   "max": 0.3531468531468531
+  },
+  "human_subclass_level_test": {
+   "n_CGE_subclasses": 4,
+   "n_MGE_subclasses": 3,
+   "U": 12.0,
+   "one_sided_p": 0.02857142857142857,
+   "min_possible_p": 0.02857142857142857,
+   "complete_separation": true,
+   "symbol": "*",
+   "at_floor": true
+  },
+  "macaque_subclass_level_test": {
+   "n_CGE_subclasses": 4,
+   "n_MGE_subclasses": 3,
+   "U": 12.0,
+   "one_sided_p": 0.02857142857142857,
+   "min_possible_p": 0.02857142857142857,
+   "complete_separation": true,
+   "symbol": "*",
+   "at_floor": true
+  },
+  "mouse_subclass_level_test": {
+   "n_CGE_subclasses": 3,
+   "n_MGE_subclasses": 2,
+   "U": 6.0,
+   "one_sided_p": 0.1,
+   "min_possible_p": 0.1,
+   "complete_separation": true,
+   "symbol": "n.s.",
+   "at_floor": true
+  }
+ }
+}

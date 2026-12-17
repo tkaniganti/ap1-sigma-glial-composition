@@ -1,0 +1,5 @@
+region,role,interval_hg38_bed,interval_bp,alignment_columns,hg38_nongap,macaque_rheMac3_nongap,mouse_mm10_nongap,rat_rn6_nongap,macaque_first_in_block_chimera_nongap,chimera_inflation_bp,fa_md5
+AP1S2_promoter,promoter,chrX:15854704-15856705,2001,3815,2001,1882,1981,1972,1962,80,560464a68715666f439d77137b926187
+AP1S2_element1,human_active_element,chrX:15873294-15874360,1066,1436,1066,1062,772,755,1062,0,afd77f3af004cfdbb88ba16f5c068885
+AP1S2_ODC_445421,mouse_active_element,chrX:15886909-15887375,466,594,466,465,420,413,465,0,2d264dfe851452ba364a16f0bc40e9bb
+AP1S2_element2,distal_macroglial_element,chrX:16023955-16024956,1001,1470,1001,984,806,789,985,1,369e42b690fa3151fa056a0c165c5fd0

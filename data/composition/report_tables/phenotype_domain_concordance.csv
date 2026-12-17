@@ -1,0 +1,5 @@
+phenotype_domain,mgi_terms,assigned_cell_type,assignment_basis,human_share,n_human_donors,mouse_share,n_mouse_donors,gap_human_minus_mouse,concordance
+"Learning, response to novelty","MP:0012307, MP:0003107",vip gabaergic interneuron,literature judgement,0.8506,5,0.8656,2,-0.015,both
+Seizures,(none),pvalb gabaergic interneuron,literature judgement,0.5975,5,0.3009,2,0.2966,human_only
+Basal ganglia mineralization,(none),astrocyte,literature judgement,0.8729,10,0.5085,14,0.3644,human_only
+"Hydrocephalus, corpus callosum",(none),oligodendrocyte,literature judgement,0.8418,13,0.3369,14,0.5049,human_only

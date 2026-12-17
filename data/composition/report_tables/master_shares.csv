@@ -1,0 +1,921 @@
+species,dataset,region,unit,cell_type,class,n_cells,AP1S1,AP1S2,share_AP1S2
+human,Jorstad MTG,temporal cortex,H18.30.001,L2/3-6 intratelencephalic projecting glutamatergic neuron,L2/3-6 intratelencephalic projecting glutamatergic neuron,10371,3766.0,3794.0,0.5018518518518519
+human,Jorstad MTG,temporal cortex,H18.30.001,L5 extratelencephalic projecting glutamatergic cortical neuron,L5 extratelencephalic projecting glutamatergic cortical neuron,161,88.0,240.0,0.7317073170731707
+human,Jorstad MTG,temporal cortex,H18.30.001,L6b glutamatergic cortical neuron,L6b glutamatergic cortical neuron,660,349.0,129.0,0.2698744769874477
+human,Jorstad MTG,temporal cortex,H18.30.001,VIP GABAergic interneuron,VIP GABAergic interneuron,766,96.0,1148.0,0.9228295819935692
+human,Jorstad MTG,temporal cortex,H18.30.001,caudal ganglionic eminence derived interneuron,caudal ganglionic eminence derived interneuron,43,4.0,136.0,0.9714285714285714
+human,Jorstad MTG,temporal cortex,H18.30.001,corticothalamic-projecting glutamatergic cortical neuron,corticothalamic-projecting glutamatergic cortical neuron,574,191.0,67.0,0.2596899224806202
+human,Jorstad MTG,temporal cortex,H18.30.001,lamp5 GABAergic interneuron,lamp5 GABAergic interneuron,834,57.0,2011.0,0.9724371373307544
+human,Jorstad MTG,temporal cortex,H18.30.001,near-projecting glutamatergic cortical neuron,near-projecting glutamatergic cortical neuron,1034,206.0,161.0,0.438692098092643
+human,Jorstad MTG,temporal cortex,H18.30.001,pvalb GABAergic interneuron,pvalb GABAergic interneuron,2702,280.0,702.0,0.714867617107943
+human,Jorstad MTG,temporal cortex,H18.30.001,pvalb chandelier GABAergic interneuron,pvalb chandelier GABAergic interneuron,111,18.0,28.0,0.6086956521739131
+human,Jorstad MTG,temporal cortex,H18.30.001,sst GABAergic interneuron,sst GABAergic interneuron,2421,276.0,308.0,0.5273972602739726
+human,Jorstad MTG,temporal cortex,H18.30.002,L2/3-6 intratelencephalic projecting glutamatergic neuron,L2/3-6 intratelencephalic projecting glutamatergic neuron,18659,25189.0,7649.0,0.2329313600097448
+human,Jorstad MTG,temporal cortex,H18.30.002,L5 extratelencephalic projecting glutamatergic cortical neuron,L5 extratelencephalic projecting glutamatergic cortical neuron,77,131.0,115.0,0.4674796747967479
+human,Jorstad MTG,temporal cortex,H18.30.002,L6b glutamatergic cortical neuron,L6b glutamatergic cortical neuron,592,994.0,157.0,0.1364031277150304
+human,Jorstad MTG,temporal cortex,H18.30.002,VIP GABAergic interneuron,VIP GABAergic interneuron,1906,1162.0,6248.0,0.8431848852901485
+human,Jorstad MTG,temporal cortex,H18.30.002,astrocyte of the cerebral cortex,astrocyte,696,22.0,148.0,0.8705882352941177
+human,Jorstad MTG,temporal cortex,H18.30.002,caudal ganglionic eminence derived interneuron,caudal ganglionic eminence derived interneuron,134,65.0,967.0,0.937015503875969
+human,Jorstad MTG,temporal cortex,H18.30.002,corticothalamic-projecting glutamatergic cortical neuron,corticothalamic-projecting glutamatergic cortical neuron,525,387.0,47.0,0.108294930875576
+human,Jorstad MTG,temporal cortex,H18.30.002,lamp5 GABAergic interneuron,lamp5 GABAergic interneuron,1157,480.0,6120.0,0.9272727272727272
+human,Jorstad MTG,temporal cortex,H18.30.002,near-projecting glutamatergic cortical neuron,near-projecting glutamatergic cortical neuron,731,434.0,161.0,0.2705882352941176
+human,Jorstad MTG,temporal cortex,H18.30.002,oligodendrocyte,oligodendrocyte,1013,67.0,297.0,0.8159340659340659
+human,Jorstad MTG,temporal cortex,H18.30.002,oligodendrocyte precursor cell,OPC,344,31.0,39.0,0.5571428571428572
+human,Jorstad MTG,temporal cortex,H18.30.002,pvalb GABAergic interneuron,pvalb GABAergic interneuron,2393,1085.0,1145.0,0.5134529147982063
+human,Jorstad MTG,temporal cortex,H18.30.002,pvalb chandelier GABAergic interneuron,pvalb chandelier GABAergic interneuron,78,59.0,32.0,0.3516483516483517
+human,Jorstad MTG,temporal cortex,H18.30.002,sncg GABAergic interneuron,sncg GABAergic interneuron,327,102.0,850.0,0.8928571428571429
+human,Jorstad MTG,temporal cortex,H18.30.002,sst GABAergic interneuron,sst GABAergic interneuron,2989,991.0,595.0,0.3751576292559899
+human,Jorstad MTG,temporal cortex,H19.30.001,L2/3-6 intratelencephalic projecting glutamatergic neuron,L2/3-6 intratelencephalic projecting glutamatergic neuron,26388,24665.0,8521.0,0.2567649008618092
+human,Jorstad MTG,temporal cortex,H19.30.001,L5 extratelencephalic projecting glutamatergic cortical neuron,L5 extratelencephalic projecting glutamatergic cortical neuron,63,90.0,96.0,0.5161290322580645
+human,Jorstad MTG,temporal cortex,H19.30.001,L6b glutamatergic cortical neuron,L6b glutamatergic cortical neuron,855,874.0,174.0,0.166030534351145
+human,Jorstad MTG,temporal cortex,H19.30.001,VIP GABAergic interneuron,VIP GABAergic interneuron,4243,1348.0,7142.0,0.8412249705535925
+human,Jorstad MTG,temporal cortex,H19.30.001,astrocyte of the cerebral cortex,astrocyte,1181,57.0,270.0,0.8256880733944955
+human,Jorstad MTG,temporal cortex,H19.30.001,caudal ganglionic eminence derived interneuron,caudal ganglionic eminence derived interneuron,337,75.0,1471.0,0.9514877102199224
+human,Jorstad MTG,temporal cortex,H19.30.001,cerebral cortex endothelial cell,cerebral cortex endothelial cell,80,5.0,30.0,0.8571428571428571
+human,Jorstad MTG,temporal cortex,H19.30.001,corticothalamic-projecting glutamatergic cortical neuron,corticothalamic-projecting glutamatergic cortical neuron,862,530.0,110.0,0.171875
+human,Jorstad MTG,temporal cortex,H19.30.001,lamp5 GABAergic interneuron,lamp5 GABAergic interneuron,2077,386.0,6301.0,0.9422760580230296
+human,Jorstad MTG,temporal cortex,H19.30.001,microglial cell,microglial cell,681,13.0,39.0,0.75
+human,Jorstad MTG,temporal cortex,H19.30.001,near-projecting glutamatergic cortical neuron,near-projecting glutamatergic cortical neuron,749,315.0,151.0,0.3240343347639485
+human,Jorstad MTG,temporal cortex,H19.30.001,oligodendrocyte,oligodendrocyte,4136,142.0,812.0,0.8511530398322851
+human,Jorstad MTG,temporal cortex,H19.30.001,oligodendrocyte precursor cell,OPC,1215,54.0,113.0,0.6766467065868264
+human,Jorstad MTG,temporal cortex,H19.30.001,pvalb GABAergic interneuron,pvalb GABAergic interneuron,3397,850.0,1262.0,0.5975378787878788
+human,Jorstad MTG,temporal cortex,H19.30.001,pvalb chandelier GABAergic interneuron,pvalb chandelier GABAergic interneuron,289,113.0,88.0,0.4378109452736318
+human,Jorstad MTG,temporal cortex,H19.30.001,sncg GABAergic interneuron,sncg GABAergic interneuron,977,130.0,1634.0,0.9263038548752834
+human,Jorstad MTG,temporal cortex,H19.30.001,sst GABAergic interneuron,sst GABAergic interneuron,4416,926.0,698.0,0.4298029556650246
+human,Jorstad MTG,temporal cortex,H19.30.002,L2/3-6 intratelencephalic projecting glutamatergic neuron,L2/3-6 intratelencephalic projecting glutamatergic neuron,17181,21508.0,6382.0,0.2288275367515238
+human,Jorstad MTG,temporal cortex,H19.30.002,L5 extratelencephalic projecting glutamatergic cortical neuron,L5 extratelencephalic projecting glutamatergic cortical neuron,55,96.0,126.0,0.5675675675675675
+human,Jorstad MTG,temporal cortex,H19.30.002,L6b glutamatergic cortical neuron,L6b glutamatergic cortical neuron,742,829.0,184.0,0.1816386969397828
+human,Jorstad MTG,temporal cortex,H19.30.002,VIP GABAergic interneuron,VIP GABAergic interneuron,2109,1030.0,5864.0,0.8505947200464172
+human,Jorstad MTG,temporal cortex,H19.30.002,astrocyte of the cerebral cortex,astrocyte,880,30.0,169.0,0.8492462311557789
+human,Jorstad MTG,temporal cortex,H19.30.002,caudal ganglionic eminence derived interneuron,caudal ganglionic eminence derived interneuron,192,105.0,1486.0,0.9340037712130737
+human,Jorstad MTG,temporal cortex,H19.30.002,corticothalamic-projecting glutamatergic cortical neuron,corticothalamic-projecting glutamatergic cortical neuron,652,406.0,59.0,0.1268817204301075
+human,Jorstad MTG,temporal cortex,H19.30.002,lamp5 GABAergic interneuron,lamp5 GABAergic interneuron,1273,365.0,5774.0,0.940544062550904
+human,Jorstad MTG,temporal cortex,H19.30.002,microglial cell,microglial cell,325,6.0,20.0,0.7692307692307693
+human,Jorstad MTG,temporal cortex,H19.30.002,near-projecting glutamatergic cortical neuron,near-projecting glutamatergic cortical neuron,462,279.0,97.0,0.2579787234042553
+human,Jorstad MTG,temporal cortex,H19.30.002,oligodendrocyte,oligodendrocyte,2417,117.0,620.0,0.841248303934871
+human,Jorstad MTG,temporal cortex,H19.30.002,oligodendrocyte precursor cell,OPC,600,55.0,64.0,0.5378151260504201
+human,Jorstad MTG,temporal cortex,H19.30.002,pvalb GABAergic interneuron,pvalb GABAergic interneuron,1838,667.0,853.0,0.5611842105263158
+human,Jorstad MTG,temporal cortex,H19.30.002,pvalb chandelier GABAergic interneuron,pvalb chandelier GABAergic interneuron,176,77.0,50.0,0.3937007874015748
+human,Jorstad MTG,temporal cortex,H19.30.002,sncg GABAergic interneuron,sncg GABAergic interneuron,389,65.0,977.0,0.937619961612284
+human,Jorstad MTG,temporal cortex,H19.30.002,sst GABAergic interneuron,sst GABAergic interneuron,2168,530.0,287.0,0.3512851897184822
+human,Jorstad MTG,temporal cortex,H200.1023,L2/3-6 intratelencephalic projecting glutamatergic neuron,L2/3-6 intratelencephalic projecting glutamatergic neuron,3921,2117.0,1272.0,0.3753319563293006
+human,Jorstad MTG,temporal cortex,H200.1023,L5 extratelencephalic projecting glutamatergic cortical neuron,L5 extratelencephalic projecting glutamatergic cortical neuron,16,18.0,36.0,0.6666666666666666
+human,Jorstad MTG,temporal cortex,H200.1023,L6b glutamatergic cortical neuron,L6b glutamatergic cortical neuron,175,136.0,44.0,0.2444444444444444
+human,Jorstad MTG,temporal cortex,H200.1023,VIP GABAergic interneuron,VIP GABAergic interneuron,290,102.0,600.0,0.8547008547008547
+human,Jorstad MTG,temporal cortex,H200.1023,caudal ganglionic eminence derived interneuron,caudal ganglionic eminence derived interneuron,4,1.0,28.0,0.9655172413793104
+human,Jorstad MTG,temporal cortex,H200.1023,corticothalamic-projecting glutamatergic cortical neuron,corticothalamic-projecting glutamatergic cortical neuron,154,70.0,9.0,0.1139240506329113
+human,Jorstad MTG,temporal cortex,H200.1023,lamp5 GABAergic interneuron,lamp5 GABAergic interneuron,238,33.0,851.0,0.9626696832579186
+human,Jorstad MTG,temporal cortex,H200.1023,near-projecting glutamatergic cortical neuron,near-projecting glutamatergic cortical neuron,194,40.0,27.0,0.4029850746268656
+human,Jorstad MTG,temporal cortex,H200.1023,pvalb GABAergic interneuron,pvalb GABAergic interneuron,688,152.0,276.0,0.6448598130841121
+human,Jorstad MTG,temporal cortex,H200.1023,pvalb chandelier GABAergic interneuron,pvalb chandelier GABAergic interneuron,42,12.0,11.0,0.4782608695652174
+human,Jorstad MTG,temporal cortex,H200.1023,sst GABAergic interneuron,sst GABAergic interneuron,793,165.0,127.0,0.4349315068493151
+macaque,Jorstad MTG,temporal cortex,Q19.26.010,L2/3-6 intratelencephalic projecting glutamatergic neuron,L2/3-6 intratelencephalic projecting glutamatergic neuron,16341,3921.0,4437.0,0.5308686288585787
+macaque,Jorstad MTG,temporal cortex,Q19.26.010,L5 extratelencephalic projecting glutamatergic cortical neuron,L5 extratelencephalic projecting glutamatergic cortical neuron,23,10.0,21.0,0.6774193548387096
+macaque,Jorstad MTG,temporal cortex,Q19.26.010,L6b glutamatergic cortical neuron,L6b glutamatergic cortical neuron,694,238.0,158.0,0.398989898989899
+macaque,Jorstad MTG,temporal cortex,Q19.26.010,VIP GABAergic interneuron,VIP GABAergic interneuron,2335,231.0,2862.0,0.9253152279340446
+macaque,Jorstad MTG,temporal cortex,Q19.26.010,astrocyte of the cerebral cortex,astrocyte,199,3.0,66.0,0.9565217391304348
+macaque,Jorstad MTG,temporal cortex,Q19.26.010,caudal ganglionic eminence derived interneuron,caudal ganglionic eminence derived interneuron,217,25.0,228.0,0.9011857707509882
+macaque,Jorstad MTG,temporal cortex,Q19.26.010,corticothalamic-projecting glutamatergic cortical neuron,corticothalamic-projecting glutamatergic cortical neuron,867,215.0,148.0,0.4077134986225895
+macaque,Jorstad MTG,temporal cortex,Q19.26.010,lamp5 GABAergic interneuron,lamp5 GABAergic interneuron,1321,111.0,2263.0,0.9532434709351306
+macaque,Jorstad MTG,temporal cortex,Q19.26.010,microglial cell,microglial cell,192,8.0,32.0,0.8
+macaque,Jorstad MTG,temporal cortex,Q19.26.010,near-projecting glutamatergic cortical neuron,near-projecting glutamatergic cortical neuron,534,59.0,106.0,0.6424242424242425
+macaque,Jorstad MTG,temporal cortex,Q19.26.010,oligodendrocyte,oligodendrocyte,4057,98.0,858.0,0.897489539748954
+macaque,Jorstad MTG,temporal cortex,Q19.26.010,oligodendrocyte precursor cell,OPC,607,14.0,43.0,0.7543859649122807
+macaque,Jorstad MTG,temporal cortex,Q19.26.010,pvalb GABAergic interneuron,pvalb GABAergic interneuron,1462,143.0,396.0,0.7346938775510204
+macaque,Jorstad MTG,temporal cortex,Q19.26.010,pvalb chandelier GABAergic interneuron,pvalb chandelier GABAergic interneuron,265,31.0,28.0,0.4745762711864407
+macaque,Jorstad MTG,temporal cortex,Q19.26.010,sncg GABAergic interneuron,sncg GABAergic interneuron,400,25.0,258.0,0.911660777385159
+macaque,Jorstad MTG,temporal cortex,Q19.26.010,sst GABAergic interneuron,sst GABAergic interneuron,2674,249.0,447.0,0.6422413793103449
+macaque,Jorstad MTG,temporal cortex,Q19.26.011,L2/3-6 intratelencephalic projecting glutamatergic neuron,L2/3-6 intratelencephalic projecting glutamatergic neuron,12477,3585.0,4149.0,0.5364623739332817
+macaque,Jorstad MTG,temporal cortex,Q19.26.011,L5 extratelencephalic projecting glutamatergic cortical neuron,L5 extratelencephalic projecting glutamatergic cortical neuron,35,7.0,41.0,0.8541666666666666
+macaque,Jorstad MTG,temporal cortex,Q19.26.011,L6b glutamatergic cortical neuron,L6b glutamatergic cortical neuron,723,242.0,161.0,0.3995037220843672
+macaque,Jorstad MTG,temporal cortex,Q19.26.011,VIP GABAergic interneuron,VIP GABAergic interneuron,2584,171.0,3156.0,0.9486023444544636
+macaque,Jorstad MTG,temporal cortex,Q19.26.011,astrocyte of the cerebral cortex,astrocyte,599,13.0,209.0,0.9414414414414416
+macaque,Jorstad MTG,temporal cortex,Q19.26.011,caudal ganglionic eminence derived interneuron,caudal ganglionic eminence derived interneuron,314,32.0,372.0,0.9207920792079208
+macaque,Jorstad MTG,temporal cortex,Q19.26.011,corticothalamic-projecting glutamatergic cortical neuron,corticothalamic-projecting glutamatergic cortical neuron,535,85.0,110.0,0.5641025641025641
+macaque,Jorstad MTG,temporal cortex,Q19.26.011,lamp5 GABAergic interneuron,lamp5 GABAergic interneuron,1735,136.0,3064.0,0.9575
+macaque,Jorstad MTG,temporal cortex,Q19.26.011,microglial cell,microglial cell,389,7.0,93.0,0.93
+macaque,Jorstad MTG,temporal cortex,Q19.26.011,near-projecting glutamatergic cortical neuron,near-projecting glutamatergic cortical neuron,296,30.0,52.0,0.6341463414634146
+macaque,Jorstad MTG,temporal cortex,Q19.26.011,oligodendrocyte,oligodendrocyte,1889,60.0,394.0,0.8678414096916299
+macaque,Jorstad MTG,temporal cortex,Q19.26.011,oligodendrocyte precursor cell,OPC,1129,39.0,77.0,0.6637931034482759
+macaque,Jorstad MTG,temporal cortex,Q19.26.011,pvalb GABAergic interneuron,pvalb GABAergic interneuron,1399,127.0,397.0,0.7576335877862596
+macaque,Jorstad MTG,temporal cortex,Q19.26.011,pvalb chandelier GABAergic interneuron,pvalb chandelier GABAergic interneuron,218,35.0,27.0,0.4354838709677419
+macaque,Jorstad MTG,temporal cortex,Q19.26.011,sncg GABAergic interneuron,sncg GABAergic interneuron,546,41.0,372.0,0.900726392251816
+macaque,Jorstad MTG,temporal cortex,Q19.26.011,sst GABAergic interneuron,sst GABAergic interneuron,2500,278.0,397.0,0.5881481481481482
+macaque,Jorstad MTG,temporal cortex,Q19.26.015,L2/3-6 intratelencephalic projecting glutamatergic neuron,L2/3-6 intratelencephalic projecting glutamatergic neuron,12239,4573.0,2978.0,0.3943848496887829
+macaque,Jorstad MTG,temporal cortex,Q19.26.015,L5 extratelencephalic projecting glutamatergic cortical neuron,L5 extratelencephalic projecting glutamatergic cortical neuron,31,15.0,24.0,0.6153846153846154
+macaque,Jorstad MTG,temporal cortex,Q19.26.015,L6b glutamatergic cortical neuron,L6b glutamatergic cortical neuron,858,551.0,177.0,0.2431318681318681
+macaque,Jorstad MTG,temporal cortex,Q19.26.015,VIP GABAergic interneuron,VIP GABAergic interneuron,2596,359.0,3066.0,0.8951824817518248
+macaque,Jorstad MTG,temporal cortex,Q19.26.015,astrocyte of the cerebral cortex,astrocyte,40,3.0,17.0,0.85
+macaque,Jorstad MTG,temporal cortex,Q19.26.015,caudal ganglionic eminence derived interneuron,caudal ganglionic eminence derived interneuron,258,35.0,220.0,0.8627450980392157
+macaque,Jorstad MTG,temporal cortex,Q19.26.015,corticothalamic-projecting glutamatergic cortical neuron,corticothalamic-projecting glutamatergic cortical neuron,707,247.0,123.0,0.3324324324324324
+macaque,Jorstad MTG,temporal cortex,Q19.26.015,lamp5 GABAergic interneuron,lamp5 GABAergic interneuron,1737,234.0,2613.0,0.9178082191780822
+macaque,Jorstad MTG,temporal cortex,Q19.26.015,microglial cell,microglial cell,361,5.0,46.0,0.9019607843137256
+macaque,Jorstad MTG,temporal cortex,Q19.26.015,near-projecting glutamatergic cortical neuron,near-projecting glutamatergic cortical neuron,610,114.0,134.0,0.5403225806451613
+macaque,Jorstad MTG,temporal cortex,Q19.26.015,oligodendrocyte,oligodendrocyte,3499,124.0,733.0,0.8553092182030338
+macaque,Jorstad MTG,temporal cortex,Q19.26.015,oligodendrocyte precursor cell,OPC,351,15.0,24.0,0.6153846153846154
+macaque,Jorstad MTG,temporal cortex,Q19.26.015,pvalb GABAergic interneuron,pvalb GABAergic interneuron,1830,315.0,409.0,0.5649171270718232
+macaque,Jorstad MTG,temporal cortex,Q19.26.015,pvalb chandelier GABAergic interneuron,pvalb chandelier GABAergic interneuron,290,51.0,31.0,0.3780487804878049
+macaque,Jorstad MTG,temporal cortex,Q19.26.015,sncg GABAergic interneuron,sncg GABAergic interneuron,598,71.0,301.0,0.8091397849462365
+macaque,Jorstad MTG,temporal cortex,Q19.26.015,sst GABAergic interneuron,sst GABAergic interneuron,3395,467.0,619.0,0.5699815837937385
+mouse,BICCN M1,primary motor cortex,F003,GABAergic neuron,GABAergic neuron,1075,677.0,1236.0,0.6461055933089388
+mouse,BICCN M1,primary motor cortex,F003,astrocyte,astrocyte,1637,286.0,327.0,0.533442088091354
+mouse,BICCN M1,primary motor cortex,F003,endothelial cell,endothelial cell,392,61.0,204.0,0.769811320754717
+mouse,BICCN M1,primary motor cortex,F003,glutamatergic neuron,glutamatergic neuron,5899,6045.0,1323.0,0.1795602605863192
+mouse,BICCN M1,primary motor cortex,F003,leptomeningeal cell,leptomeningeal cell,208,38.0,29.0,0.4328358208955223
+mouse,BICCN M1,primary motor cortex,F003,macrophage,macrophage,515,59.0,99.0,0.6265822784810127
+mouse,BICCN M1,primary motor cortex,F003,oligodendrocyte,oligodendrocyte,1507,202.0,116.0,0.3647798742138364
+mouse,BICCN M1,primary motor cortex,F003,oligodendrocyte precursor cell,OPC,324,63.0,66.0,0.5116279069767442
+mouse,BICCN M1,primary motor cortex,F003,pericyte,pericyte,141,24.0,19.0,0.4418604651162791
+mouse,BICCN M1,primary motor cortex,F004,GABAergic neuron,GABAergic neuron,759,400.0,837.0,0.6766370250606305
+mouse,BICCN M1,primary motor cortex,F004,astrocyte,astrocyte,1112,205.0,223.0,0.5210280373831776
+mouse,BICCN M1,primary motor cortex,F004,endothelial cell,endothelial cell,237,36.0,106.0,0.7464788732394366
+mouse,BICCN M1,primary motor cortex,F004,glutamatergic neuron,glutamatergic neuron,4289,4321.0,790.0,0.1545685775777734
+mouse,BICCN M1,primary motor cortex,F004,leptomeningeal cell,leptomeningeal cell,168,30.0,6.0,0.1666666666666666
+mouse,BICCN M1,primary motor cortex,F004,macrophage,macrophage,392,33.0,56.0,0.6292134831460674
+mouse,BICCN M1,primary motor cortex,F004,oligodendrocyte,oligodendrocyte,1023,100.0,43.0,0.3006993006993007
+mouse,BICCN M1,primary motor cortex,F004,oligodendrocyte precursor cell,OPC,257,44.0,43.0,0.4942528735632184
+mouse,BICCN M1,primary motor cortex,F005,GABAergic neuron,GABAergic neuron,2070,1148.0,2119.0,0.6486072849709213
+mouse,BICCN M1,primary motor cortex,F005,astrocyte,astrocyte,1987,298.0,439.0,0.5956580732700135
+mouse,BICCN M1,primary motor cortex,F005,endothelial cell,endothelial cell,343,58.0,156.0,0.7289719626168224
+mouse,BICCN M1,primary motor cortex,F005,glutamatergic neuron,glutamatergic neuron,12310,13668.0,3058.0,0.1828291283032404
+mouse,BICCN M1,primary motor cortex,F005,leptomeningeal cell,leptomeningeal cell,214,46.0,12.0,0.2068965517241379
+mouse,BICCN M1,primary motor cortex,F005,macrophage,macrophage,793,86.0,103.0,0.544973544973545
+mouse,BICCN M1,primary motor cortex,F005,oligodendrocyte,oligodendrocyte,904,104.0,76.0,0.4222222222222222
+mouse,BICCN M1,primary motor cortex,F005,oligodendrocyte precursor cell,OPC,474,90.0,100.0,0.5263157894736842
+mouse,BICCN M1,primary motor cortex,F005,pericyte,pericyte,210,19.0,24.0,0.5581395348837209
+mouse,BICCN M1,primary motor cortex,F006,GABAergic neuron,GABAergic neuron,1410,787.0,990.0,0.5571187394485088
+mouse,BICCN M1,primary motor cortex,F006,astrocyte,astrocyte,1307,148.0,188.0,0.5595238095238095
+mouse,BICCN M1,primary motor cortex,F006,endothelial cell,endothelial cell,131,12.0,41.0,0.7735849056603774
+mouse,BICCN M1,primary motor cortex,F006,glutamatergic neuron,glutamatergic neuron,8940,8778.0,1277.0,0.1270014917951268
+mouse,BICCN M1,primary motor cortex,F006,macrophage,macrophage,631,70.0,101.0,0.5906432748538012
+mouse,BICCN M1,primary motor cortex,F006,oligodendrocyte,oligodendrocyte,2860,291.0,142.0,0.3279445727482679
+mouse,BICCN M1,primary motor cortex,F006,oligodendrocyte precursor cell,OPC,428,92.0,72.0,0.4390243902439024
+mouse,BICCN M1,primary motor cortex,F006,pericyte,pericyte,107,16.0,14.0,0.4666666666666667
+mouse,BICCN M1,primary motor cortex,F007,GABAergic neuron,GABAergic neuron,1300,713.0,1028.0,0.5904652498564044
+mouse,BICCN M1,primary motor cortex,F007,astrocyte,astrocyte,1393,242.0,269.0,0.5264187866927593
+mouse,BICCN M1,primary motor cortex,F007,endothelial cell,endothelial cell,192,23.0,59.0,0.7195121951219512
+mouse,BICCN M1,primary motor cortex,F007,glutamatergic neuron,glutamatergic neuron,6510,7295.0,1125.0,0.1336104513064133
+mouse,BICCN M1,primary motor cortex,F007,leptomeningeal cell,leptomeningeal cell,232,45.0,17.0,0.2741935483870967
+mouse,BICCN M1,primary motor cortex,F007,macrophage,macrophage,688,92.0,85.0,0.480225988700565
+mouse,BICCN M1,primary motor cortex,F007,oligodendrocyte,oligodendrocyte,1251,134.0,57.0,0.2984293193717277
+mouse,BICCN M1,primary motor cortex,F007,oligodendrocyte precursor cell,OPC,367,69.0,59.0,0.4609375
+mouse,BICCN M1,primary motor cortex,F008,GABAergic neuron,GABAergic neuron,2166,1306.0,2102.0,0.6167840375586855
+mouse,BICCN M1,primary motor cortex,F008,astrocyte,astrocyte,2368,440.0,435.0,0.4971428571428571
+mouse,BICCN M1,primary motor cortex,F008,endothelial cell,endothelial cell,316,52.0,122.0,0.7011494252873564
+mouse,BICCN M1,primary motor cortex,F008,glutamatergic neuron,glutamatergic neuron,11289,13110.0,2295.0,0.1489776046738072
+mouse,BICCN M1,primary motor cortex,F008,leptomeningeal cell,leptomeningeal cell,504,70.0,19.0,0.2134831460674157
+mouse,BICCN M1,primary motor cortex,F008,macrophage,macrophage,1181,105.0,178.0,0.6289752650176679
+mouse,BICCN M1,primary motor cortex,F008,oligodendrocyte,oligodendrocyte,2555,300.0,133.0,0.3071593533487298
+mouse,BICCN M1,primary motor cortex,F008,oligodendrocyte precursor cell,OPC,673,116.0,102.0,0.4678899082568807
+mouse,BICCN M1,primary motor cortex,F008,pericyte,pericyte,166,16.0,10.0,0.3846153846153846
+mouse,BICCN M1,primary motor cortex,M002,GABAergic neuron,GABAergic neuron,1029,801.0,1361.0,0.6295097132284921
+mouse,BICCN M1,primary motor cortex,M002,astrocyte,astrocyte,1298,281.0,291.0,0.5087412587412588
+mouse,BICCN M1,primary motor cortex,M002,endothelial cell,endothelial cell,203,47.0,103.0,0.6866666666666666
+mouse,BICCN M1,primary motor cortex,M002,glutamatergic neuron,glutamatergic neuron,4279,7167.0,1199.0,0.143318192684676
+mouse,BICCN M1,primary motor cortex,M002,leptomeningeal cell,leptomeningeal cell,273,53.0,12.0,0.1846153846153846
+mouse,BICCN M1,primary motor cortex,M002,macrophage,macrophage,743,100.0,145.0,0.5918367346938775
+mouse,BICCN M1,primary motor cortex,M002,oligodendrocyte,oligodendrocyte,1365,213.0,110.0,0.3405572755417956
+mouse,BICCN M1,primary motor cortex,M002,oligodendrocyte precursor cell,OPC,352,90.0,77.0,0.4610778443113772
+mouse,BICCN M1,primary motor cortex,M002,pericyte,pericyte,102,19.0,7.0,0.2692307692307692
+mouse,BICCN M1,primary motor cortex,M003,GABAergic neuron,GABAergic neuron,1266,688.0,1171.0,0.6299085529854761
+mouse,BICCN M1,primary motor cortex,M003,astrocyte,astrocyte,1703,325.0,336.0,0.5083207261724659
+mouse,BICCN M1,primary motor cortex,M003,endothelial cell,endothelial cell,383,54.0,146.0,0.73
+mouse,BICCN M1,primary motor cortex,M003,glutamatergic neuron,glutamatergic neuron,6003,6516.0,1102.0,0.1446573903911787
+mouse,BICCN M1,primary motor cortex,M003,leptomeningeal cell,leptomeningeal cell,177,34.0,8.0,0.1904761904761904
+mouse,BICCN M1,primary motor cortex,M003,macrophage,macrophage,846,76.0,109.0,0.5891891891891892
+mouse,BICCN M1,primary motor cortex,M003,oligodendrocyte,oligodendrocyte,1846,197.0,137.0,0.4101796407185629
+mouse,BICCN M1,primary motor cortex,M003,oligodendrocyte precursor cell,OPC,460,84.0,79.0,0.4846625766871165
+mouse,BICCN M1,primary motor cortex,M004,GABAergic neuron,GABAergic neuron,970,546.0,821.0,0.6005852231163131
+mouse,BICCN M1,primary motor cortex,M004,astrocyte,astrocyte,1049,189.0,166.0,0.4676056338028169
+mouse,BICCN M1,primary motor cortex,M004,endothelial cell,endothelial cell,164,33.0,68.0,0.6732673267326733
+mouse,BICCN M1,primary motor cortex,M004,glutamatergic neuron,glutamatergic neuron,5801,6068.0,1385.0,0.1858312089091641
+mouse,BICCN M1,primary motor cortex,M004,macrophage,macrophage,487,64.0,68.0,0.5151515151515151
+mouse,BICCN M1,primary motor cortex,M004,oligodendrocyte,oligodendrocyte,1913,261.0,158.0,0.3770883054892601
+mouse,BICCN M1,primary motor cortex,M004,oligodendrocyte precursor cell,OPC,289,52.0,51.0,0.4951456310679611
+mouse,BICCN M1,primary motor cortex,M004,pericyte,pericyte,101,19.0,9.0,0.3214285714285714
+mouse,BICCN M1,primary motor cortex,M006,GABAergic neuron,GABAergic neuron,292,202.0,323.0,0.6152380952380953
+mouse,BICCN M1,primary motor cortex,M006,astrocyte,astrocyte,351,67.0,75.0,0.528169014084507
+mouse,BICCN M1,primary motor cortex,M006,endothelial cell,endothelial cell,77,15.0,30.0,0.6666666666666666
+mouse,BICCN M1,primary motor cortex,M006,glutamatergic neuron,glutamatergic neuron,1516,1970.0,276.0,0.1228851291184327
+mouse,BICCN M1,primary motor cortex,M006,macrophage,macrophage,174,23.0,34.0,0.5964912280701754
+mouse,BICCN M1,primary motor cortex,M006,oligodendrocyte,oligodendrocyte,351,50.0,25.0,0.3333333333333333
+mouse,BICCN M1,primary motor cortex,M006,oligodendrocyte precursor cell,OPC,79,15.0,14.0,0.4827586206896552
+mouse,BICCN M1,primary motor cortex,M007,GABAergic neuron,GABAergic neuron,1263,808.0,1352.0,0.6259259259259259
+mouse,BICCN M1,primary motor cortex,M007,astrocyte,astrocyte,1475,342.0,299.0,0.4664586583463339
+mouse,BICCN M1,primary motor cortex,M007,endothelial cell,endothelial cell,299,65.0,151.0,0.6990740740740741
+mouse,BICCN M1,primary motor cortex,M007,glutamatergic neuron,glutamatergic neuron,6968,7999.0,1487.0,0.1567573265865486
+mouse,BICCN M1,primary motor cortex,M007,leptomeningeal cell,leptomeningeal cell,167,50.0,9.0,0.1525423728813559
+mouse,BICCN M1,primary motor cortex,M007,macrophage,macrophage,635,87.0,148.0,0.6297872340425532
+mouse,BICCN M1,primary motor cortex,M007,oligodendrocyte,oligodendrocyte,2156,306.0,173.0,0.3611691022964509
+mouse,BICCN M1,primary motor cortex,M007,oligodendrocyte precursor cell,OPC,420,94.0,75.0,0.4437869822485207
+mouse,BICCN M1,primary motor cortex,M007,pericyte,pericyte,141,22.0,17.0,0.4358974358974359
+mouse,BICCN M1,primary motor cortex,M008,GABAergic neuron,GABAergic neuron,2324,1442.0,2268.0,0.6113207547169811
+mouse,BICCN M1,primary motor cortex,M008,astrocyte,astrocyte,2121,395.0,293.0,0.4258720930232558
+mouse,BICCN M1,primary motor cortex,M008,endothelial cell,endothelial cell,382,71.0,167.0,0.7016806722689075
+mouse,BICCN M1,primary motor cortex,M008,glutamatergic neuron,glutamatergic neuron,11919,12915.0,2474.0,0.1607641822080707
+mouse,BICCN M1,primary motor cortex,M008,leptomeningeal cell,leptomeningeal cell,287,50.0,6.0,0.1071428571428571
+mouse,BICCN M1,primary motor cortex,M008,macrophage,macrophage,1043,132.0,201.0,0.6036036036036037
+mouse,BICCN M1,primary motor cortex,M008,oligodendrocyte,oligodendrocyte,2646,332.0,130.0,0.2813852813852814
+mouse,BICCN M1,primary motor cortex,M008,oligodendrocyte precursor cell,OPC,621,101.0,80.0,0.4419889502762431
+mouse,BICCN M1,primary motor cortex,M008,pericyte,pericyte,151,17.0,17.0,0.5
+mouse,Thyroid WT control,cortex (M2),8,L2/3 intratelencephalic projecting glutamatergic neuron,L2/3 intratelencephalic projecting glutamatergic neuron,5915,7337.0,487.0,0.0622443762781186
+mouse,Thyroid WT control,cortex (M2),8,L4/5 intratelencephalic projecting glutamatergic neuron,L4/5 intratelencephalic projecting glutamatergic neuron,4574,3905.0,238.0,0.0574462949553463
+mouse,Thyroid WT control,cortex (M2),8,L5 extratelencephalic projecting glutamatergic cortical neuron,L5 extratelencephalic projecting glutamatergic cortical neuron,1029,1594.0,155.0,0.0886220697541452
+mouse,Thyroid WT control,cortex (M2),8,L5 intratelencephalic projecting glutamatergic neuron,L5 intratelencephalic projecting glutamatergic neuron,2599,2931.0,346.0,0.1055843759536161
+mouse,Thyroid WT control,cortex (M2),8,L5/6 near-projecting glutamatergic neuron,L5/6 near-projecting glutamatergic neuron,755,321.0,79.0,0.1975
+mouse,Thyroid WT control,cortex (M2),8,L6 corticothalamic-projecting glutamatergic cortical neuron,L6 corticothalamic-projecting glutamatergic cortical neuron,770,547.0,111.0,0.168693009118541
+mouse,Thyroid WT control,cortex (M2),8,L6 intratelencephalic projecting glutamatergic neuron,L6 intratelencephalic projecting glutamatergic neuron,422,572.0,60.0,0.0949367088607595
+mouse,Thyroid WT control,cortex (M2),8,VIP GABAergic interneuron,VIP GABAergic interneuron,641,157.0,1081.0,0.8731825525040388
+mouse,Thyroid WT control,cortex (M2),8,astrocyte,astrocyte,3074,566.0,373.0,0.3972310969116081
+mouse,Thyroid WT control,cortex (M2),8,endothelial cell,endothelial cell,505,61.0,126.0,0.6737967914438503
+mouse,Thyroid WT control,cortex (M2),8,lamp5 GABAergic interneuron,lamp5 GABAergic interneuron,568,200.0,300.0,0.6
+mouse,Thyroid WT control,cortex (M2),8,microglial cell,microglial cell,329,35.0,19.0,0.3518518518518518
+mouse,Thyroid WT control,cortex (M2),8,oligodendrocyte,oligodendrocyte,1424,119.0,65.0,0.3532608695652174
+mouse,Thyroid WT control,cortex (M2),8,oligodendrocyte precursor cell,OPC,772,142.0,111.0,0.4387351778656126
+mouse,Thyroid WT control,cortex (M2),8,pericyte,pericyte,208,22.0,11.0,0.3333333333333333
+mouse,Thyroid WT control,cortex (M2),8,perivascular macrophage,perivascular macrophage,95,8.0,22.0,0.7333333333333333
+mouse,Thyroid WT control,cortex (M2),8,pvalb GABAergic interneuron,pvalb GABAergic interneuron,1187,568.0,241.0,0.2978986402966625
+mouse,Thyroid WT control,cortex (M2),8,sncg GABAergic interneuron,sncg GABAergic interneuron,129,66.0,85.0,0.5629139072847682
+mouse,Thyroid WT control,cortex (M2),8,sst GABAergic interneuron,sst GABAergic interneuron,869,498.0,268.0,0.3498694516971279
+mouse,Thyroid WT control,cortex (M2),8,vascular leptomeningeal cell,vascular leptomeningeal cell,264,54.0,15.0,0.217391304347826
+mouse,Thyroid WT control,cortex (M2),D,L2/3 intratelencephalic projecting glutamatergic neuron,L2/3 intratelencephalic projecting glutamatergic neuron,2040,1117.0,131.0,0.1049679487179487
+mouse,Thyroid WT control,cortex (M2),D,L4/5 intratelencephalic projecting glutamatergic neuron,L4/5 intratelencephalic projecting glutamatergic neuron,2057,821.0,92.0,0.1007667031763417
+mouse,Thyroid WT control,cortex (M2),D,L5 extratelencephalic projecting glutamatergic cortical neuron,L5 extratelencephalic projecting glutamatergic cortical neuron,1107,784.0,141.0,0.1524324324324324
+mouse,Thyroid WT control,cortex (M2),D,L5 intratelencephalic projecting glutamatergic neuron,L5 intratelencephalic projecting glutamatergic neuron,2095,992.0,234.0,0.1908646003262642
+mouse,Thyroid WT control,cortex (M2),D,L5/6 near-projecting glutamatergic neuron,L5/6 near-projecting glutamatergic neuron,633,149.0,51.0,0.255
+mouse,Thyroid WT control,cortex (M2),D,L6 corticothalamic-projecting glutamatergic cortical neuron,L6 corticothalamic-projecting glutamatergic cortical neuron,3101,1275.0,392.0,0.2351529694061187
+mouse,Thyroid WT control,cortex (M2),D,L6 intratelencephalic projecting glutamatergic neuron,L6 intratelencephalic projecting glutamatergic neuron,935,522.0,63.0,0.1076923076923077
+mouse,Thyroid WT control,cortex (M2),D,L6b glutamatergic cortical neuron,L6b glutamatergic cortical neuron,84,38.0,8.0,0.1739130434782608
+mouse,Thyroid WT control,cortex (M2),D,VIP GABAergic interneuron,VIP GABAergic interneuron,299,52.0,314.0,0.8579234972677595
+mouse,Thyroid WT control,cortex (M2),D,astrocyte,astrocyte,2127,243.0,186.0,0.4335664335664335
+mouse,Thyroid WT control,cortex (M2),D,endothelial cell,endothelial cell,681,142.0,318.0,0.691304347826087
+mouse,Thyroid WT control,cortex (M2),D,lamp5 GABAergic interneuron,lamp5 GABAergic interneuron,312,61.0,88.0,0.5906040268456376
+mouse,Thyroid WT control,cortex (M2),D,microglial cell,microglial cell,438,32.0,37.0,0.5362318840579711
+mouse,Thyroid WT control,cortex (M2),D,oligodendrocyte,oligodendrocyte,2311,179.0,85.0,0.3219696969696969
+mouse,Thyroid WT control,cortex (M2),D,oligodendrocyte precursor cell,OPC,555,59.0,66.0,0.528
+mouse,Thyroid WT control,cortex (M2),D,pericyte,pericyte,178,27.0,25.0,0.4807692307692308
+mouse,Thyroid WT control,cortex (M2),D,pvalb GABAergic interneuron,pvalb GABAergic interneuron,883,261.0,114.0,0.304
+mouse,Thyroid WT control,cortex (M2),D,sncg GABAergic interneuron,sncg GABAergic interneuron,92,18.0,20.0,0.5263157894736842
+mouse,Thyroid WT control,cortex (M2),D,sst GABAergic interneuron,sst GABAergic interneuron,644,185.0,101.0,0.3531468531468531
+mouse,Thyroid WT control,cortex (M2),D,vascular leptomeningeal cell,vascular leptomeningeal cell,141,36.0,35.0,0.4929577464788732
+human,Siletti,primary motor cortex,H18.30.001,astrocyte,astrocyte,487,16.0,95.0,0.8558558558558559
+human,Siletti,primary motor cortex,H18.30.001,oligodendrocyte,oligodendrocyte,2175,121.0,971.0,0.8891941391941391
+human,Siletti,primary motor cortex,H18.30.001,oligodendrocyte precursor cell,OPC,220,7.0,34.0,0.8292682926829268
+human,Siletti,primary motor cortex,H18.30.002,astrocyte,astrocyte,213,2.0,34.0,0.9444444444444444
+human,Siletti,primary motor cortex,H18.30.002,oligodendrocyte,oligodendrocyte,566,29.0,328.0,0.9187675070028012
+human,Siletti,primary motor cortex,H18.30.002,oligodendrocyte precursor cell,OPC,72,2.0,18.0,0.9
+human,Siletti,primary motor cortex,H19.30.001,astrocyte,astrocyte,520,27.0,73.0,0.73
+human,Siletti,primary motor cortex,H19.30.001,oligodendrocyte,oligodendrocyte,754,48.0,152.0,0.76
+human,Siletti,primary motor cortex,H19.30.002,astrocyte,astrocyte,272,5.0,31.0,0.8611111111111112
+human,Siletti,primary motor cortex,H19.30.002,oligodendrocyte,oligodendrocyte,337,14.0,59.0,0.8082191780821918
+human,Siletti,primary motor cortex,H19.30.002,oligodendrocyte precursor cell,OPC,113,8.0,13.0,0.6190476190476191
+human,Siletti,temporal cortex,H18.30.002,astrocyte,astrocyte,3558,131.0,1005.0,0.8846830985915493
+human,Siletti,temporal cortex,H18.30.002,central nervous system macrophage,central nervous system macrophage,71,1.0,22.0,0.9565217391304348
+human,Siletti,temporal cortex,H18.30.002,endothelial cell,endothelial cell,89,4.0,19.0,0.8260869565217391
+human,Siletti,temporal cortex,H18.30.002,microglial cell,microglial cell,1336,29.0,101.0,0.7769230769230769
+human,Siletti,temporal cortex,H18.30.002,oligodendrocyte,oligodendrocyte,7036,385.0,2439.0,0.8636685552407932
+human,Siletti,temporal cortex,H18.30.002,oligodendrocyte precursor cell,OPC,1975,146.0,264.0,0.6439024390243903
+human,Siletti,temporal cortex,H19.30.001,astrocyte,astrocyte,486,26.0,110.0,0.8088235294117647
+human,Siletti,temporal cortex,H19.30.001,microglial cell,microglial cell,429,6.0,15.0,0.7142857142857143
+human,Siletti,temporal cortex,H19.30.001,oligodendrocyte,oligodendrocyte,2075,81.0,431.0,0.841796875
+human,Siletti,temporal cortex,H19.30.001,oligodendrocyte precursor cell,OPC,467,17.0,33.0,0.66
+human,Siletti,temporal cortex,H19.30.002,astrocyte,astrocyte,903,33.0,193.0,0.8539823008849557
+human,Siletti,temporal cortex,H19.30.002,microglial cell,microglial cell,373,13.0,20.0,0.6060606060606061
+human,Siletti,temporal cortex,H19.30.002,oligodendrocyte,oligodendrocyte,2419,125.0,694.0,0.8473748473748474
+human,Siletti,temporal cortex,H19.30.002,oligodendrocyte precursor cell,OPC,573,57.0,65.0,0.5327868852459017
+human,Siletti,amygdala,H18.30.002,astrocyte,astrocyte,5479,145.0,4358.0,0.9677992449478126
+human,Siletti,amygdala,H18.30.002,central nervous system macrophage,central nervous system macrophage,60,2.0,69.0,0.971830985915493
+human,Siletti,amygdala,H18.30.002,committed oligodendrocyte precursor,committed oligodendrocyte precursor,357,6.0,87.0,0.935483870967742
+human,Siletti,amygdala,H18.30.002,endothelial cell,endothelial cell,122,9.0,61.0,0.8714285714285714
+human,Siletti,amygdala,H18.30.002,ependymal cell,ependymal cell,181,4.0,104.0,0.9629629629629628
+human,Siletti,amygdala,H18.30.002,microglial cell,microglial cell,2248,41.0,556.0,0.931323283082077
+human,Siletti,amygdala,H18.30.002,oligodendrocyte,oligodendrocyte,7567,356.0,7478.0,0.9545570589737044
+human,Siletti,amygdala,H18.30.002,oligodendrocyte precursor cell,OPC,4717,377.0,1154.0,0.7537557152188112
+human,Siletti,amygdala,H19.30.001,astrocyte,astrocyte,333,9.0,126.0,0.9333333333333332
+human,Siletti,amygdala,H19.30.001,microglial cell,microglial cell,492,21.0,26.0,0.5531914893617021
+human,Siletti,amygdala,H19.30.001,oligodendrocyte,oligodendrocyte,3004,123.0,622.0,0.8348993288590604
+human,Siletti,amygdala,H19.30.001,oligodendrocyte precursor cell,OPC,729,34.0,53.0,0.6091954022988506
+human,Siletti,amygdala,H19.30.002,astrocyte,astrocyte,518,12.0,130.0,0.9154929577464788
+human,Siletti,amygdala,H19.30.002,microglial cell,microglial cell,318,7.0,21.0,0.75
+human,Siletti,amygdala,H19.30.002,oligodendrocyte,oligodendrocyte,2111,90.0,437.0,0.8292220113851992
+human,Siletti,amygdala,H19.30.002,oligodendrocyte precursor cell,OPC,305,19.0,32.0,0.6274509803921569
+rat,Outbred rat amygdala,amygdala,933000120138414,GABAergic interneuron,GABAergic interneuron,731,685.0,201.0,0.22686230248307
+rat,Outbred rat amygdala,amygdala,933000120138414,GABAergic neuron,GABAergic neuron,2529,2657.0,778.0,0.2264919941775837
+rat,Outbred rat amygdala,amygdala,933000120138414,astrocyte,astrocyte,1149,364.0,64.0,0.1495327102803738
+rat,Outbred rat amygdala,amygdala,933000120138414,endothelial cell,endothelial cell,73,32.0,8.0,0.2
+rat,Outbred rat amygdala,amygdala,933000120138414,glutamatergic neuron,glutamatergic neuron,2432,3550.0,214.0,0.0568544102019128
+rat,Outbred rat amygdala,amygdala,933000120138414,microglial cell,microglial cell,120,15.0,5.0,0.25
+rat,Outbred rat amygdala,amygdala,933000120138414,oligodendrocyte,oligodendrocyte,390,70.0,25.0,0.2631578947368421
+rat,Outbred rat amygdala,amygdala,933000120138414,oligodendrocyte precursor cell,OPC,258,83.0,22.0,0.2095238095238095
+rat,Outbred rat amygdala,amygdala,933000120138414,pvalb GABAergic interneuron,pvalb GABAergic interneuron,33,23.0,1.0,0.0416666666666666
+rat,Outbred rat amygdala,amygdala,933000120138414,sst GABAergic interneuron,sst GABAergic interneuron,566,503.0,138.0,0.2152886115444617
+rat,Outbred rat amygdala,amygdala,933000120138586,GABAergic interneuron,GABAergic interneuron,374,231.0,57.0,0.1979166666666666
+rat,Outbred rat amygdala,amygdala,933000120138586,GABAergic neuron,GABAergic neuron,3047,2046.0,426.0,0.1723300970873786
+rat,Outbred rat amygdala,amygdala,933000120138586,astrocyte,astrocyte,891,173.0,27.0,0.135
+rat,Outbred rat amygdala,amygdala,933000120138586,glutamatergic neuron,glutamatergic neuron,1131,828.0,41.0,0.0471806674338319
+rat,Outbred rat amygdala,amygdala,933000120138586,microglial cell,microglial cell,533,103.0,40.0,0.2797202797202797
+rat,Outbred rat amygdala,amygdala,933000120138586,oligodendrocyte,oligodendrocyte,1479,205.0,77.0,0.2730496453900709
+rat,Outbred rat amygdala,amygdala,933000120138586,oligodendrocyte precursor cell,OPC,534,125.0,34.0,0.2138364779874214
+rat,Outbred rat amygdala,amygdala,933000120138586,sst GABAergic interneuron,sst GABAergic interneuron,328,190.0,37.0,0.1629955947136563
+rat,Outbred rat amygdala,amygdala,933000120138592,GABAergic interneuron,GABAergic interneuron,481,327.0,67.0,0.1700507614213198
+rat,Outbred rat amygdala,amygdala,933000120138592,GABAergic neuron,GABAergic neuron,2315,1664.0,441.0,0.209501187648456
+rat,Outbred rat amygdala,amygdala,933000120138592,astrocyte,astrocyte,778,147.0,36.0,0.1967213114754098
+rat,Outbred rat amygdala,amygdala,933000120138592,glutamatergic neuron,glutamatergic neuron,923,791.0,56.0,0.0661157024793388
+rat,Outbred rat amygdala,amygdala,933000120138592,microglial cell,microglial cell,416,75.0,29.0,0.2788461538461538
+rat,Outbred rat amygdala,amygdala,933000120138592,oligodendrocyte,oligodendrocyte,1667,264.0,93.0,0.2605042016806723
+rat,Outbred rat amygdala,amygdala,933000120138592,oligodendrocyte precursor cell,OPC,497,108.0,34.0,0.2394366197183098
+rat,Outbred rat amygdala,amygdala,933000120138592,sst GABAergic interneuron,sst GABAergic interneuron,258,158.0,29.0,0.1550802139037433
+rat,Outbred rat amygdala,amygdala,933000120138609,GABAergic interneuron,GABAergic interneuron,725,457.0,89.0,0.163003663003663
+rat,Outbred rat amygdala,amygdala,933000120138609,GABAergic neuron,GABAergic neuron,2826,1848.0,503.0,0.2139515099957465
+rat,Outbred rat amygdala,amygdala,933000120138609,astrocyte,astrocyte,853,147.0,36.0,0.1967213114754098
+rat,Outbred rat amygdala,amygdala,933000120138609,glutamatergic neuron,glutamatergic neuron,1161,1007.0,54.0,0.0508953817153628
+rat,Outbred rat amygdala,amygdala,933000120138609,microglial cell,microglial cell,390,45.0,18.0,0.2857142857142857
+rat,Outbred rat amygdala,amygdala,933000120138609,oligodendrocyte,oligodendrocyte,1677,191.0,70.0,0.2681992337164751
+rat,Outbred rat amygdala,amygdala,933000120138609,oligodendrocyte precursor cell,OPC,525,102.0,33.0,0.2444444444444444
+rat,Outbred rat amygdala,amygdala,933000120138609,sst GABAergic interneuron,sst GABAergic interneuron,364,232.0,57.0,0.1972318339100346
+rat,Outbred rat amygdala,amygdala,933000120138730,GABAergic interneuron,GABAergic interneuron,1254,1019.0,299.0,0.2268588770864947
+rat,Outbred rat amygdala,amygdala,933000120138730,GABAergic neuron,GABAergic neuron,4709,4028.0,1022.0,0.2023762376237624
+rat,Outbred rat amygdala,amygdala,933000120138730,astrocyte,astrocyte,784,207.0,46.0,0.1818181818181818
+rat,Outbred rat amygdala,amygdala,933000120138730,glutamatergic neuron,glutamatergic neuron,1554,1472.0,118.0,0.0742138364779874
+rat,Outbred rat amygdala,amygdala,933000120138730,oligodendrocyte,oligodendrocyte,204,59.0,14.0,0.1917808219178082
+rat,Outbred rat amygdala,amygdala,933000120138730,oligodendrocyte precursor cell,OPC,114,30.0,9.0,0.2307692307692307
+rat,Outbred rat amygdala,amygdala,933000120138730,sst GABAergic interneuron,sst GABAergic interneuron,397,287.0,64.0,0.1823361823361823
+rat,Outbred rat amygdala,amygdala,933000320045674,GABAergic interneuron,GABAergic interneuron,542,317.0,70.0,0.1808785529715762
+rat,Outbred rat amygdala,amygdala,933000320045674,GABAergic neuron,GABAergic neuron,2795,1663.0,463.0,0.2177798682972718
+rat,Outbred rat amygdala,amygdala,933000320045674,astrocyte,astrocyte,1246,189.0,57.0,0.2317073170731707
+rat,Outbred rat amygdala,amygdala,933000320045674,glutamatergic neuron,glutamatergic neuron,1185,824.0,51.0,0.0582857142857142
+rat,Outbred rat amygdala,amygdala,933000320045674,microglial cell,microglial cell,532,75.0,20.0,0.2105263157894736
+rat,Outbred rat amygdala,amygdala,933000320045674,oligodendrocyte,oligodendrocyte,2160,266.0,110.0,0.2925531914893617
+rat,Outbred rat amygdala,amygdala,933000320045674,oligodendrocyte precursor cell,OPC,642,118.0,34.0,0.2236842105263158
+rat,Outbred rat amygdala,amygdala,933000320045674,sst GABAergic interneuron,sst GABAergic interneuron,508,271.0,33.0,0.1085526315789473
+rat,Outbred rat amygdala,amygdala,933000320046077,GABAergic interneuron,GABAergic interneuron,467,379.0,97.0,0.203781512605042
+rat,Outbred rat amygdala,amygdala,933000320046077,GABAergic neuron,GABAergic neuron,2742,2240.0,529.0,0.1910436980859516
+rat,Outbred rat amygdala,amygdala,933000320046077,astrocyte,astrocyte,649,139.0,29.0,0.1726190476190476
+rat,Outbred rat amygdala,amygdala,933000320046077,glutamatergic neuron,glutamatergic neuron,1287,1407.0,71.0,0.0480378890392422
+rat,Outbred rat amygdala,amygdala,933000320046077,microglial cell,microglial cell,424,79.0,16.0,0.1684210526315789
+rat,Outbred rat amygdala,amygdala,933000320046077,oligodendrocyte,oligodendrocyte,1559,232.0,92.0,0.2839506172839506
+rat,Outbred rat amygdala,amygdala,933000320046077,oligodendrocyte precursor cell,OPC,385,89.0,25.0,0.219298245614035
+rat,Outbred rat amygdala,amygdala,933000320046077,sst GABAergic interneuron,sst GABAergic interneuron,339,273.0,52.0,0.16
+rat,Outbred rat amygdala,amygdala,933000320046084,GABAergic interneuron,GABAergic interneuron,434,297.0,109.0,0.2684729064039409
+rat,Outbred rat amygdala,amygdala,933000320046084,GABAergic neuron,GABAergic neuron,2049,1586.0,439.0,0.2167901234567901
+rat,Outbred rat amygdala,amygdala,933000320046084,astrocyte,astrocyte,1298,262.0,49.0,0.157556270096463
+rat,Outbred rat amygdala,amygdala,933000320046084,glutamatergic neuron,glutamatergic neuron,1991,1940.0,100.0,0.0490196078431372
+rat,Outbred rat amygdala,amygdala,933000320046084,microglial cell,microglial cell,787,114.0,31.0,0.2137931034482758
+rat,Outbred rat amygdala,amygdala,933000320046084,oligodendrocyte,oligodendrocyte,1901,229.0,58.0,0.2020905923344947
+rat,Outbred rat amygdala,amygdala,933000320046084,oligodendrocyte precursor cell,OPC,766,121.0,27.0,0.1824324324324324
+rat,Outbred rat amygdala,amygdala,933000320046084,pvalb GABAergic interneuron,pvalb GABAergic interneuron,38,22.0,8.0,0.2666666666666666
+rat,Outbred rat amygdala,amygdala,933000320046084,sst GABAergic interneuron,sst GABAergic interneuron,449,327.0,72.0,0.1804511278195488
+rat,Outbred rat amygdala,amygdala,933000320046549,GABAergic interneuron,GABAergic interneuron,503,700.0,185.0,0.2090395480225988
+rat,Outbred rat amygdala,amygdala,933000320046549,GABAergic neuron,GABAergic neuron,1385,2294.0,533.0,0.1885390873717722
+rat,Outbred rat amygdala,amygdala,933000320046549,astrocyte,astrocyte,532,215.0,41.0,0.16015625
+rat,Outbred rat amygdala,amygdala,933000320046549,endothelial cell,endothelial cell,30,20.0,4.0,0.1666666666666666
+rat,Outbred rat amygdala,amygdala,933000320046549,glutamatergic neuron,glutamatergic neuron,1148,1991.0,84.0,0.0404819277108433
+rat,Outbred rat amygdala,amygdala,933000320046549,microglial cell,microglial cell,338,97.0,18.0,0.1565217391304348
+rat,Outbred rat amygdala,amygdala,933000320046549,oligodendrocyte,oligodendrocyte,847,204.0,63.0,0.2359550561797752
+rat,Outbred rat amygdala,amygdala,933000320046549,oligodendrocyte precursor cell,OPC,298,106.0,33.0,0.237410071942446
+rat,Outbred rat amygdala,amygdala,933000320046549,pvalb GABAergic interneuron,pvalb GABAergic interneuron,17,21.0,0.0,0.0
+rat,Outbred rat amygdala,amygdala,933000320046549,sst GABAergic interneuron,sst GABAergic interneuron,280,357.0,75.0,0.1736111111111111
+rat,Outbred rat amygdala,amygdala,933000320046609,GABAergic interneuron,GABAergic interneuron,341,145.0,48.0,0.2487046632124352
+rat,Outbred rat amygdala,amygdala,933000320046609,GABAergic neuron,GABAergic neuron,2657,1577.0,413.0,0.207537688442211
+rat,Outbred rat amygdala,amygdala,933000320046609,astrocyte,astrocyte,693,119.0,41.0,0.25625
+rat,Outbred rat amygdala,amygdala,933000320046609,glutamatergic neuron,glutamatergic neuron,522,366.0,7.0,0.0187667560321715
+rat,Outbred rat amygdala,amygdala,933000320046609,microglial cell,microglial cell,341,40.0,14.0,0.2592592592592592
+rat,Outbred rat amygdala,amygdala,933000320046609,oligodendrocyte,oligodendrocyte,1235,139.0,63.0,0.3118811881188119
+rat,Outbred rat amygdala,amygdala,933000320046609,oligodendrocyte precursor cell,OPC,365,67.0,22.0,0.247191011235955
+rat,Outbred rat amygdala,amygdala,933000320046609,sst GABAergic interneuron,sst GABAergic interneuron,221,102.0,22.0,0.1774193548387097
+rat,Outbred rat amygdala,amygdala,933000320046621,GABAergic interneuron,GABAergic interneuron,417,215.0,65.0,0.2321428571428571
+rat,Outbred rat amygdala,amygdala,933000320046621,GABAergic neuron,GABAergic neuron,1654,973.0,239.0,0.1971947194719472
+rat,Outbred rat amygdala,amygdala,933000320046621,astrocyte,astrocyte,799,109.0,14.0,0.1138211382113821
+rat,Outbred rat amygdala,amygdala,933000320046621,glutamatergic neuron,glutamatergic neuron,953,693.0,32.0,0.0441379310344827
+rat,Outbred rat amygdala,amygdala,933000320046621,microglial cell,microglial cell,553,50.0,15.0,0.2307692307692307
+rat,Outbred rat amygdala,amygdala,933000320046621,oligodendrocyte,oligodendrocyte,1252,118.0,29.0,0.1972789115646258
+rat,Outbred rat amygdala,amygdala,933000320046621,oligodendrocyte precursor cell,OPC,457,65.0,18.0,0.216867469879518
+rat,Outbred rat amygdala,amygdala,933000320046621,sst GABAergic interneuron,sst GABAergic interneuron,268,134.0,39.0,0.2254335260115607
+rat,Outbred rat amygdala,amygdala,933000320046625,GABAergic interneuron,GABAergic interneuron,688,432.0,98.0,0.1849056603773584
+rat,Outbred rat amygdala,amygdala,933000320046625,GABAergic neuron,GABAergic neuron,4398,2901.0,764.0,0.2084583901773533
+rat,Outbred rat amygdala,amygdala,933000320046625,astrocyte,astrocyte,1983,358.0,91.0,0.2026726057906459
+rat,Outbred rat amygdala,amygdala,933000320046625,glutamatergic neuron,glutamatergic neuron,1286,982.0,71.0,0.067426400759734
+rat,Outbred rat amygdala,amygdala,933000320046625,microglial cell,microglial cell,624,119.0,31.0,0.2066666666666666
+rat,Outbred rat amygdala,amygdala,933000320046625,oligodendrocyte,oligodendrocyte,2584,319.0,130.0,0.289532293986637
+rat,Outbred rat amygdala,amygdala,933000320046625,oligodendrocyte precursor cell,OPC,821,150.0,45.0,0.2307692307692307
+rat,Outbred rat amygdala,amygdala,933000320046625,sst GABAergic interneuron,sst GABAergic interneuron,562,321.0,58.0,0.1530343007915567
+rat,Outbred rat amygdala,amygdala,933000320047001,GABAergic interneuron,GABAergic interneuron,620,329.0,80.0,0.19559902200489
+rat,Outbred rat amygdala,amygdala,933000320047001,GABAergic neuron,GABAergic neuron,3883,2398.0,488.0,0.1690921690921691
+rat,Outbred rat amygdala,amygdala,933000320047001,astrocyte,astrocyte,1183,194.0,50.0,0.2049180327868852
+rat,Outbred rat amygdala,amygdala,933000320047001,glutamatergic neuron,glutamatergic neuron,903,595.0,46.0,0.0717628705148206
+rat,Outbred rat amygdala,amygdala,933000320047001,microglial cell,microglial cell,636,88.0,23.0,0.2072072072072072
+rat,Outbred rat amygdala,amygdala,933000320047001,oligodendrocyte,oligodendrocyte,2231,288.0,104.0,0.2653061224489796
+rat,Outbred rat amygdala,amygdala,933000320047001,oligodendrocyte precursor cell,OPC,665,109.0,40.0,0.2684563758389262
+rat,Outbred rat amygdala,amygdala,933000320047001,sst GABAergic interneuron,sst GABAergic interneuron,350,159.0,23.0,0.1263736263736263
+rat,Outbred rat amygdala,amygdala,933000320047104,GABAergic interneuron,GABAergic interneuron,616,429.0,86.0,0.1669902912621359
+rat,Outbred rat amygdala,amygdala,933000320047104,GABAergic neuron,GABAergic neuron,1588,1080.0,296.0,0.2151162790697674
+rat,Outbred rat amygdala,amygdala,933000320047104,astrocyte,astrocyte,874,119.0,29.0,0.1959459459459459
+rat,Outbred rat amygdala,amygdala,933000320047104,glutamatergic neuron,glutamatergic neuron,708,708.0,34.0,0.045822102425876
+rat,Outbred rat amygdala,amygdala,933000320047104,microglial cell,microglial cell,493,58.0,25.0,0.3012048192771084
+rat,Outbred rat amygdala,amygdala,933000320047104,oligodendrocyte,oligodendrocyte,1184,97.0,42.0,0.302158273381295
+rat,Outbred rat amygdala,amygdala,933000320047104,oligodendrocyte precursor cell,OPC,437,63.0,28.0,0.3076923076923077
+rat,Outbred rat amygdala,amygdala,933000320047104,sst GABAergic interneuron,sst GABAergic interneuron,221,133.0,28.0,0.1739130434782608
+rat,Outbred rat amygdala,amygdala,933000320047132,GABAergic interneuron,GABAergic interneuron,311,183.0,53.0,0.2245762711864407
+rat,Outbred rat amygdala,amygdala,933000320047132,GABAergic neuron,GABAergic neuron,2691,1750.0,482.0,0.2159498207885304
+rat,Outbred rat amygdala,amygdala,933000320047132,astrocyte,astrocyte,1497,201.0,42.0,0.1728395061728395
+rat,Outbred rat amygdala,amygdala,933000320047132,glutamatergic neuron,glutamatergic neuron,1368,1051.0,61.0,0.0548561151079136
+rat,Outbred rat amygdala,amygdala,933000320047132,microglial cell,microglial cell,544,76.0,21.0,0.2164948453608247
+rat,Outbred rat amygdala,amygdala,933000320047132,oligodendrocyte,oligodendrocyte,1957,182.0,71.0,0.2806324110671936
+rat,Outbred rat amygdala,amygdala,933000320047132,oligodendrocyte precursor cell,OPC,727,101.0,41.0,0.2887323943661972
+rat,Outbred rat amygdala,amygdala,933000320047132,sst GABAergic interneuron,sst GABAergic interneuron,410,263.0,51.0,0.1624203821656051
+rat,Outbred rat amygdala,amygdala,933000320047225,GABAergic interneuron,GABAergic interneuron,347,152.0,40.0,0.2083333333333333
+rat,Outbred rat amygdala,amygdala,933000320047225,GABAergic neuron,GABAergic neuron,2929,1570.0,420.0,0.2110552763819095
+rat,Outbred rat amygdala,amygdala,933000320047225,astrocyte,astrocyte,1425,191.0,42.0,0.1802575107296137
+rat,Outbred rat amygdala,amygdala,933000320047225,glutamatergic neuron,glutamatergic neuron,1602,1195.0,63.0,0.0500794912559618
+rat,Outbred rat amygdala,amygdala,933000320047225,microglial cell,microglial cell,467,62.0,10.0,0.1388888888888889
+rat,Outbred rat amygdala,amygdala,933000320047225,oligodendrocyte,oligodendrocyte,1585,144.0,54.0,0.2727272727272727
+rat,Outbred rat amygdala,amygdala,933000320047225,oligodendrocyte precursor cell,OPC,657,85.0,25.0,0.2272727272727272
+rat,Outbred rat amygdala,amygdala,933000320047225,sst GABAergic interneuron,sst GABAergic interneuron,592,294.0,53.0,0.1527377521613832
+rat,Outbred rat amygdala,amygdala,933000320047328,GABAergic interneuron,GABAergic interneuron,341,334.0,82.0,0.1971153846153846
+rat,Outbred rat amygdala,amygdala,933000320047328,GABAergic neuron,GABAergic neuron,1846,1664.0,425.0,0.2034466251795117
+rat,Outbred rat amygdala,amygdala,933000320047328,astrocyte,astrocyte,735,133.0,33.0,0.1987951807228915
+rat,Outbred rat amygdala,amygdala,933000320047328,glutamatergic neuron,glutamatergic neuron,880,967.0,29.0,0.0291164658634538
+rat,Outbred rat amygdala,amygdala,933000320047328,microglial cell,microglial cell,365,61.0,10.0,0.1408450704225352
+rat,Outbred rat amygdala,amygdala,933000320047328,oligodendrocyte,oligodendrocyte,1591,204.0,103.0,0.3355048859934853
+rat,Outbred rat amygdala,amygdala,933000320047328,oligodendrocyte precursor cell,OPC,430,102.0,34.0,0.25
+rat,Outbred rat amygdala,amygdala,933000320047328,sst GABAergic interneuron,sst GABAergic interneuron,282,205.0,44.0,0.1767068273092369
+rat,Outbred rat amygdala,amygdala,933000320186801,GABAergic interneuron,GABAergic interneuron,515,297.0,54.0,0.1538461538461538
+rat,Outbred rat amygdala,amygdala,933000320186801,GABAergic neuron,GABAergic neuron,1995,1181.0,265.0,0.1832641770401106
+rat,Outbred rat amygdala,amygdala,933000320186801,astrocyte,astrocyte,1110,154.0,18.0,0.1046511627906976
+rat,Outbred rat amygdala,amygdala,933000320186801,glutamatergic neuron,glutamatergic neuron,1242,926.0,37.0,0.0384215991692627
+rat,Outbred rat amygdala,amygdala,933000320186801,microglial cell,microglial cell,453,64.0,17.0,0.2098765432098765
+rat,Outbred rat amygdala,amygdala,933000320186801,oligodendrocyte,oligodendrocyte,1316,135.0,54.0,0.2857142857142857
+rat,Outbred rat amygdala,amygdala,933000320186801,oligodendrocyte precursor cell,OPC,503,80.0,15.0,0.1578947368421052
+rat,Outbred rat amygdala,amygdala,933000320186801,sst GABAergic interneuron,sst GABAergic interneuron,369,197.0,33.0,0.1434782608695652
+rat,Outbred rat amygdala,amygdala,933000320186802,GABAergic interneuron,GABAergic interneuron,1002,730.0,193.0,0.209100758396533
+rat,Outbred rat amygdala,amygdala,933000320186802,GABAergic neuron,GABAergic neuron,4541,3211.0,928.0,0.2242087460739309
+rat,Outbred rat amygdala,amygdala,933000320186802,astrocyte,astrocyte,1172,191.0,70.0,0.2681992337164751
+rat,Outbred rat amygdala,amygdala,933000320186802,glutamatergic neuron,glutamatergic neuron,1667,1431.0,111.0,0.0719844357976653
+rat,Outbred rat amygdala,amygdala,933000320186802,microglial cell,microglial cell,743,99.0,38.0,0.2773722627737226
+rat,Outbred rat amygdala,amygdala,933000320186802,oligodendrocyte,oligodendrocyte,2321,308.0,160.0,0.3418803418803419
+rat,Outbred rat amygdala,amygdala,933000320186802,oligodendrocyte precursor cell,OPC,699,122.0,46.0,0.2738095238095238
+rat,Outbred rat amygdala,amygdala,933000320186802,sst GABAergic interneuron,sst GABAergic interneuron,481,333.0,58.0,0.1483375959079284
+rat,GSE330580 gated,mPFC and NAcc,Female_HD_057_Female_mPFC,astrocyte,astrocyte,179,20.0,5.0,0.2
+rat,GSE330580 gated,mPFC and NAcc,Female_HD_057_Female_mPFC,neuron,neuron,2978,1099.0,43.0,0.0376532399299474
+rat,GSE330580 gated,mPFC and NAcc,Female_HD_057_Female_mPFC,oligodendrocyte,oligodendrocyte,622,54.0,11.0,0.1692307692307692
+rat,GSE330580 gated,mPFC and NAcc,Female_HD_058_Female_NAcc,astrocyte,astrocyte,220,34.0,5.0,0.1282051282051282
+rat,GSE330580 gated,mPFC and NAcc,Female_HD_058_Female_NAcc,neuron,neuron,2485,1127.0,350.0,0.2369668246445497
+rat,GSE330580 gated,mPFC and NAcc,Female_HD_058_Female_NAcc,oligodendrocyte,oligodendrocyte,1166,130.0,42.0,0.2441860465116279
+rat,GSE330580 gated,mPFC and NAcc,Female_HD_059_Female_mPFC,astrocyte,astrocyte,438,26.0,1.0,0.037037037037037
+rat,GSE330580 gated,mPFC and NAcc,Female_HD_059_Female_mPFC,neuron,neuron,4777,1506.0,56.0,0.0358514724711907
+rat,GSE330580 gated,mPFC and NAcc,Female_HD_060_Female_NAcc,neuron,neuron,1541,604.0,232.0,0.277511961722488
+rat,GSE330580 gated,mPFC and NAcc,Female_HD_060_Female_NAcc,oligodendrocyte,oligodendrocyte,3316,277.0,102.0,0.2691292875989446
+rat,GSE330580 gated,mPFC and NAcc,Female_HD_071_Female_mPFC,neuron,neuron,5478,963.0,33.0,0.0331325301204819
+rat,GSE330580 gated,mPFC and NAcc,Female_HD_071_Female_mPFC,oligodendrocyte,oligodendrocyte,682,35.0,6.0,0.1463414634146341
+rat,GSE330580 gated,mPFC and NAcc,Female_HD_072_Female_NAcc,astrocyte,astrocyte,380,26.0,7.0,0.2121212121212121
+rat,GSE330580 gated,mPFC and NAcc,Female_HD_072_Female_NAcc,neuron,neuron,4584,1461.0,433.0,0.2286166842661035
+rat,GSE330580 gated,mPFC and NAcc,Female_HD_072_Female_NAcc,oligodendrocyte,oligodendrocyte,842,57.0,18.0,0.24
+rat,GSE330580 gated,mPFC and NAcc,Female_LD_041_Female_mPFC,astrocyte,astrocyte,257,20.0,3.0,0.1304347826086956
+rat,GSE330580 gated,mPFC and NAcc,Female_LD_041_Female_mPFC,neuron,neuron,5492,1789.0,43.0,0.023471615720524
+rat,GSE330580 gated,mPFC and NAcc,Female_LD_042_Female_NAcc,astrocyte,astrocyte,190,33.0,5.0,0.131578947368421
+rat,GSE330580 gated,mPFC and NAcc,Female_LD_042_Female_NAcc,neuron,neuron,2619,1076.0,426.0,0.2836218375499334
+rat,GSE330580 gated,mPFC and NAcc,Female_LD_042_Female_NAcc,oligodendrocyte,oligodendrocyte,1292,117.0,53.0,0.3117647058823529
+rat,GSE330580 gated,mPFC and NAcc,Female_LD_047_Female_mPFC,astrocyte,astrocyte,181,16.0,5.0,0.238095238095238
+rat,GSE330580 gated,mPFC and NAcc,Female_LD_047_Female_mPFC,neuron,neuron,2408,977.0,29.0,0.0288270377733598
+rat,GSE330580 gated,mPFC and NAcc,Female_LD_047_Female_mPFC,oligodendrocyte,oligodendrocyte,899,59.0,17.0,0.2236842105263158
+rat,GSE330580 gated,mPFC and NAcc,Female_LD_048_Female_NAcc,astrocyte,astrocyte,385,50.0,9.0,0.1525423728813559
+rat,GSE330580 gated,mPFC and NAcc,Female_LD_048_Female_NAcc,neuron,neuron,4623,1982.0,610.0,0.2353395061728395
+rat,GSE330580 gated,mPFC and NAcc,Female_LD_048_Female_NAcc,oligodendrocyte,oligodendrocyte,1213,97.0,49.0,0.3356164383561644
+rat,GSE330580 gated,mPFC and NAcc,Female_LD_069_Female_mPFC,neuron,neuron,969,643.0,44.0,0.0640465793304221
+rat,GSE330580 gated,mPFC and NAcc,Female_LD_070_Female_NAcc,astrocyte,astrocyte,341,42.0,11.0,0.2075471698113207
+rat,GSE330580 gated,mPFC and NAcc,Female_LD_070_Female_NAcc,neuron,neuron,4155,1707.0,450.0,0.2086230876216968
+rat,GSE330580 gated,mPFC and NAcc,Female_LD_070_Female_NAcc,oligodendrocyte,oligodendrocyte,560,50.0,17.0,0.2537313432835821
+rat,GSE330580 gated,mPFC and NAcc,Male_HD_005_Male_mPFC,neuron,neuron,2959,644.0,39.0,0.0571010248901903
+rat,GSE330580 gated,mPFC and NAcc,Male_HD_006_Male_NAcc,neuron,neuron,2884,552.0,311.0,0.3603707995365006
+rat,GSE330580 gated,mPFC and NAcc,Male_HD_006_Male_NAcc,oligodendrocyte,oligodendrocyte,1082,55.0,33.0,0.375
+rat,GSE330580 gated,mPFC and NAcc,Male_HD_017_Male_mPFC,astrocyte,astrocyte,149,16.0,4.0,0.2
+rat,GSE330580 gated,mPFC and NAcc,Male_HD_017_Male_mPFC,neuron,neuron,2292,1074.0,34.0,0.0306859205776173
+rat,GSE330580 gated,mPFC and NAcc,Male_HD_018_Male_NAcc,astrocyte,astrocyte,186,24.0,11.0,0.3142857142857143
+rat,GSE330580 gated,mPFC and NAcc,Male_HD_018_Male_NAcc,neuron,neuron,2400,1294.0,291.0,0.183596214511041
+rat,GSE330580 gated,mPFC and NAcc,Male_HD_018_Male_NAcc,oligodendrocyte,oligodendrocyte,758,88.0,28.0,0.2413793103448276
+rat,GSE330580 gated,mPFC and NAcc,Male_HD_039_Male_mPFC,astrocyte,astrocyte,188,28.0,2.0,0.0666666666666666
+rat,GSE330580 gated,mPFC and NAcc,Male_HD_039_Male_mPFC,neuron,neuron,3761,1895.0,41.0,0.0211776859504132
+rat,GSE330580 gated,mPFC and NAcc,Male_HD_039_Male_mPFC,oligodendrocyte,oligodendrocyte,180,24.0,6.0,0.2
+rat,GSE330580 gated,mPFC and NAcc,Male_HD_040_Male_NAcc,astrocyte,astrocyte,188,29.0,7.0,0.1944444444444444
+rat,GSE330580 gated,mPFC and NAcc,Male_HD_040_Male_NAcc,neuron,neuron,2623,1106.0,362.0,0.2465940054495912
+rat,GSE330580 gated,mPFC and NAcc,Male_HD_040_Male_NAcc,oligodendrocyte,oligodendrocyte,1392,124.0,66.0,0.3473684210526316
+rat,GSE330580 gated,mPFC and NAcc,Male_LD_015_Male_mPFC,neuron,neuron,1444,447.0,20.0,0.0428265524625267
+rat,GSE330580 gated,mPFC and NAcc,Male_LD_015_Male_mPFC,oligodendrocyte,oligodendrocyte,214,21.0,4.0,0.16
+rat,GSE330580 gated,mPFC and NAcc,Male_LD_016_Male_NAcc,astrocyte,astrocyte,80,17.0,4.0,0.1904761904761904
+rat,GSE330580 gated,mPFC and NAcc,Male_LD_016_Male_NAcc,neuron,neuron,976,449.0,185.0,0.2917981072555205
+rat,GSE330580 gated,mPFC and NAcc,Male_LD_016_Male_NAcc,oligodendrocyte,oligodendrocyte,1754,208.0,88.0,0.2972972972972973
+rat,GSE330580 gated,mPFC and NAcc,Male_LD_027_Male_mPFC,neuron,neuron,6092,1301.0,50.0,0.0370096225018504
+rat,GSE330580 gated,mPFC and NAcc,Male_LD_028_Male_NAcc,neuron,neuron,6957,1662.0,564.0,0.2533692722371967
+rat,GSE330580 gated,mPFC and NAcc,Male_LD_029_Male_mPFC,neuron,neuron,2900,862.0,18.0,0.0204545454545454
+rat,GSE330580 gated,mPFC and NAcc,Male_LD_029_Male_mPFC,oligodendrocyte,oligodendrocyte,458,25.0,6.0,0.1935483870967742
+rat,GSE330580 gated,mPFC and NAcc,Male_LD_030_Male_NAcc,astrocyte,astrocyte,312,39.0,12.0,0.2352941176470588
+rat,GSE330580 gated,mPFC and NAcc,Male_LD_030_Male_NAcc,neuron,neuron,5359,2260.0,556.0,0.1974431818181818
+rat,GSE330580 gated,mPFC and NAcc,Male_LD_030_Male_NAcc,oligodendrocyte,oligodendrocyte,678,71.0,26.0,0.268041237113402
+zebrafish,Zebrahub,whole embryo,TDR18,ectodermal cell,ectodermal cell,76,166.0,155.0,0.4828660436137071
+zebrafish,Zebrahub,whole embryo,TDR18,embryonic cell,embryonic cell,28,78.0,127.0,0.6195121951219512
+zebrafish,Zebrahub,whole embryo,TDR18,endodermal cell,endodermal cell,31,29.0,37.0,0.5606060606060606
+zebrafish,Zebrahub,whole embryo,TDR18,epidermal cell,epidermal cell,169,322.0,243.0,0.4300884955752212
+zebrafish,Zebrahub,whole embryo,TDR18,ionocyte progenitor cell,ionocyte progenitor cell,6,18.0,8.0,0.3076923076923077
+zebrafish,Zebrahub,whole embryo,TDR18,lateral mesodermal cell,lateral mesodermal cell,91,119.0,329.0,0.734375
+zebrafish,Zebrahub,whole embryo,TDR18,mesodermal cell,mesodermal cell,165,200.0,529.0,0.7256515775034293
+zebrafish,Zebrahub,whole embryo,TDR18,paraxial cell,paraxial cell,56,73.0,213.0,0.7447552447552448
+zebrafish,Zebrahub,whole embryo,TDR18,peridermal cell,peridermal cell,66,426.0,20.0,0.0448430493273542
+zebrafish,Zebrahub,whole embryo,TDR18,primary neuron,primary neuron,56,148.0,321.0,0.6844349680170576
+zebrafish,Zebrahub,whole embryo,TDR18,primordial germ cell,primordial germ cell,5,1.0,30.0,0.967741935483871
+zebrafish,Zebrahub,whole embryo,TDR18,unknown,unknown,1268,2212.0,5101.0,0.6975249555585943
+zebrafish,Zebrahub,whole embryo,TDR19,ectodermal cell,ectodermal cell,24,42.0,37.0,0.4683544303797468
+zebrafish,Zebrahub,whole embryo,TDR19,endodermal cell,endodermal cell,14,19.0,15.0,0.4411764705882353
+zebrafish,Zebrahub,whole embryo,TDR19,epidermal cell,epidermal cell,86,215.0,92.0,0.2996742671009772
+zebrafish,Zebrahub,whole embryo,TDR19,lateral mesodermal cell,lateral mesodermal cell,34,38.0,139.0,0.7853107344632768
+zebrafish,Zebrahub,whole embryo,TDR19,mesodermal cell,mesodermal cell,22,37.0,71.0,0.6574074074074074
+zebrafish,Zebrahub,whole embryo,TDR19,paraxial cell,paraxial cell,30,44.0,125.0,0.7396449704142012
+zebrafish,Zebrahub,whole embryo,TDR19,peridermal cell,peridermal cell,13,61.0,1.0,0.0161290322580645
+zebrafish,Zebrahub,whole embryo,TDR19,primary neuron,primary neuron,15,53.0,80.0,0.6015037593984962
+zebrafish,Zebrahub,whole embryo,TDR19,primordial germ cell,primordial germ cell,9,7.0,54.0,0.8852459016393442
+zebrafish,Zebrahub,whole embryo,TDR19,unknown,unknown,573,1155.0,2266.0,0.662379421221865
+zebrafish,Zebrahub,whole embryo,TDR21,ectodermal cell,ectodermal cell,19,44.0,49.0,0.5268817204301075
+zebrafish,Zebrahub,whole embryo,TDR21,embryonic cell,embryonic cell,8,17.0,31.0,0.6458333333333334
+zebrafish,Zebrahub,whole embryo,TDR21,epidermal cell,epidermal cell,35,62.0,43.0,0.4095238095238095
+zebrafish,Zebrahub,whole embryo,TDR21,lateral mesodermal cell,lateral mesodermal cell,14,17.0,67.0,0.7976190476190477
+zebrafish,Zebrahub,whole embryo,TDR21,mesodermal cell,mesodermal cell,32,36.0,135.0,0.7894736842105263
+zebrafish,Zebrahub,whole embryo,TDR21,paraxial cell,paraxial cell,12,12.0,64.0,0.8421052631578947
+zebrafish,Zebrahub,whole embryo,TDR21,peridermal cell,peridermal cell,16,71.0,0.0,0.0
+zebrafish,Zebrahub,whole embryo,TDR21,primary neuron,primary neuron,20,66.0,116.0,0.6373626373626373
+zebrafish,Zebrahub,whole embryo,TDR21,primordial germ cell,primordial germ cell,3,8.0,23.0,0.7419354838709677
+zebrafish,Zebrahub,whole embryo,TDR21,unknown,unknown,357,656.0,1641.0,0.7144101001306051
+zebrafish,Zebrahub,whole embryo,TDR22,ectodermal cell,ectodermal cell,20,42.0,50.0,0.5434782608695652
+zebrafish,Zebrahub,whole embryo,TDR22,embryonic cell,embryonic cell,6,37.0,33.0,0.4714285714285714
+zebrafish,Zebrahub,whole embryo,TDR22,epidermal cell,epidermal cell,57,119.0,99.0,0.4541284403669725
+zebrafish,Zebrahub,whole embryo,TDR22,ionocyte progenitor cell,ionocyte progenitor cell,4,13.0,7.0,0.35
+zebrafish,Zebrahub,whole embryo,TDR22,lateral mesodermal cell,lateral mesodermal cell,12,9.0,57.0,0.8636363636363636
+zebrafish,Zebrahub,whole embryo,TDR22,mesodermal cell,mesodermal cell,15,15.0,52.0,0.7761194029850746
+zebrafish,Zebrahub,whole embryo,TDR22,paraxial cell,paraxial cell,17,17.0,96.0,0.8495575221238938
+zebrafish,Zebrahub,whole embryo,TDR22,peridermal cell,peridermal cell,19,96.0,2.0,0.0204081632653061
+zebrafish,Zebrahub,whole embryo,TDR22,primary neuron,primary neuron,10,26.0,59.0,0.6941176470588235
+zebrafish,Zebrahub,whole embryo,TDR22,unknown,unknown,328,651.0,1397.0,0.68212890625
+zebrafish,Zebrahub,whole embryo,TDR23,ectodermal cell,ectodermal cell,34,90.0,23.0,0.2035398230088495
+zebrafish,Zebrahub,whole embryo,TDR23,embryonic cell,embryonic cell,6,24.0,13.0,0.3513513513513513
+zebrafish,Zebrahub,whole embryo,TDR23,mesodermal cell,mesodermal cell,9,14.0,18.0,0.5625
+zebrafish,Zebrahub,whole embryo,TDR23,paraxial cell,paraxial cell,16,34.0,30.0,0.46875
+zebrafish,Zebrahub,whole embryo,TDR23,unknown,unknown,133,326.0,259.0,0.4427350427350427
+zebrafish,Zebrahub,whole embryo,TDR24,ectodermal cell,ectodermal cell,20,58.0,20.0,0.2564102564102564
+zebrafish,Zebrahub,whole embryo,TDR24,embryonic cell,embryonic cell,12,46.0,27.0,0.3698630136986301
+zebrafish,Zebrahub,whole embryo,TDR24,mesodermal cell,mesodermal cell,15,47.0,44.0,0.4835164835164835
+zebrafish,Zebrahub,whole embryo,TDR24,paraxial cell,paraxial cell,9,22.0,33.0,0.6
+zebrafish,Zebrahub,whole embryo,TDR24,unknown,unknown,125,362.0,301.0,0.4539969834087481
+zebrafish,Zebrahub,whole embryo,TDR25,ectodermal cell,ectodermal cell,40,67.0,21.0,0.2386363636363636
+zebrafish,Zebrahub,whole embryo,TDR25,embryonic cell,embryonic cell,13,18.0,24.0,0.5714285714285714
+zebrafish,Zebrahub,whole embryo,TDR25,mesodermal cell,mesodermal cell,34,47.0,65.0,0.5803571428571429
+zebrafish,Zebrahub,whole embryo,TDR25,paraxial cell,paraxial cell,13,12.0,26.0,0.6842105263157895
+zebrafish,Zebrahub,whole embryo,TDR25,unknown,unknown,193,290.0,231.0,0.4433781190019193
+zebrafish,Zebrahub,whole embryo,TDR26,ectodermal cell,ectodermal cell,95,188.0,61.0,0.2449799196787148
+zebrafish,Zebrahub,whole embryo,TDR26,embryonic cell,embryonic cell,31,81.0,66.0,0.4489795918367347
+zebrafish,Zebrahub,whole embryo,TDR26,mesodermal cell,mesodermal cell,48,93.0,111.0,0.5441176470588235
+zebrafish,Zebrahub,whole embryo,TDR26,paraxial cell,paraxial cell,39,59.0,50.0,0.4587155963302752
+zebrafish,Zebrahub,whole embryo,TDR26,unknown,unknown,366,666.0,723.0,0.5205183585313174
+zebrafish,Zebrahub,whole embryo,TDR27,cardiocyte,cardiocyte,10,6.0,22.0,0.7857142857142857
+zebrafish,Zebrahub,whole embryo,TDR27,embryonic cell,embryonic cell,32,82.0,98.0,0.5444444444444444
+zebrafish,Zebrahub,whole embryo,TDR27,epidermal cell,epidermal cell,39,110.0,45.0,0.2903225806451613
+zebrafish,Zebrahub,whole embryo,TDR27,lateral mesodermal cell,lateral mesodermal cell,60,164.0,155.0,0.4858934169278996
+zebrafish,Zebrahub,whole embryo,TDR27,paraxial cell,paraxial cell,19,9.0,88.0,0.9072164948453608
+zebrafish,Zebrahub,whole embryo,TDR27,peridermal cell,peridermal cell,104,702.0,23.0,0.0317241379310344
+zebrafish,Zebrahub,whole embryo,TDR27,unknown,unknown,1258,1621.0,4824.0,0.7484871993793638
+zebrafish,Zebrahub,whole embryo,TDR28,cardiocyte,cardiocyte,13,17.0,31.0,0.6458333333333334
+zebrafish,Zebrahub,whole embryo,TDR28,embryonic cell,embryonic cell,26,62.0,49.0,0.4414414414414414
+zebrafish,Zebrahub,whole embryo,TDR28,epidermal cell,epidermal cell,154,318.0,130.0,0.2901785714285714
+zebrafish,Zebrahub,whole embryo,TDR28,lateral mesodermal cell,lateral mesodermal cell,147,396.0,304.0,0.4342857142857143
+zebrafish,Zebrahub,whole embryo,TDR28,paraxial cell,paraxial cell,23,15.0,85.0,0.85
+zebrafish,Zebrahub,whole embryo,TDR28,peridermal cell,peridermal cell,104,648.0,38.0,0.0553935860058309
+zebrafish,Zebrahub,whole embryo,TDR28,unknown,unknown,1735,2280.0,5765.0,0.7165941578620261
+zebrafish,Zebrahub,whole embryo,TDR29,embryonic cell,embryonic cell,31,65.0,60.0,0.48
+zebrafish,Zebrahub,whole embryo,TDR29,epidermal cell,epidermal cell,74,155.0,64.0,0.2922374429223744
+zebrafish,Zebrahub,whole embryo,TDR29,lateral mesodermal cell,lateral mesodermal cell,56,138.0,109.0,0.4412955465587044
+zebrafish,Zebrahub,whole embryo,TDR29,paraxial cell,paraxial cell,98,66.0,299.0,0.8191780821917808
+zebrafish,Zebrahub,whole embryo,TDR29,peridermal cell,peridermal cell,81,513.0,26.0,0.0482374768089053
+zebrafish,Zebrahub,whole embryo,TDR29,unknown,unknown,1266,1626.0,4226.0,0.7221462747778538
+zebrafish,Zebrahub,whole embryo,TDR30,embryonic cell,embryonic cell,7,27.0,33.0,0.55
+zebrafish,Zebrahub,whole embryo,TDR30,epidermal cell,epidermal cell,35,104.0,22.0,0.1746031746031746
+zebrafish,Zebrahub,whole embryo,TDR30,lateral mesodermal cell,lateral mesodermal cell,23,61.0,48.0,0.4403669724770642
+zebrafish,Zebrahub,whole embryo,TDR30,paraxial cell,paraxial cell,18,12.0,82.0,0.8723404255319149
+zebrafish,Zebrahub,whole embryo,TDR30,peridermal cell,peridermal cell,28,204.0,6.0,0.0285714285714285
+zebrafish,Zebrahub,whole embryo,TDR30,unknown,unknown,446,591.0,1515.0,0.7193732193732194
+zebrafish,Zebrahub,whole embryo,TDR35,adaxial cell,adaxial cell,28,62.0,86.0,0.581081081081081
+zebrafish,Zebrahub,whole embryo,TDR35,ectodermal cell,ectodermal cell,85,218.0,98.0,0.310126582278481
+zebrafish,Zebrahub,whole embryo,TDR35,embryonic cell,embryonic cell,41,134.0,141.0,0.5127272727272727
+zebrafish,Zebrahub,whole embryo,TDR35,endodermal cell,endodermal cell,28,23.0,18.0,0.4390243902439024
+zebrafish,Zebrahub,whole embryo,TDR35,lateral mesodermal cell,lateral mesodermal cell,123,190.0,441.0,0.6988906497622821
+zebrafish,Zebrahub,whole embryo,TDR35,mesodermal cell,mesodermal cell,88,141.0,251.0,0.6403061224489796
+zebrafish,Zebrahub,whole embryo,TDR35,paraxial cell,paraxial cell,79,99.0,327.0,0.7676056338028169
+zebrafish,Zebrahub,whole embryo,TDR35,peridermal cell,peridermal cell,3,12.0,16.0,0.5714285714285714
+zebrafish,Zebrahub,whole embryo,TDR35,primordial germ cell,primordial germ cell,4,5.0,31.0,0.8611111111111112
+zebrafish,Zebrahub,whole embryo,TDR35,unknown,unknown,725,1953.0,2762.0,0.5857900318133616
+zebrafish,Zebrahub,whole embryo,TDR36,adaxial cell,adaxial cell,48,178.0,185.0,0.509641873278237
+zebrafish,Zebrahub,whole embryo,TDR36,ectodermal cell,ectodermal cell,173,666.0,272.0,0.2899786780383795
+zebrafish,Zebrahub,whole embryo,TDR36,embryonic cell,embryonic cell,56,260.0,194.0,0.4273127753303964
+zebrafish,Zebrahub,whole embryo,TDR36,endodermal cell,endodermal cell,31,38.0,38.0,0.5
+zebrafish,Zebrahub,whole embryo,TDR36,lateral mesodermal cell,lateral mesodermal cell,115,245.0,404.0,0.6224961479198767
+zebrafish,Zebrahub,whole embryo,TDR36,mesodermal cell,mesodermal cell,166,369.0,427.0,0.5364321608040201
+zebrafish,Zebrahub,whole embryo,TDR36,paraxial cell,paraxial cell,78,188.0,292.0,0.6083333333333333
+zebrafish,Zebrahub,whole embryo,TDR36,peridermal cell,peridermal cell,34,145.0,111.0,0.43359375
+zebrafish,Zebrahub,whole embryo,TDR36,primordial germ cell,primordial germ cell,5,11.0,20.0,0.6451612903225806
+zebrafish,Zebrahub,whole embryo,TDR36,unknown,unknown,1432,5075.0,5410.0,0.5159752026704817
+zebrafish,Zebrahub,whole embryo,TDR37,adaxial cell,adaxial cell,63,153.0,229.0,0.599476439790576
+zebrafish,Zebrahub,whole embryo,TDR37,ectodermal cell,ectodermal cell,140,428.0,190.0,0.3074433656957929
+zebrafish,Zebrahub,whole embryo,TDR37,embryonic cell,embryonic cell,65,219.0,231.0,0.5133333333333333
+zebrafish,Zebrahub,whole embryo,TDR37,endodermal cell,endodermal cell,75,102.0,112.0,0.5233644859813084
+zebrafish,Zebrahub,whole embryo,TDR37,lateral mesodermal cell,lateral mesodermal cell,148,216.0,443.0,0.6722306525037937
+zebrafish,Zebrahub,whole embryo,TDR37,mesodermal cell,mesodermal cell,136,228.0,407.0,0.6409448818897637
+zebrafish,Zebrahub,whole embryo,TDR37,paraxial cell,paraxial cell,100,115.0,375.0,0.7653061224489796
+zebrafish,Zebrahub,whole embryo,TDR37,peridermal cell,peridermal cell,30,125.0,117.0,0.4834710743801653
+zebrafish,Zebrahub,whole embryo,TDR37,primordial germ cell,primordial germ cell,7,12.0,38.0,0.76
+zebrafish,Zebrahub,whole embryo,TDR37,unknown,unknown,1317,3774.0,4790.0,0.5593180756655768
+zebrafish,Zebrahub,whole embryo,TDR38,adaxial cell,adaxial cell,23,34.0,75.0,0.6880733944954128
+zebrafish,Zebrahub,whole embryo,TDR38,ectodermal cell,ectodermal cell,123,368.0,172.0,0.3185185185185185
+zebrafish,Zebrahub,whole embryo,TDR38,embryonic cell,embryonic cell,28,81.0,78.0,0.490566037735849
+zebrafish,Zebrahub,whole embryo,TDR38,endodermal cell,endodermal cell,34,43.0,26.0,0.3768115942028985
+zebrafish,Zebrahub,whole embryo,TDR38,lateral mesodermal cell,lateral mesodermal cell,90,103.0,291.0,0.7385786802030457
+zebrafish,Zebrahub,whole embryo,TDR38,mesodermal cell,mesodermal cell,82,132.0,212.0,0.6162790697674418
+zebrafish,Zebrahub,whole embryo,TDR38,paraxial cell,paraxial cell,54,58.0,179.0,0.7552742616033755
+zebrafish,Zebrahub,whole embryo,TDR38,peridermal cell,peridermal cell,21,90.0,85.0,0.4857142857142857
+zebrafish,Zebrahub,whole embryo,TDR38,unknown,unknown,819,2344.0,3031.0,0.563906976744186
+zebrafish,Zebrahub,whole embryo,TDR39,adaxial cell,adaxial cell,37,40.0,65.0,0.6190476190476191
+zebrafish,Zebrahub,whole embryo,TDR39,cardiocyte,cardiocyte,89,77.0,275.0,0.78125
+zebrafish,Zebrahub,whole embryo,TDR39,common myeloid progenitor,common myeloid progenitor,13,24.0,35.0,0.5932203389830508
+zebrafish,Zebrahub,whole embryo,TDR39,ectodermal cell,ectodermal cell,26,62.0,21.0,0.253012048192771
+zebrafish,Zebrahub,whole embryo,TDR39,embryonic cell,embryonic cell,72,135.0,225.0,0.625
+zebrafish,Zebrahub,whole embryo,TDR39,hatching gland cell,hatching gland cell,11,92.0,13.0,0.1238095238095238
+zebrafish,Zebrahub,whole embryo,TDR39,lateral mesodermal cell,lateral mesodermal cell,53,45.0,176.0,0.7963800904977375
+zebrafish,Zebrahub,whole embryo,TDR39,mesodermal cell,mesodermal cell,89,57.0,264.0,0.822429906542056
+zebrafish,Zebrahub,whole embryo,TDR39,paraxial cell,paraxial cell,103,53.0,317.0,0.8567567567567568
+zebrafish,Zebrahub,whole embryo,TDR39,peridermal cell,peridermal cell,200,420.0,254.0,0.3768545994065282
+zebrafish,Zebrahub,whole embryo,TDR39,unknown,unknown,817,1066.0,3244.0,0.7526682134570766
+zebrafish,Zebrahub,whole embryo,TDR40,adaxial cell,adaxial cell,40,69.0,62.0,0.4732824427480916
+zebrafish,Zebrahub,whole embryo,TDR40,cardiocyte,cardiocyte,67,37.0,130.0,0.7784431137724551
+zebrafish,Zebrahub,whole embryo,TDR40,common myeloid progenitor,common myeloid progenitor,11,21.0,23.0,0.5227272727272727
+zebrafish,Zebrahub,whole embryo,TDR40,ectodermal cell,ectodermal cell,20,64.0,27.0,0.2967032967032967
+zebrafish,Zebrahub,whole embryo,TDR40,embryonic cell,embryonic cell,56,102.0,116.0,0.5321100917431193
+zebrafish,Zebrahub,whole embryo,TDR40,hatching gland cell,hatching gland cell,15,99.0,4.0,0.0388349514563106
+zebrafish,Zebrahub,whole embryo,TDR40,lateral mesodermal cell,lateral mesodermal cell,50,32.0,108.0,0.7714285714285715
+zebrafish,Zebrahub,whole embryo,TDR40,mesodermal cell,mesodermal cell,141,83.0,282.0,0.7726027397260274
+zebrafish,Zebrahub,whole embryo,TDR40,paraxial cell,paraxial cell,132,76.0,307.0,0.8015665796344648
+zebrafish,Zebrahub,whole embryo,TDR40,peridermal cell,peridermal cell,144,280.0,189.0,0.4029850746268656
+zebrafish,Zebrahub,whole embryo,TDR40,unknown,unknown,1014,1305.0,2875.0,0.687799043062201
+zebrafish,Zebrahub,whole embryo,TDR41,adaxial cell,adaxial cell,45,56.0,94.0,0.6266666666666667
+zebrafish,Zebrahub,whole embryo,TDR41,cardiocyte,cardiocyte,79,60.0,167.0,0.73568281938326
+zebrafish,Zebrahub,whole embryo,TDR41,common myeloid progenitor,common myeloid progenitor,24,22.0,42.0,0.65625
+zebrafish,Zebrahub,whole embryo,TDR41,ectodermal cell,ectodermal cell,45,106.0,79.0,0.427027027027027
+zebrafish,Zebrahub,whole embryo,TDR41,embryonic cell,embryonic cell,92,183.0,244.0,0.5714285714285714
+zebrafish,Zebrahub,whole embryo,TDR41,hatching gland cell,hatching gland cell,19,110.0,12.0,0.0983606557377049
+zebrafish,Zebrahub,whole embryo,TDR41,lateral mesodermal cell,lateral mesodermal cell,63,52.0,147.0,0.7386934673366834
+zebrafish,Zebrahub,whole embryo,TDR41,mesodermal cell,mesodermal cell,217,130.0,481.0,0.7872340425531915
+zebrafish,Zebrahub,whole embryo,TDR41,paraxial cell,paraxial cell,140,89.0,288.0,0.7639257294429708
+zebrafish,Zebrahub,whole embryo,TDR41,peridermal cell,peridermal cell,262,418.0,481.0,0.5350389321468298
+zebrafish,Zebrahub,whole embryo,TDR41,unknown,unknown,1331,1672.0,4100.0,0.7103257103257103
+zebrafish,Zebrahub,whole embryo,TDR42,adaxial cell,adaxial cell,15,14.0,12.0,0.4615384615384615
+zebrafish,Zebrahub,whole embryo,TDR42,cardiocyte,cardiocyte,50,31.0,90.0,0.743801652892562
+zebrafish,Zebrahub,whole embryo,TDR42,common myeloid progenitor,common myeloid progenitor,6,11.0,16.0,0.5925925925925926
+zebrafish,Zebrahub,whole embryo,TDR42,ectodermal cell,ectodermal cell,42,92.0,47.0,0.3381294964028777
+zebrafish,Zebrahub,whole embryo,TDR42,embryonic cell,embryonic cell,51,105.0,122.0,0.5374449339207048
+zebrafish,Zebrahub,whole embryo,TDR42,hatching gland cell,hatching gland cell,3,24.0,1.0,0.04
+zebrafish,Zebrahub,whole embryo,TDR42,lateral mesodermal cell,lateral mesodermal cell,19,12.0,50.0,0.8064516129032258
+zebrafish,Zebrahub,whole embryo,TDR42,mesodermal cell,mesodermal cell,65,39.0,181.0,0.8227272727272728
+zebrafish,Zebrahub,whole embryo,TDR42,paraxial cell,paraxial cell,35,11.0,94.0,0.8952380952380953
+zebrafish,Zebrahub,whole embryo,TDR42,peridermal cell,peridermal cell,117,179.0,139.0,0.4371069182389937
+zebrafish,Zebrahub,whole embryo,TDR42,unknown,unknown,377,454.0,1191.0,0.7240121580547112
+zebrafish,Zebrahub,whole embryo,TDR43,endodermal cell,endodermal cell,91,66.0,346.0,0.8398058252427184
+zebrafish,Zebrahub,whole embryo,TDR43,epidermal cell,epidermal cell,63,207.0,46.0,0.1818181818181818
+zebrafish,Zebrahub,whole embryo,TDR43,epithelial cell,epithelial cell,46,126.0,126.0,0.5
+zebrafish,Zebrahub,whole embryo,TDR43,hatching gland cell,hatching gland cell,11,64.0,5.0,0.072463768115942
+zebrafish,Zebrahub,whole embryo,TDR43,mesodermal cell,mesodermal cell,119,90.0,349.0,0.7949886104783599
+zebrafish,Zebrahub,whole embryo,TDR43,neuron,neuron,153,359.0,853.0,0.7037953795379538
+zebrafish,Zebrahub,whole embryo,TDR43,peridermal cell,peridermal cell,5,22.0,0.0,0.0
+zebrafish,Zebrahub,whole embryo,TDR43,pigment cell,pigment cell,20,36.0,77.0,0.6814159292035398
+zebrafish,Zebrahub,whole embryo,TDR43,unknown,unknown,2199,3117.0,7139.0,0.6960803432137286
+zebrafish,Zebrahub,whole embryo,TDR44,cardiac muscle cell,cardiac muscle cell,79,62.0,110.0,0.6395348837209303
+zebrafish,Zebrahub,whole embryo,TDR44,endodermal cell,endodermal cell,86,38.0,156.0,0.8041237113402062
+zebrafish,Zebrahub,whole embryo,TDR44,epidermal cell,epidermal cell,150,291.0,87.0,0.2301587301587301
+zebrafish,Zebrahub,whole embryo,TDR44,epithelial cell,epithelial cell,79,113.0,103.0,0.4768518518518518
+zebrafish,Zebrahub,whole embryo,TDR44,hatching gland cell,hatching gland cell,15,73.0,4.0,0.0519480519480519
+zebrafish,Zebrahub,whole embryo,TDR44,mesodermal cell,mesodermal cell,466,243.0,798.0,0.7665706051873199
+zebrafish,Zebrahub,whole embryo,TDR44,neuron,neuron,188,268.0,793.0,0.7474081055607917
+zebrafish,Zebrahub,whole embryo,TDR44,peridermal cell,peridermal cell,69,221.0,14.0,0.0595744680851063
+zebrafish,Zebrahub,whole embryo,TDR44,pigment cell,pigment cell,33,39.0,89.0,0.6953125
+zebrafish,Zebrahub,whole embryo,TDR44,unknown,unknown,3419,3076.0,6807.0,0.688758474147526
+zebrafish,Zebrahub,whole embryo,TDR45,cardiac muscle cell,cardiac muscle cell,34,15.0,55.0,0.7857142857142857
+zebrafish,Zebrahub,whole embryo,TDR45,endodermal cell,endodermal cell,9,7.0,21.0,0.75
+zebrafish,Zebrahub,whole embryo,TDR45,epidermal cell,epidermal cell,72,114.0,70.0,0.3804347826086957
+zebrafish,Zebrahub,whole embryo,TDR45,epithelial cell,epithelial cell,78,87.0,98.0,0.5297297297297298
+zebrafish,Zebrahub,whole embryo,TDR45,hatching gland cell,hatching gland cell,18,56.0,15.0,0.2112676056338028
+zebrafish,Zebrahub,whole embryo,TDR45,mesodermal cell,mesodermal cell,66,27.0,120.0,0.8163265306122449
+zebrafish,Zebrahub,whole embryo,TDR45,neuron,neuron,81,85.0,336.0,0.7980997624703088
+zebrafish,Zebrahub,whole embryo,TDR45,pigment cell,pigment cell,6,11.0,16.0,0.5925925925925926
+zebrafish,Zebrahub,whole embryo,TDR45,unknown,unknown,1073,899.0,2135.0,0.7036914963744232
+zebrafish,Zebrahub,whole embryo,TDR46,cardiac muscle cell,cardiac muscle cell,47,26.0,81.0,0.7570093457943925
+zebrafish,Zebrahub,whole embryo,TDR46,embryonic cell,embryonic cell,45,86.0,343.0,0.7995337995337995
+zebrafish,Zebrahub,whole embryo,TDR46,endodermal cell,endodermal cell,24,9.0,43.0,0.8269230769230769
+zebrafish,Zebrahub,whole embryo,TDR46,epidermal cell,epidermal cell,146,255.0,208.0,0.4492440604751619
+zebrafish,Zebrahub,whole embryo,TDR46,epithelial cell,epithelial cell,130,155.0,278.0,0.6420323325635104
+zebrafish,Zebrahub,whole embryo,TDR46,hatching gland cell,hatching gland cell,37,102.0,37.0,0.2661870503597122
+zebrafish,Zebrahub,whole embryo,TDR46,mesodermal cell,mesodermal cell,155,86.0,415.0,0.8283433133732535
+zebrafish,Zebrahub,whole embryo,TDR46,neuron,neuron,388,433.0,1756.0,0.8021927820922796
+zebrafish,Zebrahub,whole embryo,TDR46,peridermal cell,peridermal cell,34,73.0,17.0,0.1888888888888888
+zebrafish,Zebrahub,whole embryo,TDR46,pigment cell,pigment cell,28,24.0,75.0,0.7575757575757576
+zebrafish,Zebrahub,whole embryo,TDR46,unknown,unknown,3142,2555.0,7350.0,0.7420494699646644
+zebrafish,Zebrahub,whole embryo,TDR47,blood cell,blood cell,85,12.0,17.0,0.5862068965517241
+zebrafish,Zebrahub,whole embryo,TDR47,embryonic cell,embryonic cell,27,16.0,11.0,0.4074074074074074
+zebrafish,Zebrahub,whole embryo,TDR47,epithelial cell,epithelial cell,384,161.0,78.0,0.3263598326359833
+zebrafish,Zebrahub,whole embryo,TDR47,immature Schwann cell,immature Schwann cell,137,18.0,85.0,0.8252427184466019
+zebrafish,Zebrahub,whole embryo,TDR47,macrophage,macrophage,130,44.0,63.0,0.5887850467289719
+zebrafish,Zebrahub,whole embryo,TDR47,mesenchymal cell,mesenchymal cell,453,43.0,275.0,0.8647798742138365
+zebrafish,Zebrahub,whole embryo,TDR47,mesodermal cell,mesodermal cell,163,11.0,95.0,0.8962264150943396
+zebrafish,Zebrahub,whole embryo,TDR47,neuron,neuron,254,36.0,130.0,0.7831325301204819
+zebrafish,Zebrahub,whole embryo,TDR47,pigment cell,pigment cell,55,5.0,16.0,0.7619047619047619
+zebrafish,Zebrahub,whole embryo,TDR47,radial glial cell,astrocyte/radial glia,118,17.0,89.0,0.839622641509434
+zebrafish,Zebrahub,whole embryo,TDR47,skeletal muscle cell,skeletal muscle cell,209,46.0,148.0,0.7628865979381443
+zebrafish,Zebrahub,whole embryo,TDR47,unknown,unknown,3871,692.0,1770.0,0.718927701056052
+zebrafish,Zebrahub,whole embryo,TDR48,blood cell,blood cell,107,13.0,18.0,0.5806451612903226
+zebrafish,Zebrahub,whole embryo,TDR48,embryonic cell,embryonic cell,97,45.0,36.0,0.4444444444444444
+zebrafish,Zebrahub,whole embryo,TDR48,epithelial cell,epithelial cell,201,59.0,24.0,0.2891566265060241
+zebrafish,Zebrahub,whole embryo,TDR48,immature Schwann cell,immature Schwann cell,81,6.0,54.0,0.9
+zebrafish,Zebrahub,whole embryo,TDR48,macrophage,macrophage,78,28.0,50.0,0.6410256410256411
+zebrafish,Zebrahub,whole embryo,TDR48,melanocyte,melanocyte,78,5.0,19.0,0.7916666666666666
+zebrafish,Zebrahub,whole embryo,TDR48,mesenchymal cell,mesenchymal cell,188,11.0,104.0,0.9043478260869564
+zebrafish,Zebrahub,whole embryo,TDR48,mesodermal cell,mesodermal cell,267,17.0,125.0,0.8802816901408451
+zebrafish,Zebrahub,whole embryo,TDR48,neuron,neuron,276,24.0,174.0,0.8787878787878788
+zebrafish,Zebrahub,whole embryo,TDR48,radial glial cell,astrocyte/radial glia,435,45.0,293.0,0.8668639053254438
+zebrafish,Zebrahub,whole embryo,TDR48,skeletal muscle cell,skeletal muscle cell,145,19.0,63.0,0.7682926829268293
+zebrafish,Zebrahub,whole embryo,TDR48,unknown,unknown,3202,479.0,1282.0,0.7279954571266326
+zebrafish,Zebrahub,whole embryo,TDR48,xanthophore,xanthophore,43,4.0,18.0,0.8181818181818182
+zebrafish,Zebrahub,whole embryo,TDR49,embryonic cell,embryonic cell,26,10.0,12.0,0.5454545454545454
+zebrafish,Zebrahub,whole embryo,TDR49,mesenchymal cell,mesenchymal cell,87,5.0,75.0,0.9375
+zebrafish,Zebrahub,whole embryo,TDR49,mesodermal cell,mesodermal cell,74,5.0,50.0,0.9090909090909092
+zebrafish,Zebrahub,whole embryo,TDR49,neuron,neuron,21,4.0,21.0,0.84
+zebrafish,Zebrahub,whole embryo,TDR49,radial glial cell,astrocyte/radial glia,27,1.0,20.0,0.9523809523809524
+zebrafish,Zebrahub,whole embryo,TDR49,unknown,unknown,914,164.0,439.0,0.7280265339966833
+zebrafish,Zebrahub,whole embryo,TDR50,epithelial cell,epithelial cell,122,62.0,27.0,0.3033707865168539
+zebrafish,Zebrahub,whole embryo,TDR50,immature Schwann cell,immature Schwann cell,51,10.0,37.0,0.7872340425531915
+zebrafish,Zebrahub,whole embryo,TDR50,macrophage,macrophage,40,17.0,16.0,0.4848484848484848
+zebrafish,Zebrahub,whole embryo,TDR50,mesenchymal cell,mesenchymal cell,111,16.0,79.0,0.8315789473684211
+zebrafish,Zebrahub,whole embryo,TDR50,mesodermal cell,mesodermal cell,99,8.0,75.0,0.9036144578313252
+zebrafish,Zebrahub,whole embryo,TDR50,neuron,neuron,120,17.0,104.0,0.859504132231405
+zebrafish,Zebrahub,whole embryo,TDR50,radial glial cell,astrocyte/radial glia,83,13.0,70.0,0.8433734939759037
+zebrafish,Zebrahub,whole embryo,TDR50,skeletal muscle cell,skeletal muscle cell,122,24.0,125.0,0.8389261744966443
+zebrafish,Zebrahub,whole embryo,TDR50,unknown,unknown,2078,361.0,1389.0,0.7937142857142857
+zebrafish,Zebrahub,whole embryo,TDR51,blood cell,blood cell,92,15.0,11.0,0.4230769230769231
+zebrafish,Zebrahub,whole embryo,TDR51,embryonic cell,embryonic cell,121,13.0,19.0,0.59375
+zebrafish,Zebrahub,whole embryo,TDR51,epidermal cell,epidermal cell,1153,316.0,50.0,0.1366120218579235
+zebrafish,Zebrahub,whole embryo,TDR51,epithelial cell,epithelial cell,305,47.0,53.0,0.53
+zebrafish,Zebrahub,whole embryo,TDR51,glial cell,glial cell,99,9.0,19.0,0.6785714285714286
+zebrafish,Zebrahub,whole embryo,TDR51,hematopoietic stem cell,hematopoietic stem cell,143,50.0,48.0,0.4897959183673469
+zebrafish,Zebrahub,whole embryo,TDR51,integument ionocyte,integument ionocyte,32,20.0,1.0,0.0476190476190476
+zebrafish,Zebrahub,whole embryo,TDR51,macrophage,macrophage,187,30.0,55.0,0.6470588235294118
+zebrafish,Zebrahub,whole embryo,TDR51,mesodermal cell,mesodermal cell,254,10.0,52.0,0.8387096774193549
+zebrafish,Zebrahub,whole embryo,TDR51,myoblast,myoblast,281,32.0,69.0,0.6831683168316832
+zebrafish,Zebrahub,whole embryo,TDR51,neuron,neuron,208,29.0,78.0,0.7289719626168224
+zebrafish,Zebrahub,whole embryo,TDR51,neutrophil,neutrophil,107,29.0,33.0,0.532258064516129
+zebrafish,Zebrahub,whole embryo,TDR51,peridermal cell,peridermal cell,145,81.0,5.0,0.0581395348837209
+zebrafish,Zebrahub,whole embryo,TDR51,radial glial cell,astrocyte/radial glia,179,9.0,43.0,0.8269230769230769
+zebrafish,Zebrahub,whole embryo,TDR51,unknown,unknown,4451,425.0,886.0,0.6758199847444699
+zebrafish,Zebrahub,whole embryo,TDR52,blood cell,blood cell,129,32.0,6.0,0.1578947368421052
+zebrafish,Zebrahub,whole embryo,TDR52,embryonic cell,embryonic cell,98,18.0,29.0,0.6170212765957447
+zebrafish,Zebrahub,whole embryo,TDR52,epidermal cell,epidermal cell,1565,487.0,49.0,0.0914179104477612
+zebrafish,Zebrahub,whole embryo,TDR52,epithelial cell,epithelial cell,194,17.0,23.0,0.575
+zebrafish,Zebrahub,whole embryo,TDR52,hematopoietic stem cell,hematopoietic stem cell,42,12.0,9.0,0.4285714285714285
+zebrafish,Zebrahub,whole embryo,TDR52,integument ionocyte,integument ionocyte,76,52.0,2.0,0.037037037037037
+zebrafish,Zebrahub,whole embryo,TDR52,macrophage,macrophage,112,17.0,34.0,0.6666666666666666
+zebrafish,Zebrahub,whole embryo,TDR52,mesodermal cell,mesodermal cell,230,10.0,55.0,0.8461538461538461
+zebrafish,Zebrahub,whole embryo,TDR52,myoblast,myoblast,126,11.0,42.0,0.7924528301886793
+zebrafish,Zebrahub,whole embryo,TDR52,neuron,neuron,150,21.0,65.0,0.7558139534883721
+zebrafish,Zebrahub,whole embryo,TDR52,peridermal cell,peridermal cell,113,70.0,1.0,0.0140845070422535
+zebrafish,Zebrahub,whole embryo,TDR52,radial glial cell,astrocyte/radial glia,151,14.0,30.0,0.6818181818181818
+zebrafish,Zebrahub,whole embryo,TDR52,unknown,unknown,3430,357.0,705.0,0.6638418079096046
+zebrafish,Zebrahub,whole embryo,TDR53,embryonic cell,embryonic cell,176,23.0,30.0,0.5660377358490566
+zebrafish,Zebrahub,whole embryo,TDR53,epidermal cell,epidermal cell,996,258.0,40.0,0.1342281879194631
+zebrafish,Zebrahub,whole embryo,TDR53,epithelial cell,epithelial cell,217,34.0,38.0,0.5277777777777778
+zebrafish,Zebrahub,whole embryo,TDR53,hematopoietic stem cell,hematopoietic stem cell,92,47.0,30.0,0.3896103896103896
+zebrafish,Zebrahub,whole embryo,TDR53,integument ionocyte,integument ionocyte,69,35.0,0.0,0.0
+zebrafish,Zebrahub,whole embryo,TDR53,lens fiber cell,lens fiber cell,33,6.0,15.0,0.7142857142857143
+zebrafish,Zebrahub,whole embryo,TDR53,macrophage,macrophage,198,32.0,66.0,0.673469387755102
+zebrafish,Zebrahub,whole embryo,TDR53,mesodermal cell,mesodermal cell,344,15.0,77.0,0.8369565217391305
+zebrafish,Zebrahub,whole embryo,TDR53,myoblast,myoblast,186,20.0,28.0,0.5833333333333334
+zebrafish,Zebrahub,whole embryo,TDR53,neuron,neuron,130,10.0,43.0,0.8113207547169812
+zebrafish,Zebrahub,whole embryo,TDR53,neutrophil,neutrophil,70,20.0,26.0,0.5652173913043478
+zebrafish,Zebrahub,whole embryo,TDR53,peridermal cell,peridermal cell,241,118.0,2.0,0.0166666666666666
+zebrafish,Zebrahub,whole embryo,TDR53,radial glial cell,astrocyte/radial glia,194,3.0,43.0,0.9347826086956522
+zebrafish,Zebrahub,whole embryo,TDR53,unknown,unknown,2626,295.0,484.0,0.6213093709884467
+zebrafish,Zebrahub,whole embryo,TDR54,embryonic cell,embryonic cell,177,17.0,30.0,0.6382978723404256
+zebrafish,Zebrahub,whole embryo,TDR54,epidermal cell,epidermal cell,1160,253.0,40.0,0.136518771331058
+zebrafish,Zebrahub,whole embryo,TDR54,epithelial cell,epithelial cell,207,26.0,33.0,0.559322033898305
+zebrafish,Zebrahub,whole embryo,TDR54,macrophage,macrophage,112,29.0,32.0,0.5245901639344263
+zebrafish,Zebrahub,whole embryo,TDR54,muscle cell,muscle cell,56,4.0,17.0,0.8095238095238095
+zebrafish,Zebrahub,whole embryo,TDR54,neuron,neuron,61,8.0,18.0,0.6923076923076923
+zebrafish,Zebrahub,whole embryo,TDR54,neutrophil,neutrophil,36,15.0,14.0,0.4827586206896552
+zebrafish,Zebrahub,whole embryo,TDR54,peridermal cell,peridermal cell,166,103.0,3.0,0.0283018867924528
+zebrafish,Zebrahub,whole embryo,TDR54,radial glial cell,astrocyte/radial glia,188,5.0,31.0,0.8611111111111112
+zebrafish,Zebrahub,whole embryo,TDR54,unknown,unknown,2430,221.0,422.0,0.656298600311042
+zebrafish,Zebrahub,whole embryo,TDR67,epidermal cell,epidermal cell,215,161.0,8.0,0.0473372781065088
+zebrafish,Zebrahub,whole embryo,TDR67,epithelial cell,epithelial cell,36,78.0,3.0,0.037037037037037
+zebrafish,Zebrahub,whole embryo,TDR67,eye photoreceptor cell,eye photoreceptor cell,286,125.0,74.0,0.371859296482412
+zebrafish,Zebrahub,whole embryo,TDR67,mesenchymal cell,mesenchymal cell,172,22.0,66.0,0.75
+zebrafish,Zebrahub,whole embryo,TDR67,muscle cell,muscle cell,70,12.0,39.0,0.7647058823529411
+zebrafish,Zebrahub,whole embryo,TDR67,neuroblast,neuroblast,303,108.0,168.0,0.6086956521739131
+zebrafish,Zebrahub,whole embryo,TDR67,neuron,neuron,328,80.0,253.0,0.7597597597597597
+zebrafish,Zebrahub,whole embryo,TDR67,neutrophil,neutrophil,40,29.0,16.0,0.3555555555555555
+zebrafish,Zebrahub,whole embryo,TDR67,radial glial cell,astrocyte/radial glia,157,25.0,84.0,0.7706422018348624
+zebrafish,Zebrahub,whole embryo,TDR67,retinal rod cell,retinal rod cell,46,28.0,7.0,0.2
+zebrafish,Zebrahub,whole embryo,TDR67,unknown,unknown,3331,925.0,1723.0,0.650679758308157
+zebrafish,Zebrahub,whole embryo,TDR68,epidermal cell,epidermal cell,73,52.0,4.0,0.0714285714285714
+zebrafish,Zebrahub,whole embryo,TDR68,epithelial cell,epithelial cell,18,28.0,0.0,0.0
+zebrafish,Zebrahub,whole embryo,TDR68,eye photoreceptor cell,eye photoreceptor cell,53,28.0,17.0,0.3777777777777777
+zebrafish,Zebrahub,whole embryo,TDR68,mesenchymal cell,mesenchymal cell,98,8.0,36.0,0.8181818181818182
+zebrafish,Zebrahub,whole embryo,TDR68,muscle cell,muscle cell,25,6.0,27.0,0.8181818181818182
+zebrafish,Zebrahub,whole embryo,TDR68,neuroblast,neuroblast,123,43.0,97.0,0.6928571428571428
+zebrafish,Zebrahub,whole embryo,TDR68,neuron,neuron,263,75.0,258.0,0.7747747747747747
+zebrafish,Zebrahub,whole embryo,TDR68,neutrophil,neutrophil,24,15.0,18.0,0.5454545454545454
+zebrafish,Zebrahub,whole embryo,TDR68,radial glial cell,astrocyte/radial glia,158,32.0,143.0,0.8171428571428572
+zebrafish,Zebrahub,whole embryo,TDR68,unknown,unknown,1572,512.0,1133.0,0.6887537993920972
+zebrafish,Zebrahub,whole embryo,TDR69,epidermal cell,epidermal cell,285,198.0,34.0,0.146551724137931
+zebrafish,Zebrahub,whole embryo,TDR69,epithelial cell,epithelial cell,34,90.0,0.0,0.0
+zebrafish,Zebrahub,whole embryo,TDR69,eye photoreceptor cell,eye photoreceptor cell,284,134.0,90.0,0.4017857142857143
+zebrafish,Zebrahub,whole embryo,TDR69,glial cell,glial cell,59,14.0,40.0,0.7407407407407407
+zebrafish,Zebrahub,whole embryo,TDR69,mesenchymal cell,mesenchymal cell,389,42.0,185.0,0.8149779735682819
+zebrafish,Zebrahub,whole embryo,TDR69,muscle cell,muscle cell,79,25.0,47.0,0.6527777777777778
+zebrafish,Zebrahub,whole embryo,TDR69,neuroblast,neuroblast,295,128.0,153.0,0.5444839857651246
+zebrafish,Zebrahub,whole embryo,TDR69,neuron,neuron,734,201.0,650.0,0.763807285546416
+zebrafish,Zebrahub,whole embryo,TDR69,neutrophil,neutrophil,54,34.0,35.0,0.5072463768115942
+zebrafish,Zebrahub,whole embryo,TDR69,radial glial cell,astrocyte/radial glia,297,59.0,201.0,0.7730769230769231
+zebrafish,Zebrahub,whole embryo,TDR69,retinal rod cell,retinal rod cell,56,24.0,8.0,0.25
+zebrafish,Zebrahub,whole embryo,TDR69,unknown,unknown,5725,1790.0,3633.0,0.6699243960907247
+zebrafish,Zebrahub,whole embryo,TDR70,epidermal cell,epidermal cell,288,190.0,26.0,0.1203703703703703
+zebrafish,Zebrahub,whole embryo,TDR70,epithelial cell,epithelial cell,29,71.0,1.0,0.0138888888888888
+zebrafish,Zebrahub,whole embryo,TDR70,eye photoreceptor cell,eye photoreceptor cell,143,42.0,23.0,0.3538461538461538
+zebrafish,Zebrahub,whole embryo,TDR70,hematopoietic cell,hematopoietic cell,168,61.0,59.0,0.4916666666666666
+zebrafish,Zebrahub,whole embryo,TDR70,mesenchymal cell,mesenchymal cell,261,18.0,110.0,0.859375
+zebrafish,Zebrahub,whole embryo,TDR70,muscle cell,muscle cell,90,22.0,43.0,0.6615384615384615
+zebrafish,Zebrahub,whole embryo,TDR70,neuroblast,neuroblast,308,116.0,166.0,0.5886524822695035
+zebrafish,Zebrahub,whole embryo,TDR70,neuron,neuron,571,130.0,450.0,0.7758620689655172
+zebrafish,Zebrahub,whole embryo,TDR70,neutrophil,neutrophil,62,30.0,40.0,0.5714285714285714
+zebrafish,Zebrahub,whole embryo,TDR70,radial glial cell,astrocyte/radial glia,266,38.0,167.0,0.8146341463414634
+zebrafish,Zebrahub,whole embryo,TDR70,retinal rod cell,retinal rod cell,33,25.0,10.0,0.2857142857142857
+zebrafish,Zebrahub,whole embryo,TDR70,unknown,unknown,4225,1294.0,2313.0,0.6412531189354034
+zebrafish,Zebrahub,whole embryo,TDR71,amacrine cell,amacrine cell,124,6.0,66.0,0.9166666666666666
+zebrafish,Zebrahub,whole embryo,TDR71,epidermal cell,epidermal cell,290,105.0,9.0,0.0789473684210526
+zebrafish,Zebrahub,whole embryo,TDR71,hematopoietic cell,hematopoietic cell,148,134.0,57.0,0.2984293193717277
+zebrafish,Zebrahub,whole embryo,TDR71,ionocyte,ionocyte,32,22.0,1.0,0.0434782608695652
+zebrafish,Zebrahub,whole embryo,TDR71,kidney cell,kidney cell,91,111.0,0.0,0.0
+zebrafish,Zebrahub,whole embryo,TDR71,lens fiber cell,lens fiber cell,46,5.0,16.0,0.7619047619047619
+zebrafish,Zebrahub,whole embryo,TDR71,macrophage,macrophage,47,14.0,22.0,0.6111111111111112
+zebrafish,Zebrahub,whole embryo,TDR71,midbrain interneuron,midbrain interneuron,14,16.0,7.0,0.3043478260869565
+zebrafish,Zebrahub,whole embryo,TDR71,myoblast,myoblast,124,10.0,17.0,0.6296296296296297
+zebrafish,Zebrahub,whole embryo,TDR71,neuronal stem cell,neuronal stem cell,66,7.0,27.0,0.7941176470588235
+zebrafish,Zebrahub,whole embryo,TDR71,neutrophil,neutrophil,58,28.0,32.0,0.5333333333333333
+zebrafish,Zebrahub,whole embryo,TDR71,oligodendrocyte,oligodendrocyte,211,8.0,48.0,0.8571428571428571
+zebrafish,Zebrahub,whole embryo,TDR71,radial glial cell,astrocyte/radial glia,60,4.0,28.0,0.875
+zebrafish,Zebrahub,whole embryo,TDR71,retinal cone cell,retinal cone cell,324,9.0,67.0,0.881578947368421
+zebrafish,Zebrahub,whole embryo,TDR71,retinal ganglion cell,retinal ganglion cell,48,7.0,50.0,0.8771929824561403
+zebrafish,Zebrahub,whole embryo,TDR71,retinal rod cell,retinal rod cell,82,5.0,18.0,0.782608695652174
+zebrafish,Zebrahub,whole embryo,TDR71,unknown,unknown,2376,238.0,573.0,0.7065351418002466
+zebrafish,Zebrahub,whole embryo,TDR72,amacrine cell,amacrine cell,73,6.0,46.0,0.8846153846153846
+zebrafish,Zebrahub,whole embryo,TDR72,cone retinal bipolar cell,cone retinal bipolar cell,160,19.0,39.0,0.6724137931034483
+zebrafish,Zebrahub,whole embryo,TDR72,epidermal cell,epidermal cell,108,42.0,6.0,0.125
+zebrafish,Zebrahub,whole embryo,TDR72,hematopoietic cell,hematopoietic cell,36,25.0,19.0,0.4318181818181818
+zebrafish,Zebrahub,whole embryo,TDR72,kidney cell,kidney cell,23,45.0,2.0,0.0425531914893617
+zebrafish,Zebrahub,whole embryo,TDR72,midbrain interneuron,midbrain interneuron,21,21.0,15.0,0.4166666666666667
+zebrafish,Zebrahub,whole embryo,TDR72,neuronal stem cell,neuronal stem cell,121,23.0,73.0,0.7604166666666666
+zebrafish,Zebrahub,whole embryo,TDR72,oligodendrocyte,oligodendrocyte,100,8.0,36.0,0.8181818181818182
+zebrafish,Zebrahub,whole embryo,TDR72,retinal cone cell,retinal cone cell,162,12.0,37.0,0.7551020408163265
+zebrafish,Zebrahub,whole embryo,TDR72,retinal rod cell,retinal rod cell,61,7.0,13.0,0.65
+zebrafish,Zebrahub,whole embryo,TDR72,unknown,unknown,1247,220.0,572.0,0.7222222222222222
+zebrafish,Zebrahub,whole embryo,TDR73,amacrine cell,amacrine cell,87,2.0,29.0,0.935483870967742
+zebrafish,Zebrahub,whole embryo,TDR73,epidermal cell,epidermal cell,388,79.0,5.0,0.0595238095238095
+zebrafish,Zebrahub,whole embryo,TDR73,hematopoietic cell,hematopoietic cell,71,28.0,19.0,0.4042553191489361
+zebrafish,Zebrahub,whole embryo,TDR73,ionocyte,ionocyte,42,26.0,0.0,0.0
+zebrafish,Zebrahub,whole embryo,TDR73,kidney cell,kidney cell,85,86.0,1.0,0.0114942528735632
+zebrafish,Zebrahub,whole embryo,TDR73,lens fiber cell,lens fiber cell,47,5.0,18.0,0.782608695652174
+zebrafish,Zebrahub,whole embryo,TDR73,macrophage,macrophage,45,15.0,16.0,0.5161290322580645
+zebrafish,Zebrahub,whole embryo,TDR73,midbrain interneuron,midbrain interneuron,50,37.0,27.0,0.421875
+zebrafish,Zebrahub,whole embryo,TDR73,muscle cell,muscle cell,284,7.0,27.0,0.7941176470588235
+zebrafish,Zebrahub,whole embryo,TDR73,myoblast,myoblast,182,14.0,26.0,0.65
+zebrafish,Zebrahub,whole embryo,TDR73,neutrophil,neutrophil,55,21.0,21.0,0.5
+zebrafish,Zebrahub,whole embryo,TDR73,oligodendrocyte,oligodendrocyte,199,13.0,41.0,0.7592592592592593
+zebrafish,Zebrahub,whole embryo,TDR73,radial glial cell,astrocyte/radial glia,48,8.0,14.0,0.6363636363636364
+zebrafish,Zebrahub,whole embryo,TDR73,retinal ganglion cell,retinal ganglion cell,30,2.0,25.0,0.925925925925926
+zebrafish,Zebrahub,whole embryo,TDR73,unknown,unknown,4093,302.0,682.0,0.693089430894309
+zebrafish,Zebrahub,whole embryo,TDR74,Muller cell,Muller cell,51,3.0,17.0,0.85
+zebrafish,Zebrahub,whole embryo,TDR74,amacrine cell,amacrine cell,230,17.0,105.0,0.860655737704918
+zebrafish,Zebrahub,whole embryo,TDR74,cone retinal bipolar cell,cone retinal bipolar cell,330,19.0,52.0,0.7323943661971831
+zebrafish,Zebrahub,whole embryo,TDR74,epidermal cell,epidermal cell,373,119.0,6.0,0.048
+zebrafish,Zebrahub,whole embryo,TDR74,hematopoietic cell,hematopoietic cell,224,212.0,93.0,0.3049180327868852
+zebrafish,Zebrahub,whole embryo,TDR74,ionocyte,ionocyte,71,36.0,3.0,0.0769230769230769
+zebrafish,Zebrahub,whole embryo,TDR74,kidney cell,kidney cell,114,148.0,1.0,0.0067114093959731
+zebrafish,Zebrahub,whole embryo,TDR74,macrophage,macrophage,110,31.0,42.0,0.5753424657534246
+zebrafish,Zebrahub,whole embryo,TDR74,midbrain interneuron,midbrain interneuron,39,26.0,19.0,0.4222222222222222
+zebrafish,Zebrahub,whole embryo,TDR74,myoblast,myoblast,138,3.0,18.0,0.8571428571428571
+zebrafish,Zebrahub,whole embryo,TDR74,neuronal stem cell,neuronal stem cell,202,25.0,95.0,0.7916666666666666
+zebrafish,Zebrahub,whole embryo,TDR74,neutrophil,neutrophil,62,21.0,25.0,0.5434782608695652
+zebrafish,Zebrahub,whole embryo,TDR74,nucleate erythrocyte,nucleate erythrocyte,303,32.0,12.0,0.2727272727272727
+zebrafish,Zebrahub,whole embryo,TDR74,oligodendrocyte,oligodendrocyte,171,12.0,46.0,0.7931034482758621
+zebrafish,Zebrahub,whole embryo,TDR74,retinal cone cell,retinal cone cell,454,6.0,109.0,0.9478260869565216
+zebrafish,Zebrahub,whole embryo,TDR74,retinal ganglion cell,retinal ganglion cell,35,0.0,41.0,1.0
+zebrafish,Zebrahub,whole embryo,TDR74,retinal rod cell,retinal rod cell,140,6.0,26.0,0.8125
+zebrafish,Zebrahub,whole embryo,TDR74,unknown,unknown,4304,326.0,1062.0,0.7651296829971181

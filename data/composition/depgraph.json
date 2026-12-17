@@ -1,0 +1,121 @@
+{
+ "layers": [
+  [
+   "amygdala_match.py",
+   "check_genes.py",
+   "human_crosstab.py",
+   "m1_run.py",
+   "macaque_m1_replicate.py",
+   "mouse_m2_replicate.py",
+   "obs_crosstab.py",
+   "rat2_gating.py",
+   "rat_run.py",
+   "region_test.py",
+   "sigma_share.py",
+   "stoich_mouse_m2.py",
+   "stoich_ratio.py",
+   "vip_pvalb_cdk5.py",
+   "x_background_fetch.py",
+   "zebrafish_recompute.py",
+   "zebrafish_run.py",
+   "zebrahub_run.py"
+  ],
+  [
+   "autosomal_control.py",
+   "build_master.py",
+   "make_figure10.py",
+   "stoich_analyze.py",
+   "x_background_test.py"
+  ],
+  [
+   "adipose_sigma.py",
+   "make_figure11.py",
+   "make_figure4_v2.py",
+   "make_figure4_v3.py",
+   "make_figures.py",
+   "make_figures_new.py",
+   "phenotype_composition_map.py"
+  ],
+  [
+   "make_figure12.py",
+   "make_figure13.py"
+  ],
+  [
+   "build_workbook.py",
+   "make_statement_figures.py"
+  ]
+ ],
+ "edges": {
+  "adipose_sigma.py": [
+   "build_master.py"
+  ],
+  "autosomal_control.py": [
+   "x_background_fetch.py"
+  ],
+  "build_master.py": [
+   "amygdala_match.py",
+   "mouse_m2_replicate.py",
+   "rat2_gating.py",
+   "rat_run.py",
+   "region_test.py",
+   "sigma_share.py",
+   "zebrahub_run.py"
+  ],
+  "build_workbook.py": [
+   "build_master.py",
+   "make_figure10.py",
+   "make_figure11.py",
+   "make_figure12.py",
+   "make_figure4_v2.py",
+   "make_figure4_v3.py",
+   "make_figures.py",
+   "make_figures_new.py"
+  ],
+  "make_figure10.py": [
+   "stoich_mouse_m2.py",
+   "stoich_ratio.py"
+  ],
+  "make_figure11.py": [
+   "build_master.py",
+   "vip_pvalb_cdk5.py"
+  ],
+  "make_figure12.py": [
+   "adipose_sigma.py",
+   "build_master.py"
+  ],
+  "make_figure13.py": [
+   "adipose_sigma.py",
+   "phenotype_composition_map.py"
+  ],
+  "make_figure4_v2.py": [
+   "build_master.py"
+  ],
+  "make_figure4_v3.py": [
+   "build_master.py"
+  ],
+  "make_figures.py": [
+   "build_master.py"
+  ],
+  "make_figures_new.py": [
+   "autosomal_control.py",
+   "build_master.py",
+   "macaque_m1_replicate.py",
+   "stoich_ratio.py",
+   "zebrafish_recompute.py"
+  ],
+  "make_statement_figures.py": [
+   "build_master.py",
+   "make_figure12.py",
+   "make_figures_new.py"
+  ],
+  "phenotype_composition_map.py": [
+   "build_master.py"
+  ],
+  "stoich_analyze.py": [
+   "stoich_ratio.py"
+  ],
+  "x_background_test.py": [
+   "x_background_fetch.py"
+  ]
+ }
+}

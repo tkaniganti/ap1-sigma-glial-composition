@@ -1,0 +1,13 @@
+cell_type,Ap1s1,Ap1s2,n_cells,n_donors,share_Ap1s2
+glutamatergic neuron,129270.0,52179.0,135256,24,0.287568
+GABAergic neuron,51197.0,27801.0,73328,24,0.35192
+glioblast,15181.0,6900.0,33227,12,0.312486
+neural progenitor cell,19036.0,5528.0,21758,12,0.225045
+blood vessel endothelial cell,4838.0,4626.0,4651,24,0.4888
+oligodendrocyte precursor cell,2837.0,879.0,4586,24,0.236545
+neuron,9078.0,3577.0,4275,24,0.282655
+vascular leptomeningeal cell,2076.0,848.0,3638,24,0.290014
+erythrocyte,956.0,509.0,3397,24,0.34744
+hypendymal cell,1034.0,588.0,2337,24,0.362515
+ependymal cell,956.0,901.0,1915,24,0.485191
+microglial cell,773.0,523.0,1407,24,0.403549

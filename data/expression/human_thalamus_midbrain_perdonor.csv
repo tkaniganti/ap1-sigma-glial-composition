@@ -1,0 +1,18 @@
+group,donors,cells,pooled,per_donor_median
+dorsal plus ventral thalamus | astrocyte | prenatal | 10x 3' v2,1,2552,0.7067,0.7067
+dorsal plus ventral thalamus | neuron | prenatal | 10x 3' v2,5,51182,0.5835,0.5222
+dorsal plus ventral thalamus | neuron | prenatal | 10x 3' v3,3,46236,0.5037,0.5202
+midbrain | GABAergic neuron | prenatal | 10x multiome,3,10750,0.7092,0.7145
+midbrain | astrocyte | postnatal | 10x 3' v3,3,39834,0.9426,0.9372
+midbrain | glutamatergic neuron | prenatal | 10x multiome,4,3596,0.7951,0.8093
+midbrain | neuron | postnatal | 10x 3' v3,3,381999,0.6687,0.6839
+midbrain | neuron | prenatal | 10x 3' v2,6,113715,0.4932,0.4694
+midbrain | neuron | prenatal | 10x 3' v3,7,104220,0.5182,0.5078
+midbrain | oligodendrocyte precursor cell | postnatal | 10x 3' v3,3,35682,0.4558,0.4592
+midbrain | oligodendrocyte precursor cell | prenatal | 10x multiome,2,1378,0.6239,0.7115
+midbrain | oligodendrocyte | postnatal | 10x 3' v3,3,241131,0.9062,0.8917
+midbrain | oligodendrocyte | prenatal | 10x 3' v3,3,1096,0.276,0.2448
+thalamic complex | astrocyte | postnatal | 10x 3' v3,3,40944,0.8208,0.8358
+thalamic complex | neuron | postnatal | 10x 3' v3,3,637239,0.4221,0.4296
+thalamic complex | oligodendrocyte precursor cell | postnatal | 10x 3' v3,3,32085,0.4439,0.4468
+thalamic complex | oligodendrocyte | postnatal | 10x 3' v3,3,278208,0.8813,0.887

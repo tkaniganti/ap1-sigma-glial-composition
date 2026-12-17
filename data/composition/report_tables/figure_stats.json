@@ -1,0 +1,1469 @@
+{
+ "F2_paired_OPC_to_oligodendrocyte": [
+  {
+   "species": "human",
+   "dataset": "Siletti",
+   "region": "amygdala",
+   "n_units": 3,
+   "n_positive": 3,
+   "OPC_median": 0.6274509803921569,
+   "oligo_median": 0.8348993288590604,
+   "median_diff": 0.2017710309930424,
+   "min_diff": 0.2008013437548931,
+   "max_diff": 0.22570392656020977,
+   "sign_test_p": 0.25,
+   "sign_test_min_possible_p": 0.25,
+   "wilcoxon_p": NaN
+  },
+  {
+   "species": "human",
+   "dataset": "Siletti",
+   "region": "primary motor cortex",
+   "n_units": 3,
+   "n_positive": 3,
+   "OPC_median": 0.8292682926829268,
+   "oligo_median": 0.8891941391941391,
+   "median_diff": 0.059925846511212355,
+   "min_diff": 0.018767507002801165,
+   "max_diff": 0.18917155903457272,
+   "sign_test_p": 0.25,
+   "sign_test_min_possible_p": 0.25,
+   "wilcoxon_p": NaN
+  },
+  {
+   "species": "human",
+   "dataset": "Jorstad MTG",
+   "region": "temporal cortex",
+   "n_units": 3,
+   "n_positive": 3,
+   "OPC_median": 0.5571428571428572,
+   "oligo_median": 0.841248303934871,
+   "median_diff": 0.25879120879120876,
+   "min_diff": 0.17450633324545872,
+   "max_diff": 0.3034331778844509,
+   "sign_test_p": 0.25,
+   "sign_test_min_possible_p": 0.25,
+   "wilcoxon_p": NaN
+  },
+  {
+   "species": "human",
+   "dataset": "Siletti",
+   "region": "temporal cortex",
+   "n_units": 3,
+   "n_positive": 3,
+   "OPC_median": 0.6439024390243903,
+   "oligo_median": 0.8473748473748474,
+   "median_diff": 0.21976611621640296,
+   "min_diff": 0.18179687499999997,
+   "max_diff": 0.3145879621289457,
+   "sign_test_p": 0.25,
+   "sign_test_min_possible_p": 0.25,
+   "wilcoxon_p": NaN
+  },
+  {
+   "species": "macaque",
+   "dataset": "Jorstad MTG",
+   "region": "temporal cortex",
+   "n_units": 3,
+   "n_positive": 3,
+   "OPC_median": 0.6637931034482759,
+   "oligo_median": 0.8678414096916299,
+   "median_diff": 0.20404830624335402,
+   "min_diff": 0.14310357483667324,
+   "max_diff": 0.23992460281841843,
+   "sign_test_p": 0.25,
+   "sign_test_min_possible_p": 0.25,
+   "wilcoxon_p": NaN
+  },
+  {
+   "species": "mouse",
+   "dataset": "Thyroid WT control",
+   "region": "cortex (M2)",
+   "n_units": 2,
+   "n_positive": 0,
+   "OPC_median": 0.4833675889328063,
+   "oligo_median": 0.33761528326745716,
+   "median_diff": -0.14575230566534916,
+   "min_diff": -0.20603030303030312,
+   "max_diff": -0.08547430830039521,
+   "sign_test_p": 0.5,
+   "sign_test_min_possible_p": 0.5,
+   "wilcoxon_p": NaN
+  },
+  {
+   "species": "mouse",
+   "dataset": "BICCN M1",
+   "region": "primary motor cortex",
+   "n_units": 12,
+   "n_positive": 0,
+   "OPC_median": 0.4753242644732679,
+   "oligo_median": 0.33694530443756443,
+   "median_diff": -0.1336843007662447,
+   "min_diff": -0.19355357286391772,
+   "max_diff": -0.0744829359685536,
+   "sign_test_p": 0.00048828125,
+   "sign_test_min_possible_p": 0.00048828125,
+   "wilcoxon_p": 0.00048828125
+  },
+  {
+   "species": "rat",
+   "dataset": "Outbred rat amygdala",
+   "region": "amygdala",
+   "n_units": 19,
+   "n_positive": 13,
+   "OPC_median": 0.2307692307692307,
+   "oligo_median": 0.2730496453900709,
+   "median_diff": 0.0454545454545455,
+   "min_diff": -0.03898840885142249,
+   "max_diff": 0.1278195488721805,
+   "sign_test_p": 0.1670684814453125,
+   "sign_test_min_possible_p": 3.814697265625e-06,
+   "wilcoxon_p": 0.002838134765625
+  }
+ ],
+ "F1_oligodendrocyte_by_dataset": [
+  {
+   "species": "human",
+   "dataset": "Jorstad MTG",
+   "region": "temporal cortex",
+   "count": 3,
+   "median": 0.841248303934871,
+   "min": 0.8159340659340659,
+   "max": 0.8511530398322851
+  },
+  {
+   "species": "human",
+   "dataset": "Siletti",
+   "region": "amygdala",
+   "count": 3,
+   "median": 0.8348993288590604,
+   "min": 0.8292220113851992,
+   "max": 0.9545570589737044
+  },
+  {
+   "species": "human",
+   "dataset": "Siletti",
+   "region": "primary motor cortex",
+   "count": 4,
+   "median": 0.8487066586381655,
+   "min": 0.76,
+   "max": 0.9187675070028012
+  },
+  {
+   "species": "human",
+   "dataset": "Siletti",
+   "region": "temporal cortex",
+   "count": 3,
+   "median": 0.8473748473748474,
+   "min": 0.841796875,
+   "max": 0.8636685552407932
+  },
+  {
+   "species": "macaque",
+   "dataset": "Jorstad MTG",
+   "region": "temporal cortex",
+   "count": 3,
+   "median": 0.8678414096916299,
+   "min": 0.8553092182030338,
+   "max": 0.897489539748954
+  },
+  {
+   "species": "mouse",
+   "dataset": "BICCN M1",
+   "region": "primary motor cortex",
+   "count": 12,
+   "median": 0.33694530443756443,
+   "min": 0.2813852813852814,
+   "max": 0.4222222222222222
+  },
+  {
+   "species": "mouse",
+   "dataset": "Thyroid WT control",
+   "region": "cortex (M2)",
+   "count": 2,
+   "median": 0.33761528326745716,
+   "min": 0.3219696969696969,
+   "max": 0.3532608695652174
+  },
+  {
+   "species": "rat",
+   "dataset": "GSE330580 gated",
+   "region": "mPFC and NAcc",
+   "count": 17,
+   "median": 0.2441860465116279,
+   "min": 0.1463414634146341,
+   "max": 0.375
+  },
+  {
+   "species": "rat",
+   "dataset": "Outbred rat amygdala",
+   "region": "amygdala",
+   "count": 19,
+   "median": 0.2730496453900709,
+   "min": 0.1917808219178082,
+   "max": 0.3418803418803419
+  },
+  {
+   "species": "zebrafish",
+   "dataset": "Zebrahub",
+   "region": "whole embryo",
+   "count": 4,
+   "median": 0.8056426332288402,
+   "min": 0.7592592592592593,
+   "max": 0.8571428571428571
+  }
+ ],
+ "F1_kruskal_across_species": {
+  "H": 51.751836292480164,
+  "p": 1.554514740816663e-10,
+  "groups": {
+   "human": 13,
+   "macaque": 3,
+   "mouse": 14,
+   "rat": 36,
+   "zebrafish": 4
+  }
+ },
+ "F1_pairwise_mannwhitney": [
+  {
+   "a": "human",
+   "b": "macaque",
+   "n_a": 13,
+   "n_b": 3,
+   "U": 9.0,
+   "p": 0.18928571428571428,
+   "p_BH": 0.18928571428571428
+  },
+  {
+   "a": "human",
+   "b": "mouse",
+   "n_a": 13,
+   "n_b": 14,
+   "U": 182.0,
+   "p": 1.1251058071805436e-05,
+   "p_BH": 5.625529035902718e-05
+  },
+  {
+   "a": "human",
+   "b": "rat",
+   "n_a": 13,
+   "n_b": 36,
+   "U": 468.0,
+   "p": 1.2384105631885927e-07,
+   "p_BH": 1.2384105631885927e-06
+  },
+  {
+   "a": "human",
+   "b": "zebrafish",
+   "n_a": 13,
+   "n_b": 4,
+   "U": 39.0,
+   "p": 0.16302521008403362,
+   "p_BH": 0.18113912231559293
+  },
+  {
+   "a": "macaque",
+   "b": "mouse",
+   "n_a": 3,
+   "n_b": 14,
+   "U": 42.0,
+   "p": 0.0029411764705882353,
+   "p_BH": 0.004201680672268907
+  },
+  {
+   "a": "macaque",
+   "b": "rat",
+   "n_a": 3,
+   "n_b": 36,
+   "U": 108.0,
+   "p": 0.000218842324105482,
+   "p_BH": 0.000437684648210964
+  },
+  {
+   "a": "macaque",
+   "b": "zebrafish",
+   "n_a": 3,
+   "n_b": 4,
+   "U": 11.0,
+   "p": 0.11428571428571428,
+   "p_BH": 0.14285714285714285
+  },
+  {
+   "a": "mouse",
+   "b": "rat",
+   "n_a": 14,
+   "n_b": 36,
+   "U": 447.0,
+   "p": 2.639589764782632e-05,
+   "p_BH": 6.59897441195658e-05
+  },
+  {
+   "a": "mouse",
+   "b": "zebrafish",
+   "n_a": 14,
+   "n_b": 4,
+   "U": 0.0,
+   "p": 0.00065359477124183,
+   "p_BH": 0.0010893246187363833
+  },
+  {
+   "a": "rat",
+   "b": "zebrafish",
+   "n_a": 36,
+   "n_b": 4,
+   "U": 0.0,
+   "p": 2.18842324105482e-05,
+   "p_BH": 6.59897441195658e-05
+  }
+ ],
+ "F3_region_matched_amygdala": [
+  {
+   "cell_class": "oligodendrocyte",
+   "n_human": 3,
+   "human_median": 0.8348993288590604,
+   "n_rat": 19,
+   "rat_median": 0.2730496453900709,
+   "difference": 0.5618496834689894,
+   "U": 57.0,
+   "mannwhitney_p": 0.0012987012987012987
+  },
+  {
+   "cell_class": "astrocyte",
+   "n_human": 3,
+   "human_median": 0.9333333333333332,
+   "n_rat": 19,
+   "rat_median": 0.1818181818181818,
+   "difference": 0.7515151515151515,
+   "U": 57.0,
+   "mannwhitney_p": 0.0073710200756011025
+  },
+  {
+   "cell_class": "OPC",
+   "n_human": 3,
+   "human_median": 0.6274509803921569,
+   "n_rat": 19,
+   "rat_median": 0.2307692307692307,
+   "difference": 0.3966817496229261,
+   "U": 57.0,
+   "mannwhitney_p": 0.0073710200756011025
+  }
+ ],
+ "F4_CGE_vs_MGE": [
+  {
+   "species": "human",
+   "dataset": "Jorstad MTG",
+   "n_CGE_subclasses": 4,
+   "n_MGE_subclasses": 3,
+   "CGE_min": 0.8505947200464172,
+   "CGE_max": 0.9514877102199224,
+   "MGE_min": 0.4298029556650246,
+   "MGE_max": 0.5975378787878788,
+   "complete_separation": true,
+   "U": 12.0,
+   "exact_one_sided_p": 0.02857142857142857,
+   "min_possible_p": 0.02857142857142857
+  },
+  {
+   "species": "human",
+   "lineage": "CGE",
+   "subclass": "VIP GABAergic interneuron",
+   "median": 0.8505947200464172
+  },
+  {
+   "species": "human",
+   "lineage": "CGE",
+   "subclass": "caudal ganglionic eminence derived interneuron",
+   "median": 0.9514877102199224
+  },
+  {
+   "species": "human",
+   "lineage": "CGE",
+   "subclass": "lamp5 GABAergic interneuron",
+   "median": 0.9422760580230296
+  },
+  {
+   "species": "human",
+   "lineage": "CGE",
+   "subclass": "sncg GABAergic interneuron",
+   "median": 0.9263038548752834
+  },
+  {
+   "species": "human",
+   "lineage": "MGE",
+   "subclass": "pvalb GABAergic interneuron",
+   "median": 0.5975378787878788
+  },
+  {
+   "species": "human",
+   "lineage": "MGE",
+   "subclass": "pvalb chandelier GABAergic interneuron",
+   "median": 0.4378109452736318
+  },
+  {
+   "species": "human",
+   "lineage": "MGE",
+   "subclass": "sst GABAergic interneuron",
+   "median": 0.4298029556650246
+  },
+  {
+   "species": "macaque",
+   "dataset": "Jorstad MTG",
+   "n_CGE_subclasses": 4,
+   "n_MGE_subclasses": 3,
+   "CGE_min": 0.900726392251816,
+   "CGE_max": 0.9532434709351306,
+   "MGE_min": 0.4354838709677419,
+   "MGE_max": 0.7346938775510204,
+   "complete_separation": true,
+   "U": 12.0,
+   "exact_one_sided_p": 0.02857142857142857,
+   "min_possible_p": 0.02857142857142857
+  },
+  {
+   "species": "macaque",
+   "lineage": "CGE",
+   "subclass": "VIP GABAergic interneuron",
+   "median": 0.9253152279340446
+  },
+  {
+   "species": "macaque",
+   "lineage": "CGE",
+   "subclass": "caudal ganglionic eminence derived interneuron",
+   "median": 0.9011857707509882
+  },
+  {
+   "species": "macaque",
+   "lineage": "CGE",
+   "subclass": "lamp5 GABAergic interneuron",
+   "median": 0.9532434709351306
+  },
+  {
+   "species": "macaque",
+   "lineage": "CGE",
+   "subclass": "sncg GABAergic interneuron",
+   "median": 0.900726392251816
+  },
+  {
+   "species": "macaque",
+   "lineage": "MGE",
+   "subclass": "pvalb GABAergic interneuron",
+   "median": 0.7346938775510204
+  },
+  {
+   "species": "macaque",
+   "lineage": "MGE",
+   "subclass": "pvalb chandelier GABAergic interneuron",
+   "median": 0.4354838709677419
+  },
+  {
+   "species": "macaque",
+   "lineage": "MGE",
+   "subclass": "sst GABAergic interneuron",
+   "median": 0.5881481481481482
+  },
+  {
+   "species": "mouse",
+   "dataset": "Thyroid WT control",
+   "n_CGE_subclasses": 3,
+   "n_MGE_subclasses": 2,
+   "CGE_min": 0.5446148483792261,
+   "CGE_max": 0.8655530248858991,
+   "MGE_min": 0.30094932014833126,
+   "MGE_max": 0.3515081524219905,
+   "complete_separation": true,
+   "U": 6.0,
+   "exact_one_sided_p": 0.1,
+   "min_possible_p": 0.1
+  },
+  {
+   "species": "mouse",
+   "lineage": "CGE",
+   "subclass": "VIP GABAergic interneuron",
+   "median": 0.8655530248858991
+  },
+  {
+   "species": "mouse",
+   "lineage": "CGE",
+   "subclass": "lamp5 GABAergic interneuron",
+   "median": 0.5953020134228189
+  },
+  {
+   "species": "mouse",
+   "lineage": "CGE",
+   "subclass": "sncg GABAergic interneuron",
+   "median": 0.5446148483792261
+  },
+  {
+   "species": "mouse",
+   "lineage": "MGE",
+   "subclass": "pvalb GABAergic interneuron",
+   "median": 0.30094932014833126
+  },
+  {
+   "species": "mouse",
+   "lineage": "MGE",
+   "subclass": "sst GABAergic interneuron",
+   "median": 0.3515081524219905
+  }
+ ],
+ "F5_celltype_ordering": [
+  {
+   "species": "human",
+   "dataset": "Jorstad MTG",
+   "cell_type": "L2/3-6 intratelencephalic projecting glutamatergic neuron",
+   "count": 5,
+   "median": 0.2567649008618092
+  },
+  {
+   "species": "human",
+   "dataset": "Jorstad MTG",
+   "cell_type": "L5 extratelencephalic projecting glutamatergic cortical neuron",
+   "count": 5,
+   "median": 0.5675675675675675
+  },
+  {
+   "species": "human",
+   "dataset": "Jorstad MTG",
+   "cell_type": "L6b glutamatergic cortical neuron",
+   "count": 5,
+   "median": 0.1816386969397828
+  },
+  {
+   "species": "human",
+   "dataset": "Jorstad MTG",
+   "cell_type": "VIP GABAergic interneuron",
+   "count": 5,
+   "median": 0.8505947200464172
+  },
+  {
+   "species": "human",
+   "dataset": "Jorstad MTG",
+   "cell_type": "astrocyte of the cerebral cortex",
+   "count": 3,
+   "median": 0.8492462311557789
+  },
+  {
+   "species": "human",
+   "dataset": "Jorstad MTG",
+   "cell_type": "caudal ganglionic eminence derived interneuron",
+   "count": 5,
+   "median": 0.9514877102199224
+  },
+  {
+   "species": "human",
+   "dataset": "Jorstad MTG",
+   "cell_type": "cerebral cortex endothelial cell",
+   "count": 1,
+   "median": 0.8571428571428571
+  },
+  {
+   "species": "human",
+   "dataset": "Jorstad MTG",
+   "cell_type": "corticothalamic-projecting glutamatergic cortical neuron",
+   "count": 5,
+   "median": 0.1268817204301075
+  },
+  {
+   "species": "human",
+   "dataset": "Jorstad MTG",
+   "cell_type": "lamp5 GABAergic interneuron",
+   "count": 5,
+   "median": 0.9422760580230296
+  },
+  {
+   "species": "human",
+   "dataset": "Jorstad MTG",
+   "cell_type": "microglial cell",
+   "count": 2,
+   "median": 0.7596153846153846
+  },
+  {
+   "species": "human",
+   "dataset": "Jorstad MTG",
+   "cell_type": "near-projecting glutamatergic cortical neuron",
+   "count": 5,
+   "median": 0.3240343347639485
+  },
+  {
+   "species": "human",
+   "dataset": "Jorstad MTG",
+   "cell_type": "oligodendrocyte",
+   "count": 3,
+   "median": 0.841248303934871
+  },
+  {
+   "species": "human",
+   "dataset": "Jorstad MTG",
+   "cell_type": "oligodendrocyte precursor cell",
+   "count": 3,
+   "median": 0.5571428571428572
+  },
+  {
+   "species": "human",
+   "dataset": "Jorstad MTG",
+   "cell_type": "pvalb GABAergic interneuron",
+   "count": 5,
+   "median": 0.5975378787878788
+  },
+  {
+   "species": "human",
+   "dataset": "Jorstad MTG",
+   "cell_type": "pvalb chandelier GABAergic interneuron",
+   "count": 5,
+   "median": 0.4378109452736318
+  },
+  {
+   "species": "human",
+   "dataset": "Jorstad MTG",
+   "cell_type": "sncg GABAergic interneuron",
+   "count": 3,
+   "median": 0.9263038548752834
+  },
+  {
+   "species": "human",
+   "dataset": "Jorstad MTG",
+   "cell_type": "sst GABAergic interneuron",
+   "count": 5,
+   "median": 0.4298029556650246
+  },
+  {
+   "species": "human",
+   "dataset": "Siletti",
+   "cell_type": "astrocyte",
+   "count": 10,
+   "median": 0.8728971048513302
+  },
+  {
+   "species": "human",
+   "dataset": "Siletti",
+   "cell_type": "central nervous system macrophage",
+   "count": 2,
+   "median": 0.9641763625229639
+  },
+  {
+   "species": "human",
+   "dataset": "Siletti",
+   "cell_type": "committed oligodendrocyte precursor",
+   "count": 1,
+   "median": 0.935483870967742
+  },
+  {
+   "species": "human",
+   "dataset": "Siletti",
+   "cell_type": "endothelial cell",
+   "count": 2,
+   "median": 0.8487577639751553
+  },
+  {
+   "species": "human",
+   "dataset": "Siletti",
+   "cell_type": "ependymal cell",
+   "count": 1,
+   "median": 0.9629629629629628
+  },
+  {
+   "species": "human",
+   "dataset": "Siletti",
+   "cell_type": "microglial cell",
+   "count": 6,
+   "median": 0.7321428571428572
+  },
+  {
+   "species": "human",
+   "dataset": "Siletti",
+   "cell_type": "oligodendrocyte",
+   "count": 10,
+   "median": 0.8445858611874237
+  },
+  {
+   "species": "human",
+   "dataset": "Siletti",
+   "cell_type": "oligodendrocyte precursor cell",
+   "count": 9,
+   "median": 0.6439024390243903
+  },
+  {
+   "species": "macaque",
+   "dataset": "Jorstad MTG",
+   "cell_type": "L2/3-6 intratelencephalic projecting glutamatergic neuron",
+   "count": 3,
+   "median": 0.5308686288585787
+  },
+  {
+   "species": "macaque",
+   "dataset": "Jorstad MTG",
+   "cell_type": "L5 extratelencephalic projecting glutamatergic cortical neuron",
+   "count": 3,
+   "median": 0.6774193548387096
+  },
+  {
+   "species": "macaque",
+   "dataset": "Jorstad MTG",
+   "cell_type": "L6b glutamatergic cortical neuron",
+   "count": 3,
+   "median": 0.398989898989899
+  },
+  {
+   "species": "macaque",
+   "dataset": "Jorstad MTG",
+   "cell_type": "VIP GABAergic interneuron",
+   "count": 3,
+   "median": 0.9253152279340446
+  },
+  {
+   "species": "macaque",
+   "dataset": "Jorstad MTG",
+   "cell_type": "astrocyte of the cerebral cortex",
+   "count": 3,
+   "median": 0.9414414414414416
+  },
+  {
+   "species": "macaque",
+   "dataset": "Jorstad MTG",
+   "cell_type": "caudal ganglionic eminence derived interneuron",
+   "count": 3,
+   "median": 0.9011857707509882
+  },
+  {
+   "species": "macaque",
+   "dataset": "Jorstad MTG",
+   "cell_type": "corticothalamic-projecting glutamatergic cortical neuron",
+   "count": 3,
+   "median": 0.4077134986225895
+  },
+  {
+   "species": "macaque",
+   "dataset": "Jorstad MTG",
+   "cell_type": "lamp5 GABAergic interneuron",
+   "count": 3,
+   "median": 0.9532434709351306
+  },
+  {
+   "species": "macaque",
+   "dataset": "Jorstad MTG",
+   "cell_type": "microglial cell",
+   "count": 3,
+   "median": 0.9019607843137256
+  },
+  {
+   "species": "macaque",
+   "dataset": "Jorstad MTG",
+   "cell_type": "near-projecting glutamatergic cortical neuron",
+   "count": 3,
+   "median": 0.6341463414634146
+  },
+  {
+   "species": "macaque",
+   "dataset": "Jorstad MTG",
+   "cell_type": "oligodendrocyte",
+   "count": 3,
+   "median": 0.8678414096916299
+  },
+  {
+   "species": "macaque",
+   "dataset": "Jorstad MTG",
+   "cell_type": "oligodendrocyte precursor cell",
+   "count": 3,
+   "median": 0.6637931034482759
+  },
+  {
+   "species": "macaque",
+   "dataset": "Jorstad MTG",
+   "cell_type": "pvalb GABAergic interneuron",
+   "count": 3,
+   "median": 0.7346938775510204
+  },
+  {
+   "species": "macaque",
+   "dataset": "Jorstad MTG",
+   "cell_type": "pvalb chandelier GABAergic interneuron",
+   "count": 3,
+   "median": 0.4354838709677419
+  },
+  {
+   "species": "macaque",
+   "dataset": "Jorstad MTG",
+   "cell_type": "sncg GABAergic interneuron",
+   "count": 3,
+   "median": 0.900726392251816
+  },
+  {
+   "species": "macaque",
+   "dataset": "Jorstad MTG",
+   "cell_type": "sst GABAergic interneuron",
+   "count": 3,
+   "median": 0.5881481481481482
+  },
+  {
+   "species": "mouse",
+   "dataset": "BICCN M1",
+   "cell_type": "GABAergic neuron",
+   "count": 12,
+   "median": 0.6213549817423056
+  },
+  {
+   "species": "mouse",
+   "dataset": "BICCN M1",
+   "cell_type": "astrocyte",
+   "count": 12,
+   "median": 0.5148846480622182
+  },
+  {
+   "species": "mouse",
+   "dataset": "BICCN M1",
+   "cell_type": "endothelial cell",
+   "count": 12,
+   "median": 0.7105964336954294
+  },
+  {
+   "species": "mouse",
+   "dataset": "BICCN M1",
+   "cell_type": "glutamatergic neuron",
+   "count": 12,
+   "median": 0.1517730911257903
+  },
+  {
+   "species": "mouse",
+   "dataset": "BICCN M1",
+   "cell_type": "leptomeningeal cell",
+   "count": 9,
+   "median": 0.1904761904761904
+  },
+  {
+   "species": "mouse",
+   "dataset": "BICCN M1",
+   "cell_type": "macrophage",
+   "count": 12,
+   "median": 0.5941639813820265
+  },
+  {
+   "species": "mouse",
+   "dataset": "BICCN M1",
+   "cell_type": "oligodendrocyte",
+   "count": 12,
+   "median": 0.33694530443756443
+  },
+  {
+   "species": "mouse",
+   "dataset": "BICCN M1",
+   "cell_type": "oligodendrocyte precursor cell",
+   "count": 12,
+   "median": 0.4753242644732679
+  },
+  {
+   "species": "mouse",
+   "dataset": "BICCN M1",
+   "cell_type": "pericyte",
+   "count": 8,
+   "median": 0.4388789505068575
+  },
+  {
+   "species": "mouse",
+   "dataset": "Thyroid WT control",
+   "cell_type": "L2/3 intratelencephalic projecting glutamatergic neuron",
+   "count": 2,
+   "median": 0.08360616249803365
+  },
+  {
+   "species": "mouse",
+   "dataset": "Thyroid WT control",
+   "cell_type": "L4/5 intratelencephalic projecting glutamatergic neuron",
+   "count": 2,
+   "median": 0.079106499065844
+  },
+  {
+   "species": "mouse",
+   "dataset": "Thyroid WT control",
+   "cell_type": "L5 extratelencephalic projecting glutamatergic cortical neuron",
+   "count": 2,
+   "median": 0.1205272510932888
+  },
+  {
+   "species": "mouse",
+   "dataset": "Thyroid WT control",
+   "cell_type": "L5 intratelencephalic projecting glutamatergic neuron",
+   "count": 2,
+   "median": 0.14822448813994016
+  },
+  {
+   "species": "mouse",
+   "dataset": "Thyroid WT control",
+   "cell_type": "L5/6 near-projecting glutamatergic neuron",
+   "count": 2,
+   "median": 0.22625
+  },
+  {
+   "species": "mouse",
+   "dataset": "Thyroid WT control",
+   "cell_type": "L6 corticothalamic-projecting glutamatergic cortical neuron",
+   "count": 2,
+   "median": 0.20192298926232985
+  },
+  {
+   "species": "mouse",
+   "dataset": "Thyroid WT control",
+   "cell_type": "L6 intratelencephalic projecting glutamatergic neuron",
+   "count": 2,
+   "median": 0.1013145082765336
+  },
+  {
+   "species": "mouse",
+   "dataset": "Thyroid WT control",
+   "cell_type": "L6b glutamatergic cortical neuron",
+   "count": 1,
+   "median": 0.1739130434782608
+  },
+  {
+   "species": "mouse",
+   "dataset": "Thyroid WT control",
+   "cell_type": "VIP GABAergic interneuron",
+   "count": 2,
+   "median": 0.8655530248858991
+  },
+  {
+   "species": "mouse",
+   "dataset": "Thyroid WT control",
+   "cell_type": "astrocyte",
+   "count": 2,
+   "median": 0.41539876523902075
+  },
+  {
+   "species": "mouse",
+   "dataset": "Thyroid WT control",
+   "cell_type": "endothelial cell",
+   "count": 2,
+   "median": 0.6825505696349686
+  },
+  {
+   "species": "mouse",
+   "dataset": "Thyroid WT control",
+   "cell_type": "lamp5 GABAergic interneuron",
+   "count": 2,
+   "median": 0.5953020134228189
+  },
+  {
+   "species": "mouse",
+   "dataset": "Thyroid WT control",
+   "cell_type": "microglial cell",
+   "count": 2,
+   "median": 0.4440418679549114
+  },
+  {
+   "species": "mouse",
+   "dataset": "Thyroid WT control",
+   "cell_type": "oligodendrocyte",
+   "count": 2,
+   "median": 0.33761528326745716
+  },
+  {
+   "species": "mouse",
+   "dataset": "Thyroid WT control",
+   "cell_type": "oligodendrocyte precursor cell",
+   "count": 2,
+   "median": 0.4833675889328063
+  },
+  {
+   "species": "mouse",
+   "dataset": "Thyroid WT control",
+   "cell_type": "pericyte",
+   "count": 2,
+   "median": 0.40705128205128205
+  },
+  {
+   "species": "mouse",
+   "dataset": "Thyroid WT control",
+   "cell_type": "perivascular macrophage",
+   "count": 1,
+   "median": 0.7333333333333333
+  },
+  {
+   "species": "mouse",
+   "dataset": "Thyroid WT control",
+   "cell_type": "pvalb GABAergic interneuron",
+   "count": 2,
+   "median": 0.30094932014833126
+  },
+  {
+   "species": "mouse",
+   "dataset": "Thyroid WT control",
+   "cell_type": "sncg GABAergic interneuron",
+   "count": 2,
+   "median": 0.5446148483792261
+  },
+  {
+   "species": "mouse",
+   "dataset": "Thyroid WT control",
+   "cell_type": "sst GABAergic interneuron",
+   "count": 2,
+   "median": 0.3515081524219905
+  },
+  {
+   "species": "mouse",
+   "dataset": "Thyroid WT control",
+   "cell_type": "vascular leptomeningeal cell",
+   "count": 2,
+   "median": 0.3551745254133496
+  },
+  {
+   "species": "rat",
+   "dataset": "GSE330580 gated",
+   "cell_type": "astrocyte",
+   "count": 15,
+   "median": 0.1944444444444444
+  },
+  {
+   "species": "rat",
+   "dataset": "GSE330580 gated",
+   "cell_type": "neuron",
+   "count": 24,
+   "median": 0.12382139692073155
+  },
+  {
+   "species": "rat",
+   "dataset": "GSE330580 gated",
+   "cell_type": "oligodendrocyte",
+   "count": 17,
+   "median": 0.2441860465116279
+  },
+  {
+   "species": "rat",
+   "dataset": "Outbred rat amygdala",
+   "cell_type": "GABAergic interneuron",
+   "count": 19,
+   "median": 0.203781512605042
+  },
+  {
+   "species": "rat",
+   "dataset": "Outbred rat amygdala",
+   "cell_type": "GABAergic neuron",
+   "count": 19,
+   "median": 0.2084583901773533
+  },
+  {
+   "species": "rat",
+   "dataset": "Outbred rat amygdala",
+   "cell_type": "astrocyte",
+   "count": 19,
+   "median": 0.1818181818181818
+  },
+  {
+   "species": "rat",
+   "dataset": "Outbred rat amygdala",
+   "cell_type": "endothelial cell",
+   "count": 2,
+   "median": 0.1833333333333333
+  },
+  {
+   "species": "rat",
+   "dataset": "Outbred rat amygdala",
+   "cell_type": "glutamatergic neuron",
+   "count": 19,
+   "median": 0.0500794912559618
+  },
+  {
+   "species": "rat",
+   "dataset": "Outbred rat amygdala",
+   "cell_type": "microglial cell",
+   "count": 18,
+   "median": 0.21514397440455024
+  },
+  {
+   "species": "rat",
+   "dataset": "Outbred rat amygdala",
+   "cell_type": "oligodendrocyte",
+   "count": 19,
+   "median": 0.2730496453900709
+  },
+  {
+   "species": "rat",
+   "dataset": "Outbred rat amygdala",
+   "cell_type": "oligodendrocyte precursor cell",
+   "count": 19,
+   "median": 0.2307692307692307
+  },
+  {
+   "species": "rat",
+   "dataset": "Outbred rat amygdala",
+   "cell_type": "pvalb GABAergic interneuron",
+   "count": 3,
+   "median": 0.0416666666666666
+  },
+  {
+   "species": "rat",
+   "dataset": "Outbred rat amygdala",
+   "cell_type": "sst GABAergic interneuron",
+   "count": 19,
+   "median": 0.1629955947136563
+  },
+  {
+   "species": "zebrafish",
+   "dataset": "Zebrahub",
+   "cell_type": "Muller cell",
+   "count": 1,
+   "median": 0.85
+  },
+  {
+   "species": "zebrafish",
+   "dataset": "Zebrahub",
+   "cell_type": "adaxial cell",
+   "count": 8,
+   "median": 0.5902787604358285
+  },
+  {
+   "species": "zebrafish",
+   "dataset": "Zebrahub",
+   "cell_type": "amacrine cell",
+   "count": 4,
+   "median": 0.9006410256410255
+  },
+  {
+   "species": "zebrafish",
+   "dataset": "Zebrahub",
+   "cell_type": "blood cell",
+   "count": 4,
+   "median": 0.5018610421836228
+  },
+  {
+   "species": "zebrafish",
+   "dataset": "Zebrahub",
+   "cell_type": "cardiac muscle cell",
+   "count": 3,
+   "median": 0.7570093457943925
+  },
+  {
+   "species": "zebrafish",
+   "dataset": "Zebrahub",
+   "cell_type": "cardiocyte",
+   "count": 6,
+   "median": 0.7611223833325085
+  },
+  {
+   "species": "zebrafish",
+   "dataset": "Zebrahub",
+   "cell_type": "common myeloid progenitor",
+   "count": 4,
+   "median": 0.5929064657878217
+  },
+  {
+   "species": "zebrafish",
+   "dataset": "Zebrahub",
+   "cell_type": "cone retinal bipolar cell",
+   "count": 2,
+   "median": 0.7024040796503157
+  },
+  {
+   "species": "zebrafish",
+   "dataset": "Zebrahub",
+   "cell_type": "ectodermal cell",
+   "count": 16,
+   "median": 0.30878497398713695
+  },
+  {
+   "species": "zebrafish",
+   "dataset": "Zebrahub",
+   "cell_type": "embryonic cell",
+   "count": 27,
+   "median": 0.5374449339207048
+  },
+  {
+   "species": "zebrafish",
+   "dataset": "Zebrahub",
+   "cell_type": "endodermal cell",
+   "count": 10,
+   "median": 0.5419852732936845
+  },
+  {
+   "species": "zebrafish",
+   "dataset": "Zebrahub",
+   "cell_type": "epidermal cell",
+   "count": 24,
+   "median": 0.1605774493705528
+  },
+  {
+   "species": "zebrafish",
+   "dataset": "Zebrahub",
+   "cell_type": "epithelial cell",
+   "count": 15,
+   "median": 0.4768518518518518
+  },
+  {
+   "species": "zebrafish",
+   "dataset": "Zebrahub",
+   "cell_type": "eye photoreceptor cell",
+   "count": 4,
+   "median": 0.37481853713009483
+  },
+  {
+   "species": "zebrafish",
+   "dataset": "Zebrahub",
+   "cell_type": "glial cell",
+   "count": 2,
+   "median": 0.7096560846560847
+  },
+  {
+   "species": "zebrafish",
+   "dataset": "Zebrahub",
+   "cell_type": "hatching gland cell",
+   "count": 8,
+   "median": 0.08541221192682345
+  },
+  {
+   "species": "zebrafish",
+   "dataset": "Zebrahub",
+   "cell_type": "hematopoietic cell",
+   "count": 5,
+   "median": 0.4042553191489361
+  },
+  {
+   "species": "zebrafish",
+   "dataset": "Zebrahub",
+   "cell_type": "hematopoietic stem cell",
+   "count": 3,
+   "median": 0.4285714285714285
+  },
+  {
+   "species": "zebrafish",
+   "dataset": "Zebrahub",
+   "cell_type": "immature Schwann cell",
+   "count": 3,
+   "median": 0.8252427184466019
+  },
+  {
+   "species": "zebrafish",
+   "dataset": "Zebrahub",
+   "cell_type": "integument ionocyte",
+   "count": 3,
+   "median": 0.037037037037037
+  },
+  {
+   "species": "zebrafish",
+   "dataset": "Zebrahub",
+   "cell_type": "ionocyte",
+   "count": 3,
+   "median": 0.0434782608695652
+  },
+  {
+   "species": "zebrafish",
+   "dataset": "Zebrahub",
+   "cell_type": "ionocyte progenitor cell",
+   "count": 2,
+   "median": 0.32884615384615384
+  },
+  {
+   "species": "zebrafish",
+   "dataset": "Zebrahub",
+   "cell_type": "kidney cell",
+   "count": 4,
+   "median": 0.00910283113476815
+  },
+  {
+   "species": "zebrafish",
+   "dataset": "Zebrahub",
+   "cell_type": "lateral mesodermal cell",
+   "count": 16,
+   "median": 0.7364768401015229
+  },
+  {
+   "species": "zebrafish",
+   "dataset": "Zebrahub",
+   "cell_type": "lens fiber cell",
+   "count": 3,
+   "median": 0.7619047619047619
+  },
+  {
+   "species": "zebrafish",
+   "dataset": "Zebrahub",
+   "cell_type": "macrophage",
+   "count": 10,
+   "median": 0.5999480789200415
+  },
+  {
+   "species": "zebrafish",
+   "dataset": "Zebrahub",
+   "cell_type": "melanocyte",
+   "count": 1,
+   "median": 0.7916666666666666
+  },
+  {
+   "species": "zebrafish",
+   "dataset": "Zebrahub",
+   "cell_type": "mesenchymal cell",
+   "count": 8,
+   "median": 0.8454769736842105
+  },
+  {
+   "species": "zebrafish",
+   "dataset": "Zebrahub",
+   "cell_type": "mesodermal cell",
+   "count": 27,
+   "median": 0.7872340425531915
+  },
+  {
+   "species": "zebrafish",
+   "dataset": "Zebrahub",
+   "cell_type": "midbrain interneuron",
+   "count": 4,
+   "median": 0.41927083333333337
+  },
+  {
+   "species": "zebrafish",
+   "dataset": "Zebrahub",
+   "cell_type": "muscle cell",
+   "count": 6,
+   "median": 0.7794117647058822
+  },
+  {
+   "species": "zebrafish",
+   "dataset": "Zebrahub",
+   "cell_type": "myoblast",
+   "count": 6,
+   "median": 0.6665841584158416
+  },
+  {
+   "species": "zebrafish",
+   "dataset": "Zebrahub",
+   "cell_type": "neuroblast",
+   "count": 4,
+   "median": 0.5986740672217084
+  },
+  {
+   "species": "zebrafish",
+   "dataset": "Zebrahub",
+   "cell_type": "neuron",
+   "count": 16,
+   "median": 0.775318421870146
+  },
+  {
+   "species": "zebrafish",
+   "dataset": "Zebrahub",
+   "cell_type": "neuronal stem cell",
+   "count": 3,
+   "median": 0.7916666666666666
+  },
+  {
+   "species": "zebrafish",
+   "dataset": "Zebrahub",
+   "cell_type": "neutrophil",
+   "count": 10,
+   "median": 0.5327956989247311
+  },
+  {
+   "species": "zebrafish",
+   "dataset": "Zebrahub",
+   "cell_type": "nucleate erythrocyte",
+   "count": 1,
+   "median": 0.2727272727272727
+  },
+  {
+   "species": "zebrafish",
+   "dataset": "Zebrahub",
+   "cell_type": "oligodendrocyte",
+   "count": 4,
+   "median": 0.8056426332288402
+  },
+  {
+   "species": "zebrafish",
+   "dataset": "Zebrahub",
+   "cell_type": "paraxial cell",
+   "count": 20,
+   "median": 0.7664558781258982
+  },
+  {
+   "species": "zebrafish",
+   "dataset": "Zebrahub",
+   "cell_type": "peridermal cell",
+   "count": 23,
+   "median": 0.0553935860058309
+  },
+  {
+   "species": "zebrafish",
+   "dataset": "Zebrahub",
+   "cell_type": "pigment cell",
+   "count": 5,
+   "median": 0.6953125
+  },
+  {
+   "species": "zebrafish",
+   "dataset": "Zebrahub",
+   "cell_type": "primary neuron",
+   "count": 4,
+   "median": 0.6608988026898475
+  },
+  {
+   "species": "zebrafish",
+   "dataset": "Zebrahub",
+   "cell_type": "primordial germ cell",
+   "count": 6,
+   "median": 0.8105555555555556
+  },
+  {
+   "species": "zebrafish",
+   "dataset": "Zebrahub",
+   "cell_type": "radial glial cell",
+   "count": 14,
+   "median": 0.8332728592162555
+  },
+  {
+   "species": "zebrafish",
+   "dataset": "Zebrahub",
+   "cell_type": "retinal cone cell",
+   "count": 3,
+   "median": 0.881578947368421
+  },
+  {
+   "species": "zebrafish",
+   "dataset": "Zebrahub",
+   "cell_type": "retinal ganglion cell",
+   "count": 3,
+   "median": 0.925925925925926
+  },
+  {
+   "species": "zebrafish",
+   "dataset": "Zebrahub",
+   "cell_type": "retinal rod cell",
+   "count": 6,
+   "median": 0.46785714285714286
+  },
+  {
+   "species": "zebrafish",
+   "dataset": "Zebrahub",
+   "cell_type": "skeletal muscle cell",
+   "count": 3,
+   "median": 0.7682926829268293
+  },
+  {
+   "species": "zebrafish",
+   "dataset": "Zebrahub",
+   "cell_type": "unknown",
+   "count": 40,
+   "median": 0.6909239525209174
+  },
+  {
+   "species": "zebrafish",
+   "dataset": "Zebrahub",
+   "cell_type": "xanthophore",
+   "count": 1,
+   "median": 0.8181818181818182
+  }
+ ],
+ "controls": {
+  "C1_planted_0.75": {
+   "got": [
+    0.75,
+    0.75
+   ],
+   "pass": true
+  },
+  "C2_zero_case": {
+   "got": 0.0,
+   "pass": true
+  },
+  "C3_unit_case": {
+   "got": 1.0,
+   "pass": true
+  },
+  "C4_floor": {
+   "pass": true
+  }
+ }
+}

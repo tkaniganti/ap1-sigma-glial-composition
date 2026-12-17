@@ -1,0 +1,90 @@
+donor_id,disease,development_stage,age_exact,age_censored_80plus,sex,tissues,odc_nuclei
+H18.30.001,normal,60-year-old stage,60.0,False,female,middle temporal gyrus,1
+H18.30.002,normal,50-year-old stage,50.0,False,male,dorsolateral prefrontal cortex|middle temporal gyrus,1185
+H19.30.001,normal,42-year-old stage,42.0,False,male,dorsolateral prefrontal cortex|middle temporal gyrus,2770
+H19.30.002,normal,29-year-old stage,29.0,False,male,dorsolateral prefrontal cortex,1295
+H19.33.004,normal,80-year-old stage,80.0,False,female,dorsolateral prefrontal cortex|middle temporal gyrus,1017
+H20.33.001,normal,82-year-old stage,82.0,False,male,dorsolateral prefrontal cortex|middle temporal gyrus,2869
+H20.33.002,normal,80 year-old and over stage,,True,female,dorsolateral prefrontal cortex|middle temporal gyrus,3125
+H20.33.004,dementia,86-year-old stage,86.0,False,male,dorsolateral prefrontal cortex|middle temporal gyrus,2098
+H20.33.005,normal,80 year-old and over stage,,True,female,dorsolateral prefrontal cortex|middle temporal gyrus,435
+H20.33.008,normal,80 year-old and over stage,,True,female,dorsolateral prefrontal cortex|middle temporal gyrus,3295
+H20.33.011,dementia,80 year-old and over stage,,True,female,dorsolateral prefrontal cortex|middle temporal gyrus,3548
+H20.33.012,normal,80 year-old and over stage,,True,female,dorsolateral prefrontal cortex|middle temporal gyrus,1187
+H20.33.013,normal,80 year-old and over stage,,True,male,dorsolateral prefrontal cortex|middle temporal gyrus,3844
+H20.33.014,normal,82-year-old stage,82.0,False,female,dorsolateral prefrontal cortex|middle temporal gyrus,4997
+H20.33.015,dementia,88-year-old stage,88.0,False,male,dorsolateral prefrontal cortex|middle temporal gyrus,2118
+H20.33.016,dementia,80 year-old and over stage,,True,female,dorsolateral prefrontal cortex|middle temporal gyrus,2464
+H20.33.017,dementia,69-year-old stage,69.0,False,male,dorsolateral prefrontal cortex|middle temporal gyrus,5910
+H20.33.018,dementia,81-year-old stage,81.0,False,female,dorsolateral prefrontal cortex|middle temporal gyrus,1680
+H20.33.019,normal,87-year-old stage,87.0,False,female,dorsolateral prefrontal cortex|middle temporal gyrus,2626
+H20.33.020,dementia,81-year-old stage,81.0,False,male,dorsolateral prefrontal cortex|middle temporal gyrus,2256
+H20.33.024,normal,80 year-old and over stage,,True,male,dorsolateral prefrontal cortex|middle temporal gyrus,4628
+H20.33.025,normal,80 year-old and over stage,,True,male,dorsolateral prefrontal cortex|middle temporal gyrus,3376
+H20.33.026,dementia,75-year-old stage,75.0,False,female,dorsolateral prefrontal cortex|middle temporal gyrus,1247
+H20.33.027,normal,80 year-old and over stage,,True,female,dorsolateral prefrontal cortex|middle temporal gyrus,2669
+H20.33.028,dementia,80 year-old and over stage,,True,female,dorsolateral prefrontal cortex|middle temporal gyrus,1136
+H20.33.029,dementia,80 year-old and over stage,,True,female,dorsolateral prefrontal cortex|middle temporal gyrus,2772
+H20.33.030,normal,86-year-old stage,86.0,False,female,dorsolateral prefrontal cortex|middle temporal gyrus,5248
+H20.33.031,dementia,87-year-old stage,87.0,False,female,dorsolateral prefrontal cortex|middle temporal gyrus,3291
+H20.33.032,normal,80 year-old and over stage,,True,male,dorsolateral prefrontal cortex|middle temporal gyrus,5418
+H20.33.033,dementia,68-year-old stage,68.0,False,male,dorsolateral prefrontal cortex|middle temporal gyrus,1562
+H20.33.034,normal,85-year-old stage,85.0,False,female,dorsolateral prefrontal cortex|middle temporal gyrus,4460
+H20.33.035,normal,80 year-old and over stage,,True,female,dorsolateral prefrontal cortex|middle temporal gyrus,3106
+H20.33.036,normal,80 year-old and over stage,,True,female,dorsolateral prefrontal cortex|middle temporal gyrus,707
+H20.33.037,dementia,80 year-old and over stage,,True,female,dorsolateral prefrontal cortex|middle temporal gyrus,1060
+H20.33.038,dementia,80 year-old and over stage,,True,female,dorsolateral prefrontal cortex|middle temporal gyrus,956
+H20.33.039,normal,80 year-old and over stage,,True,female,dorsolateral prefrontal cortex|middle temporal gyrus,3493
+H20.33.040,dementia,80 year-old and over stage,,True,male,dorsolateral prefrontal cortex|middle temporal gyrus,1665
+H20.33.041,dementia,80 year-old and over stage,,True,female,dorsolateral prefrontal cortex|middle temporal gyrus,3637
+H20.33.043,normal,85-year-old stage,85.0,False,male,middle temporal gyrus,2984
+H20.33.044,normal,81-year-old stage,81.0,False,male,dorsolateral prefrontal cortex|middle temporal gyrus,3428
+H20.33.045,dementia,77-year-old stage,77.0,False,female,dorsolateral prefrontal cortex|middle temporal gyrus,2035
+H20.33.046,dementia,80 year-old and over stage,,True,male,dorsolateral prefrontal cortex|middle temporal gyrus,2478
+H200.1023,normal,43-year-old stage,43.0,False,female,middle temporal gyrus,6
+H21.33.001,dementia,80-year-old stage,80.0,False,male,dorsolateral prefrontal cortex|middle temporal gyrus,3347
+H21.33.002,dementia,70-year-old stage,70.0,False,female,dorsolateral prefrontal cortex|middle temporal gyrus,3478
+H21.33.003,normal,78-year-old stage,78.0,False,male,dorsolateral prefrontal cortex|middle temporal gyrus,6642
+H21.33.004,normal,80 year-old and over stage,,True,male,dorsolateral prefrontal cortex|middle temporal gyrus,5695
+H21.33.005,dementia,80 year-old and over stage,,True,male,dorsolateral prefrontal cortex|middle temporal gyrus,1596
+H21.33.006,normal,80 year-old and over stage,,True,male,dorsolateral prefrontal cortex|middle temporal gyrus,3922
+H21.33.007,dementia,86-year-old stage,86.0,False,female,dorsolateral prefrontal cortex|middle temporal gyrus,3386
+H21.33.008,dementia,80 year-old and over stage,,True,female,dorsolateral prefrontal cortex|middle temporal gyrus,2965
+H21.33.009,dementia,65-year-old stage,65.0,False,female,middle temporal gyrus,1773
+H21.33.010,dementia,80 year-old and over stage,,True,female,middle temporal gyrus,719
+H21.33.011,normal,83-year-old stage,83.0,False,female,dorsolateral prefrontal cortex|middle temporal gyrus,6861
+H21.33.012,dementia,80 year-old and over stage,,True,female,dorsolateral prefrontal cortex|middle temporal gyrus,4259
+H21.33.013,dementia,80 year-old and over stage,,True,female,dorsolateral prefrontal cortex|middle temporal gyrus,2009
+H21.33.014,normal,80 year-old and over stage,,True,male,dorsolateral prefrontal cortex|middle temporal gyrus,2035
+H21.33.015,normal,80 year-old and over stage,,True,male,dorsolateral prefrontal cortex|middle temporal gyrus,4901
+H21.33.016,dementia,80 year-old and over stage,,True,female,dorsolateral prefrontal cortex|middle temporal gyrus,3967
+H21.33.017,dementia,80 year-old and over stage,,True,female,dorsolateral prefrontal cortex|middle temporal gyrus,3051
+H21.33.018,dementia,89-year-old stage,89.0,False,female,dorsolateral prefrontal cortex|middle temporal gyrus,2181
+H21.33.019,normal,75-year-old stage,75.0,False,male,dorsolateral prefrontal cortex|middle temporal gyrus,1750
+H21.33.020,dementia,82-year-old stage,82.0,False,male,dorsolateral prefrontal cortex|middle temporal gyrus,86
+H21.33.021,dementia,80 year-old and over stage,,True,male,dorsolateral prefrontal cortex|middle temporal gyrus,712
+H21.33.022,normal,82-year-old stage,82.0,False,female,dorsolateral prefrontal cortex|middle temporal gyrus,3072
+H21.33.023,normal,80 year-old and over stage,,True,male,dorsolateral prefrontal cortex|middle temporal gyrus,2689
+H21.33.025,normal,88-year-old stage,88.0,False,female,dorsolateral prefrontal cortex|middle temporal gyrus,1777
+H21.33.026,normal,80 year-old and over stage,,True,female,dorsolateral prefrontal cortex|middle temporal gyrus,2623
+H21.33.027,dementia,80 year-old and over stage,,True,male,dorsolateral prefrontal cortex|middle temporal gyrus,4950
+H21.33.028,normal,72-year-old stage,72.0,False,male,dorsolateral prefrontal cortex|middle temporal gyrus,1335
+H21.33.029,dementia,89-year-old stage,89.0,False,male,dorsolateral prefrontal cortex|middle temporal gyrus,2413
+H21.33.030,normal,89-year-old stage,89.0,False,male,dorsolateral prefrontal cortex|middle temporal gyrus,3399
+H21.33.031,dementia,84-year-old stage,84.0,False,male,dorsolateral prefrontal cortex|middle temporal gyrus,1897
+H21.33.032,normal,80 year-old and over stage,,True,female,dorsolateral prefrontal cortex|middle temporal gyrus,3669
+H21.33.033,normal,83-year-old stage,83.0,False,female,dorsolateral prefrontal cortex|middle temporal gyrus,896
+H21.33.034,dementia,80 year-old and over stage,,True,female,dorsolateral prefrontal cortex|middle temporal gyrus,70
+H21.33.035,normal,80 year-old and over stage,,True,female,dorsolateral prefrontal cortex|middle temporal gyrus,2679
+H21.33.036,normal,80 year-old and over stage,,True,female,dorsolateral prefrontal cortex|middle temporal gyrus,3288
+H21.33.037,normal,88-year-old stage,88.0,False,female,dorsolateral prefrontal cortex|middle temporal gyrus,2545
+H21.33.038,normal,84-year-old stage,84.0,False,female,dorsolateral prefrontal cortex|middle temporal gyrus,2840
+H21.33.039,dementia,88-year-old stage,88.0,False,female,middle temporal gyrus,1013
+H21.33.040,normal,83-year-old stage,83.0,False,male,dorsolateral prefrontal cortex|middle temporal gyrus,2077
+H21.33.041,normal,80 year-old and over stage,,True,female,dorsolateral prefrontal cortex|middle temporal gyrus,2510
+H21.33.042,dementia,80 year-old and over stage,,True,female,dorsolateral prefrontal cortex|middle temporal gyrus,2961
+H21.33.043,dementia,80 year-old and over stage,,True,female,dorsolateral prefrontal cortex|middle temporal gyrus,3673
+H21.33.044,dementia,88-year-old stage,88.0,False,female,dorsolateral prefrontal cortex|middle temporal gyrus,150
+H21.33.045,dementia,80 year-old and over stage,,True,female,dorsolateral prefrontal cortex|middle temporal gyrus,374
+H21.33.046,dementia,80 year-old and over stage,,True,male,dorsolateral prefrontal cortex|middle temporal gyrus,329
+H21.33.047,normal,80 year-old and over stage,,True,male,dorsolateral prefrontal cortex|middle temporal gyrus,2612

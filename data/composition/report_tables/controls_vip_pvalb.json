@@ -1,0 +1,26 @@
+{
+ "C5_presence_human": {
+  "absent": []
+ },
+ "C6_roundtrip_human": {
+  "n_cells_checked": 400,
+  "max_abs_diff": 0.0,
+  "pass": true
+ },
+ "C5_presence_macaque": {
+  "absent": []
+ },
+ "C6_roundtrip_macaque": {
+  "n_cells_checked": 400,
+  "max_abs_diff": 0.0,
+  "pass": true
+ },
+ "C5_presence_mouse": {
+  "absent": []
+ },
+ "C6_roundtrip_mouse": {
+  "n_cells_checked": 400,
+  "max_abs_diff": 0.0,
+  "pass": true
+ }
+}

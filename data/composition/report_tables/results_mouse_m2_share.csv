@@ -1,0 +1,42 @@
+donor_id,cell_type,n_cells,Ap1s1,Ap1s2,total,share_AP1S2
+8,L2/3 intratelencephalic projecting glutamatergic neuron,5915,7337.0,487.0,7824.0,0.06224437627811861
+8,L4/5 intratelencephalic projecting glutamatergic neuron,4574,3905.0,238.0,4143.0,0.057446294955346366
+8,L5 extratelencephalic projecting glutamatergic cortical neuron,1029,1594.0,155.0,1749.0,0.08862206975414523
+8,L5 intratelencephalic projecting glutamatergic neuron,2599,2931.0,346.0,3277.0,0.10558437595361611
+8,L5/6 near-projecting glutamatergic neuron,755,321.0,79.0,400.0,0.1975
+8,L6 corticothalamic-projecting glutamatergic cortical neuron,770,547.0,111.0,658.0,0.16869300911854104
+8,L6 intratelencephalic projecting glutamatergic neuron,422,572.0,60.0,632.0,0.0949367088607595
+8,VIP GABAergic interneuron,641,157.0,1081.0,1238.0,0.8731825525040388
+8,astrocyte,3074,566.0,373.0,939.0,0.3972310969116081
+8,endothelial cell,505,61.0,126.0,187.0,0.6737967914438503
+8,lamp5 GABAergic interneuron,568,200.0,300.0,500.0,0.6
+8,microglial cell,329,35.0,19.0,54.0,0.35185185185185186
+8,oligodendrocyte,1424,119.0,65.0,184.0,0.3532608695652174
+8,oligodendrocyte precursor cell,772,142.0,111.0,253.0,0.43873517786561267
+8,pericyte,208,22.0,11.0,33.0,0.3333333333333333
+8,perivascular macrophage,95,8.0,22.0,30.0,0.7333333333333333
+8,pvalb GABAergic interneuron,1187,568.0,241.0,809.0,0.2978986402966625
+8,sncg GABAergic interneuron,129,66.0,85.0,151.0,0.5629139072847682
+8,sst GABAergic interneuron,869,498.0,268.0,766.0,0.34986945169712796
+8,vascular leptomeningeal cell,264,54.0,15.0,69.0,0.21739130434782608
+D,L2/3 intratelencephalic projecting glutamatergic neuron,2040,1117.0,131.0,1248.0,0.10496794871794872
+D,L4/5 intratelencephalic projecting glutamatergic neuron,2057,821.0,92.0,913.0,0.10076670317634173
+D,L5 extratelencephalic projecting glutamatergic cortical neuron,1107,784.0,141.0,925.0,0.15243243243243243
+D,L5 intratelencephalic projecting glutamatergic neuron,2095,992.0,234.0,1226.0,0.19086460032626426
+D,L5/6 near-projecting glutamatergic neuron,633,149.0,51.0,200.0,0.255
+D,L6 corticothalamic-projecting glutamatergic cortical neuron,3101,1275.0,392.0,1667.0,0.23515296940611877
+D,L6 intratelencephalic projecting glutamatergic neuron,935,522.0,63.0,585.0,0.1076923076923077
+D,L6b glutamatergic cortical neuron,84,38.0,8.0,46.0,0.17391304347826086
+D,VIP GABAergic interneuron,299,52.0,314.0,366.0,0.8579234972677595
+D,astrocyte,2127,243.0,186.0,429.0,0.43356643356643354
+D,endothelial cell,681,142.0,318.0,460.0,0.691304347826087
+D,lamp5 GABAergic interneuron,312,61.0,88.0,149.0,0.5906040268456376
+D,microglial cell,438,32.0,37.0,69.0,0.5362318840579711
+D,oligodendrocyte,2311,179.0,85.0,264.0,0.32196969696969696
+D,oligodendrocyte precursor cell,555,59.0,66.0,125.0,0.528
+D,pericyte,178,27.0,25.0,52.0,0.4807692307692308
+D,perivascular macrophage,32,3.0,6.0,9.0,
+D,pvalb GABAergic interneuron,883,261.0,114.0,375.0,0.304
+D,sncg GABAergic interneuron,92,18.0,20.0,38.0,0.5263157894736842
+D,sst GABAergic interneuron,644,185.0,101.0,286.0,0.3531468531468531
+D,vascular leptomeningeal cell,141,36.0,35.0,71.0,0.49295774647887325

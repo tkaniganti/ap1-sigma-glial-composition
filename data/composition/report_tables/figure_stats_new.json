@@ -1,0 +1,172 @@
+{
+ "controls": {
+  "C1_planted_log2fc": {
+   "expected": [
+    1.0,
+    0.0,
+    -2.0
+   ],
+   "got": [
+    1.0,
+    0.0,
+    -2.0
+   ],
+   "pass": true
+  },
+  "C2_zero_case": {
+   "note": "no change returns exactly 0.0",
+   "got": 0.0,
+   "pass": true
+  },
+  "C3_zero_ratio_is_nan": {
+   "got": [
+    null,
+    null
+   ],
+   "pass": true
+  },
+  "C4_nan_propagates": {
+   "pass": true
+  },
+  "C5_fraction_unit_and_zero": {
+   "pass": true,
+   "note": "unit and zero cases checked inline"
+  }
+ },
+ "stats": {
+  "F6_AP1S2_human_AP1B1": {
+   "n_donors": 3,
+   "n_positive": 3,
+   "median_log2fc": 2.4434900747682757,
+   "sign_p": 0.25
+  },
+  "F6_AP1S2_human_AP1G1": {
+   "n_donors": 3,
+   "n_positive": 3,
+   "median_log2fc": 1.4182186415137596,
+   "sign_p": 0.25
+  },
+  "F6_AP1S2_human_AP1M1": {
+   "n_donors": 3,
+   "n_positive": 3,
+   "median_log2fc": 1.3008364385461781,
+   "sign_p": 0.25
+  },
+  "F6_AP1S2_macaque_AP1B1": {
+   "n_donors": 3,
+   "n_positive": 3,
+   "median_log2fc": 2.7529719069432224,
+   "sign_p": 0.25
+  },
+  "F6_AP1S2_macaque_AP1M1": {
+   "n_donors": 3,
+   "n_positive": 3,
+   "median_log2fc": 1.8733962710044223,
+   "sign_p": 0.25
+  },
+  "F6_AP1S2_mouse_AP1B1": {
+   "n_donors": 11,
+   "n_positive": 0,
+   "median_log2fc": -0.7000069961699747,
+   "sign_p": 0.0009765625
+  },
+  "F6_AP1S2_mouse_AP1G1": {
+   "n_donors": 12,
+   "n_positive": 0,
+   "median_log2fc": -0.8351704048676618,
+   "sign_p": 0.00048828125
+  },
+  "F6_AP1S2_mouse_AP1M1": {
+   "n_donors": 11,
+   "n_positive": 2,
+   "median_log2fc": -0.17146278276490995,
+   "sign_p": 0.0654296875
+  },
+  "F6_AP1S1_human_AP1B1": {
+   "n_donors": 3,
+   "n_positive": 3,
+   "median_log2fc": 0.6264660529006556,
+   "sign_p": 0.25
+  },
+  "F6_AP1S1_human_AP1G1": {
+   "n_donors": 3,
+   "n_positive": 0,
+   "median_log2fc": -0.25067719931381105,
+   "sign_p": 0.25
+  },
+  "F6_AP1S1_human_AP1M1": {
+   "n_donors": 3,
+   "n_positive": 0,
+   "median_log2fc": -0.5203753354286158,
+   "sign_p": 0.25
+  },
+  "F6_AP1S1_macaque_AP1B1": {
+   "n_donors": 3,
+   "n_positive": 3,
+   "median_log2fc": 1.1843119001981781,
+   "sign_p": 0.25
+  },
+  "F6_AP1S1_macaque_AP1M1": {
+   "n_donors": 3,
+   "n_positive": 2,
+   "median_log2fc": 0.13961936898921737,
+   "sign_p": 1.0
+  },
+  "F6_AP1S1_mouse_AP1B1": {
+   "n_donors": 11,
+   "n_positive": 6,
+   "median_log2fc": 0.10677446691114331,
+   "sign_p": 1.0
+  },
+  "F6_AP1S1_mouse_AP1G1": {
+   "n_donors": 12,
+   "n_positive": 7,
+   "median_log2fc": 0.060395112018498225,
+   "sign_p": 0.7744140625
+  },
+  "F6_AP1S1_mouse_AP1M1": {
+   "n_donors": 11,
+   "n_positive": 11,
+   "median_log2fc": 0.6087682027376771,
+   "sign_p": 0.0009765625
+  },
+  "F6C_AP1M1_over_AP1B1_human": {
+   "n_donors": 3,
+   "n_positive": 3,
+   "median_log2fc": 1.1404235745501667
+  },
+  "F6C_AP1G1_over_AP1B1_human": {
+   "n_donors": 3,
+   "n_positive": 3,
+   "median_log2fc": 1.0230413715825866
+  },
+  "F6C_AP1M1_over_AP1B1_macaque": {
+   "n_donors": 3,
+   "n_positive": 3,
+   "median_log2fc": 1.04469253120896
+  },
+  "F6C_AP1M1_over_AP1B1_mouse": {
+   "n_donors": 11,
+   "n_positive": 0,
+   "median_log2fc": -0.5019937358265336
+  },
+  "F6C_AP1G1_over_AP1B1_mouse": {
+   "n_donors": 11,
+   "n_positive": 7,
+   "median_log2fc": 0.11726944137314668
+  },
+  "F7A_macaque_oligodendrocyte": {
+   "M1_median": 0.8461538461538461,
+   "MTG_median": 0.8678414096916299,
+   "difference": -0.021687563537783783
+  },
+  "F9_background": {
+   "n_autosomal_pairs": 2980,
+   "AP1S2_abs_delta": 0.3627747675885735,
+   "autosomal_median": 0.1351872891352066,
+   "percentile": 86.3758389261745,
+   "ratio_to_median": 2.683497612158987,
+   "n_pairs_at_or_above": 406
+  }
+ }
+}

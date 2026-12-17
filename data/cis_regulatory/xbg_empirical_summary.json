@@ -1,0 +1,182 @@
+{
+  "n_bg_total": 320,
+  "placements": {
+    "all": {
+      "n_bg": 320,
+      "AP1S2_promoter": {
+        "thr_50": {
+          "n_primate_ret_rodent_lost": 0,
+          "rate_per_kb": 0.0,
+          "percentile_le": 43.44,
+          "empirical_p_ge": 1.0
+        },
+        "thr_35": {
+          "n_primate_ret_rodent_lost": 0,
+          "rate_per_kb": 0.0,
+          "percentile_le": 20.94,
+          "empirical_p_ge": 1.0
+        }
+      },
+      "AP1S2_element1": {
+        "thr_50": {
+          "n_primate_ret_rodent_lost": 1,
+          "rate_per_kb": 0.9381,
+          "percentile_le": 65.94,
+          "empirical_p_ge": 0.3406
+        },
+        "thr_35": {
+          "n_primate_ret_rodent_lost": 2,
+          "rate_per_kb": 1.8762,
+          "percentile_le": 72.5,
+          "empirical_p_ge": 0.275
+        }
+      },
+      "AP1S2_ODC_445421": {
+        "thr_50": {
+          "n_primate_ret_rodent_lost": 0,
+          "rate_per_kb": 0.0,
+          "percentile_le": 43.44,
+          "empirical_p_ge": 1.0
+        },
+        "thr_35": {
+          "n_primate_ret_rodent_lost": 1,
+          "rate_per_kb": 2.1459,
+          "percentile_le": 87.5,
+          "empirical_p_ge": 0.125
+        }
+      },
+      "AP1S2_element2": {
+        "thr_50": {
+          "n_primate_ret_rodent_lost": 0,
+          "rate_per_kb": 0.0,
+          "percentile_le": 43.44,
+          "empirical_p_ge": 1.0
+        },
+        "thr_35": {
+          "n_primate_ret_rodent_lost": 1,
+          "rate_per_kb": 0.999,
+          "percentile_le": 47.81,
+          "empirical_p_ge": 0.5219
+        }
+      }
+    },
+    "promoter": {
+      "n_bg": 244,
+      "AP1S2_promoter": {
+        "thr_50": {
+          "n_primate_ret_rodent_lost": 0,
+          "rate_per_kb": 0.0,
+          "percentile_le": 38.93,
+          "empirical_p_ge": 1.0
+        },
+        "thr_35": {
+          "n_primate_ret_rodent_lost": 0,
+          "rate_per_kb": 0.0,
+          "percentile_le": 19.26,
+          "empirical_p_ge": 1.0
+        }
+      },
+      "AP1S2_element1": {
+        "thr_50": {
+          "n_primate_ret_rodent_lost": 1,
+          "rate_per_kb": 0.9381,
+          "percentile_le": 68.44,
+          "empirical_p_ge": 0.3156
+        },
+        "thr_35": {
+          "n_primate_ret_rodent_lost": 2,
+          "rate_per_kb": 1.8762,
+          "percentile_le": 75.0,
+          "empirical_p_ge": 0.25
+        }
+      },
+      "AP1S2_ODC_445421": {
+        "thr_50": {
+          "n_primate_ret_rodent_lost": 0,
+          "rate_per_kb": 0.0,
+          "percentile_le": 38.93,
+          "empirical_p_ge": 1.0
+        },
+        "thr_35": {
+          "n_primate_ret_rodent_lost": 1,
+          "rate_per_kb": 2.1459,
+          "percentile_le": 87.7,
+          "empirical_p_ge": 0.123
+        }
+      },
+      "AP1S2_element2": {
+        "thr_50": {
+          "n_primate_ret_rodent_lost": 0,
+          "rate_per_kb": 0.0,
+          "percentile_le": 38.93,
+          "empirical_p_ge": 1.0
+        },
+        "thr_35": {
+          "n_primate_ret_rodent_lost": 1,
+          "rate_per_kb": 0.999,
+          "percentile_le": 42.62,
+          "empirical_p_ge": 0.5738
+        }
+      }
+    },
+    "distal_1kb": {
+      "n_bg": 76,
+      "AP1S2_promoter": {
+        "thr_50": {
+          "n_primate_ret_rodent_lost": 0,
+          "rate_per_kb": 0.0,
+          "percentile_le": 57.89,
+          "empirical_p_ge": 1.0
+        },
+        "thr_35": {
+          "n_primate_ret_rodent_lost": 0,
+          "rate_per_kb": 0.0,
+          "percentile_le": 26.32,
+          "empirical_p_ge": 1.0
+        }
+      },
+      "AP1S2_element1": {
+        "thr_50": {
+          "n_primate_ret_rodent_lost": 1,
+          "rate_per_kb": 0.9381,
+          "percentile_le": 57.89,
+          "empirical_p_ge": 0.4211
+        },
+        "thr_35": {
+          "n_primate_ret_rodent_lost": 2,
+          "rate_per_kb": 1.8762,
+          "percentile_le": 64.47,
+          "empirical_p_ge": 0.3553
+        }
+      },
+      "AP1S2_ODC_445421": {
+        "thr_50": {
+          "n_primate_ret_rodent_lost": 0,
+          "rate_per_kb": 0.0,
+          "percentile_le": 57.89,
+          "empirical_p_ge": 1.0
+        },
+        "thr_35": {
+          "n_primate_ret_rodent_lost": 1,
+          "rate_per_kb": 2.1459,
+          "percentile_le": 86.84,
+          "empirical_p_ge": 0.1316
+        }
+      },
+      "AP1S2_element2": {
+        "thr_50": {
+          "n_primate_ret_rodent_lost": 0,
+          "rate_per_kb": 0.0,
+          "percentile_le": 57.89,
+          "empirical_p_ge": 1.0
+        },
+        "thr_35": {
+          "n_primate_ret_rodent_lost": 1,
+          "rate_per_kb": 0.999,
+          "percentile_le": 64.47,
+          "empirical_p_ge": 0.3553
+        }
+      }
+    }
+  }
+}

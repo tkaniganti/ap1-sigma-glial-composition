@@ -1,0 +1,85 @@
+cell_type,human,n_human,macaque,n_macaque,mouse,n_mouse,rat,n_rat,gap_human_minus_mouse
+adaxial cell,nan,0,nan,0,nan,0,nan,0,nan
+amacrine cell,nan,0,nan,0,nan,0,nan,0,nan
+astrocyte,0.8728971048513302,10,nan,0,0.5085309924568624,14,0.1924603174603174,34,0.3643661123944678
+astrocyte of the cerebral cortex,0.8492462311557789,3,0.9414414414414416,3,nan,0,nan,0,nan
+blood cell,nan,0,nan,0,nan,0,nan,0,nan
+cardiac muscle cell,nan,0,nan,0,nan,0,nan,0,nan
+cardiocyte,nan,0,nan,0,nan,0,nan,0,nan
+caudal ganglionic eminence derived interneuron,0.9514877102199224,5,0.9011857707509882,3,nan,0,nan,0,nan
+central nervous system macrophage,0.9641763625229639,2,nan,0,nan,0,nan,0,nan
+cerebral cortex endothelial cell,0.8571428571428571,1,nan,0,nan,0,nan,0,nan
+committed oligodendrocyte precursor,0.935483870967742,1,nan,0,nan,0,nan,0,nan
+common myeloid progenitor,nan,0,nan,0,nan,0,nan,0,nan
+cone retinal bipolar cell,nan,0,nan,0,nan,0,nan,0,nan
+corticothalamic-projecting glutamatergic cortical neuron,0.1268817204301075,5,0.4077134986225895,3,nan,0,nan,0,nan
+ectodermal cell,nan,0,nan,0,nan,0,nan,0,nan
+embryonic cell,nan,0,nan,0,nan,0,nan,0,nan
+endodermal cell,nan,0,nan,0,nan,0,nan,0,nan
+endothelial cell,0.8487577639751553,2,nan,0,0.7014150487781319,14,0.1833333333333333,2,0.14734271519702347
+ependymal cell,0.9629629629629628,1,nan,0,nan,0,nan,0,nan
+epidermal cell,nan,0,nan,0,nan,0,nan,0,nan
+epithelial cell,nan,0,nan,0,nan,0,nan,0,nan
+eye photoreceptor cell,nan,0,nan,0,nan,0,nan,0,nan
+gabaergic interneuron,nan,0,nan,0,nan,0,0.203781512605042,19,nan
+gabaergic neuron,nan,0,nan,0,0.6213549817423056,12,0.2084583901773533,19,nan
+glial cell,nan,0,nan,0,nan,0,nan,0,nan
+glutamatergic neuron,nan,0,nan,0,0.1517730911257903,12,0.0500794912559618,19,nan
+hatching gland cell,nan,0,nan,0,nan,0,nan,0,nan
+hematopoietic cell,nan,0,nan,0,nan,0,nan,0,nan
+hematopoietic stem cell,nan,0,nan,0,nan,0,nan,0,nan
+immature schwann cell,nan,0,nan,0,nan,0,nan,0,nan
+integument ionocyte,nan,0,nan,0,nan,0,nan,0,nan
+ionocyte,nan,0,nan,0,nan,0,nan,0,nan
+ionocyte progenitor cell,nan,0,nan,0,nan,0,nan,0,nan
+kidney cell,nan,0,nan,0,nan,0,nan,0,nan
+l2/3 intratelencephalic projecting glutamatergic neuron,nan,0,nan,0,0.08360616249803365,2,nan,0,nan
+l2/3-6 intratelencephalic projecting glutamatergic neuron,0.2567649008618092,5,0.5308686288585787,3,nan,0,nan,0,nan
+l4/5 intratelencephalic projecting glutamatergic neuron,nan,0,nan,0,0.079106499065844,2,nan,0,nan
+l5 extratelencephalic projecting glutamatergic cortical neuron,0.5675675675675675,5,0.6774193548387096,3,0.1205272510932888,2,nan,0,0.4470403164742788
+l5 intratelencephalic projecting glutamatergic neuron,nan,0,nan,0,0.14822448813994016,2,nan,0,nan
+l5/6 near-projecting glutamatergic neuron,nan,0,nan,0,0.22625,2,nan,0,nan
+l6 corticothalamic-projecting glutamatergic cortical neuron,nan,0,nan,0,0.20192298926232985,2,nan,0,nan
+l6 intratelencephalic projecting glutamatergic neuron,nan,0,nan,0,0.1013145082765336,2,nan,0,nan
+l6b glutamatergic cortical neuron,0.1816386969397828,5,0.398989898989899,3,0.1739130434782608,1,nan,0,0.007725653461521986
+lamp5 gabaergic interneuron,0.9422760580230296,5,0.9532434709351306,3,0.5953020134228189,2,nan,0,0.34697404460021075
+lateral mesodermal cell,nan,0,nan,0,nan,0,nan,0,nan
+lens fiber cell,nan,0,nan,0,nan,0,nan,0,nan
+leptomeningeal cell,nan,0,nan,0,0.1904761904761904,9,nan,0,nan
+macrophage,nan,0,nan,0,0.5941639813820265,12,nan,0,nan
+melanocyte,nan,0,nan,0,nan,0,nan,0,nan
+mesenchymal cell,nan,0,nan,0,nan,0,nan,0,nan
+mesodermal cell,nan,0,nan,0,nan,0,nan,0,nan
+microglial cell,0.75,8,0.9019607843137256,3,0.4440418679549114,2,0.21514397440455024,18,0.3059581320450886
+midbrain interneuron,nan,0,nan,0,nan,0,nan,0,nan
+muller cell,nan,0,nan,0,nan,0,nan,0,nan
+muscle cell,nan,0,nan,0,nan,0,nan,0,nan
+myoblast,nan,0,nan,0,nan,0,nan,0,nan
+near-projecting glutamatergic cortical neuron,0.3240343347639485,5,0.6341463414634146,3,nan,0,nan,0,nan
+neuroblast,nan,0,nan,0,nan,0,nan,0,nan
+neuron,nan,0,nan,0,nan,0,0.12382139692073155,24,nan
+neuronal stem cell,nan,0,nan,0,nan,0,nan,0,nan
+neutrophil,nan,0,nan,0,nan,0,nan,0,nan
+nucleate erythrocyte,nan,0,nan,0,nan,0,nan,0,nan
+oligodendrocyte,0.841796875,13,0.8678414096916299,3,0.33694530443756443,14,0.26812023541493857,36,0.5048515705624356
+oligodendrocyte precursor cell,0.6356767097082736,12,0.6637931034482759,3,0.4753242644732679,14,0.2307692307692307,19,0.1603524452350057
+paraxial cell,nan,0,nan,0,nan,0,nan,0,nan
+pericyte,nan,0,nan,0,0.4388789505068575,10,nan,0,nan
+peridermal cell,nan,0,nan,0,nan,0,nan,0,nan
+perivascular macrophage,nan,0,nan,0,0.7333333333333333,1,nan,0,nan
+pigment cell,nan,0,nan,0,nan,0,nan,0,nan
+primary neuron,nan,0,nan,0,nan,0,nan,0,nan
+primordial germ cell,nan,0,nan,0,nan,0,nan,0,nan
+pvalb chandelier gabaergic interneuron,0.4378109452736318,5,0.4354838709677419,3,nan,0,nan,0,nan
+pvalb gabaergic interneuron,0.5975378787878788,5,0.7346938775510204,3,0.30094932014833126,2,0.0416666666666666,3,0.29658855863954753
+radial glial cell,nan,0,nan,0,nan,0,nan,0,nan
+retinal cone cell,nan,0,nan,0,nan,0,nan,0,nan
+retinal ganglion cell,nan,0,nan,0,nan,0,nan,0,nan
+retinal rod cell,nan,0,nan,0,nan,0,nan,0,nan
+skeletal muscle cell,nan,0,nan,0,nan,0,nan,0,nan
+sncg gabaergic interneuron,0.9263038548752834,3,0.900726392251816,3,0.5446148483792261,2,nan,0,0.3816890064960573
+sst gabaergic interneuron,0.4298029556650246,5,0.5881481481481482,3,0.3515081524219905,2,0.1629955947136563,19,0.07829480324303406
+unknown,nan,0,nan,0,nan,0,nan,0,nan
+vascular leptomeningeal cell,nan,0,nan,0,0.3551745254133496,2,nan,0,nan
+vip gabaergic interneuron,0.8505947200464172,5,0.9253152279340446,3,0.8655530248858991,2,nan,0,-0.014958304839481906
+xanthophore,nan,0,nan,0,nan,0,nan,0,nan

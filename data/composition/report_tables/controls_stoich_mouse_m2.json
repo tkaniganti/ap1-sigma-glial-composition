@@ -1,0 +1,115 @@
+{
+ "C1_planted_2.0_and_4.0": {
+  "expected": [
+   2.0,
+   4.0
+  ],
+  "got": [
+   2.0,
+   4.0
+  ],
+  "pass": true
+ },
+ "C2_zero_numerator": {
+  "expected": [
+   0.0
+  ],
+  "got": [
+   0.0
+  ],
+  "pass": true
+ },
+ "C3_zero_denominator_is_nan": {
+  "got": null,
+  "pass": true
+ },
+ "C4_floor": {
+  "ref19_is_nan": true,
+  "ref20_value": 2.0,
+  "pass": true
+ },
+ "C4b_position_floor_not_rescued_by_reference": {
+  "pos19_abundant_ref_is_nan": true,
+  "pos20_value": 0.08,
+  "pass": true
+ },
+ "C5b_family_sweep_mouse_m2": {
+  "family_symbols_in_object": [
+   "Ap1b1",
+   "Ap1g1",
+   "Ap1g2",
+   "Ap1m1",
+   "Ap1m2",
+   "Ap1s1",
+   "Ap1s2",
+   "Ap1s3",
+   "Ap2b1",
+   "Ap2m1",
+   "Ap2s1",
+   "Ap3b1",
+   "Ap3b2",
+   "Ap3m1",
+   "Ap3m2",
+   "Ap3s1",
+   "Ap3s2",
+   "Ap4b1",
+   "Ap4m1",
+   "Ap4s1",
+   "Ap5b1",
+   "Ap5m1",
+   "Ap5s1"
+  ],
+  "named_by_this_script": [
+   "Ap1b1",
+   "Ap1g1",
+   "Ap1g2",
+   "Ap1m1",
+   "Ap1m2",
+   "Ap1s1",
+   "Ap1s2",
+   "Ap1s3"
+  ],
+  "present_but_not_named": [
+   "Ap2b1",
+   "Ap2m1",
+   "Ap2s1",
+   "Ap3b1",
+   "Ap3b2",
+   "Ap3m1",
+   "Ap3m2",
+   "Ap3s1",
+   "Ap3s2",
+   "Ap4b1",
+   "Ap4m1",
+   "Ap4s1",
+   "Ap5b1",
+   "Ap5m1",
+   "Ap5s1"
+  ]
+ },
+ "C5_gene_completeness_mouse_m2": {
+  "match_counts": {
+   "Ap1s1": 1,
+   "Ap1s2": 1,
+   "Ap1b1": 1,
+   "Ap1g1": 1,
+   "Ap1m1": 1,
+   "Ap1s3": 1,
+   "Ap1g2": 1,
+   "Ap1m2": 1
+  },
+  "pass": true
+ },
+ "C6_roundtrip_mouse_m2": {
+  "n_cells_checked": 400,
+  "max_abs_diff": 0.0,
+  "pass": true
+ },
+ "C7_group_completeness_mouse_m2": {
+  "n_expected": 41,
+  "n_found": 41,
+  "n_missing": 0,
+  "missing_examples": [],
+  "pass": true
+ }
+}

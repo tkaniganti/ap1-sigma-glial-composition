@@ -1,0 +1,13 @@
+donor_id,Ap1s1_raw_sum,Ap1s2_raw_sum,sigma1b_share,cells,stage,sex,tissues,age_months
+18_45_M,48028.0,1986.0,0.0397088815131763,101,18-month-old stage,male,brain,18.0
+18_46_F,73032.0,1593.0,0.0213467336683417,159,18-month-old stage,female,brain,18.0
+18_47_F,49180.0,2560.0,0.0494781600309238,230,18-month-old stage,female,brain,18.0
+18_53_M,30546.0,3497.0,0.1027230267602737,74,18-month-old stage,male,brain,18.0
+24_60_M,27901.0,4235.0,0.1317836694050286,134,20-month-old stage and over,male,brain,20.0
+3_10_M,23238.0,2497.0,0.0970273945987954,404,3-month-old stage,male,brain,3.0
+3_11_M,5816.0,368.0,0.0595084087968952,42,3-month-old stage,male,brain,3.0
+3_38_F,4955.0,401.0,0.0748693054518297,42,3-month-old stage,female,brain,3.0
+3_39_F,4433.0,223.0,0.0478951890034364,82,3-month-old stage,female,brain,3.0
+3_56_F,2328.0,1.0,0.0004293688278231,38,3-month-old stage,female,brain,3.0
+3_8_M,13171.0,946.0,0.0670114046893815,340,3-month-old stage,male,brain,3.0
+3_9_M,24803.0,2430.0,0.0892299783351081,448,3-month-old stage,male,brain,3.0

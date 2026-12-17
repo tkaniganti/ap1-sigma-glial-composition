@@ -1,0 +1,32 @@
+{
+ "C1_median_is_50": {
+  "got": 50.0,
+  "expected": 50.0,
+  "pass": true
+ },
+ "C2_minimum": {
+  "got": 16.666666666666668,
+  "expected": 16.666666666666668,
+  "pass": true
+ },
+ "C3_maximum": {
+  "got": 83.33333333333333,
+  "expected": 83.33333333333333,
+  "pass": true
+ },
+ "C4_outside_above": {
+  "got": 100.0,
+  "expected": 100.0,
+  "pass": true
+ },
+ "C5_outside_below": {
+  "got": 0.0,
+  "expected": 0.0,
+  "pass": true
+ },
+ "C6_zero_value_case": {
+  "got": 33.333333333333336,
+  "expected": 33.333333333333336,
+  "pass": true
+ }
+}

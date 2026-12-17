@@ -1,0 +1,348 @@
+AP1S1,AP1S2,tissue,cell_type,donor_id,suspension_type,assay,development_stage,disease,n_cells
+3232.0,7788.0,dorsal plus ventral thalamus,astrocyte,HES-3 NKX2.1GFP/w,cell,10x 3' v2,blastula stage,normal,2552
+15.0,12.0,dorsal plus ventral thalamus,cell,BRC2006,cell,10x 3' v2,9th week post-fertilization stage,normal,42
+13.0,6.0,dorsal plus ventral thalamus,cell,BRC2021,cell,10x 3' v2,9th week post-fertilization stage,normal,36
+10.0,5.0,dorsal plus ventral thalamus,cell,BRC2057,cell,10x 3' v2,9th week post-fertilization stage,normal,16
+16.0,10.0,dorsal plus ventral thalamus,cell,BRC2061,cell,10x 3' v3,Carnegie stage 20,normal,26
+12.0,13.0,dorsal plus ventral thalamus,cell,BRC2073,cell,10x 3' v2,Carnegie stage 20,normal,31
+15.0,8.0,dorsal plus ventral thalamus,cell,BRC2191,cell,10x 3' v3,Carnegie stage 20,normal,40
+134.0,224.0,dorsal plus ventral thalamus,cell,XDD:385,cell,10x 3' v3,15th week post-fertilization stage,normal,288
+228.0,1848.0,dorsal plus ventral thalamus,ciliated cell,HES-3 NKX2.1GFP/w,cell,10x 3' v2,blastula stage,normal,376
+0.0,2.0,dorsal plus ventral thalamus,erythrocyte,BRC2006,cell,10x 3' v2,9th week post-fertilization stage,normal,20
+0.0,2.0,dorsal plus ventral thalamus,erythrocyte,BRC2021,cell,10x 3' v2,9th week post-fertilization stage,normal,46
+0.0,4.0,dorsal plus ventral thalamus,erythrocyte,BRC2057,cell,10x 3' v2,9th week post-fertilization stage,normal,38
+0.0,0.0,dorsal plus ventral thalamus,erythrocyte,BRC2061,cell,10x 3' v3,Carnegie stage 20,normal,38
+0.0,6.0,dorsal plus ventral thalamus,erythrocyte,BRC2073,cell,10x 3' v2,Carnegie stage 20,normal,60
+2.0,8.0,dorsal plus ventral thalamus,erythrocyte,BRC2191,cell,10x 3' v3,Carnegie stage 20,normal,102
+8.0,4.0,dorsal plus ventral thalamus,erythrocyte,XDD:385,cell,10x 3' v3,15th week post-fertilization stage,normal,246
+0.0,2.0,dorsal plus ventral thalamus,fibroblast,BRC2073,cell,10x 3' v2,Carnegie stage 20,normal,2
+4.0,0.0,dorsal plus ventral thalamus,fibroblast,XDD:385,cell,10x 3' v3,15th week post-fertilization stage,normal,8
+554.0,1162.0,dorsal plus ventral thalamus,glial cell,HES-3 NKX2.1GFP/w,cell,10x 3' v2,blastula stage,normal,588
+424.0,320.0,dorsal plus ventral thalamus,glioblast,BRC2006,cell,10x 3' v2,9th week post-fertilization stage,normal,600
+732.0,332.0,dorsal plus ventral thalamus,glioblast,BRC2021,cell,10x 3' v2,9th week post-fertilization stage,normal,1184
+756.0,672.0,dorsal plus ventral thalamus,glioblast,BRC2057,cell,10x 3' v2,9th week post-fertilization stage,normal,1152
+0.0,8.0,dorsal plus ventral thalamus,glioblast,BRC2061,cell,10x 3' v3,Carnegie stage 20,normal,4
+24.0,24.0,dorsal plus ventral thalamus,glioblast,BRC2073,cell,10x 3' v2,Carnegie stage 20,normal,64
+4512.0,5600.0,dorsal plus ventral thalamus,glioblast,XDD:385,cell,10x 3' v3,15th week post-fertilization stage,normal,9364
+8.0,14.0,dorsal plus ventral thalamus,macrophage,BRC2006,cell,10x 3' v2,9th week post-fertilization stage,normal,40
+10.0,16.0,dorsal plus ventral thalamus,macrophage,BRC2021,cell,10x 3' v2,9th week post-fertilization stage,normal,40
+14.0,16.0,dorsal plus ventral thalamus,macrophage,BRC2057,cell,10x 3' v2,9th week post-fertilization stage,normal,30
+6.0,16.0,dorsal plus ventral thalamus,macrophage,BRC2061,cell,10x 3' v3,Carnegie stage 20,normal,24
+4.0,6.0,dorsal plus ventral thalamus,macrophage,BRC2073,cell,10x 3' v2,Carnegie stage 20,normal,20
+8.0,20.0,dorsal plus ventral thalamus,macrophage,BRC2191,cell,10x 3' v3,Carnegie stage 20,normal,52
+68.0,238.0,dorsal plus ventral thalamus,macrophage,XDD:385,cell,10x 3' v3,15th week post-fertilization stage,normal,278
+4030.0,15364.0,dorsal plus ventral thalamus,neural cell,HES-3 NKX2.1GFP/w,cell,10x 3' v2,blastula stage,normal,5092
+1694.0,2618.0,dorsal plus ventral thalamus,neural progenitor cell,HES-3 NKX2.1GFP/w,cell,10x 3' v2,blastula stage,normal,1292
+2589.0,3789.0,dorsal plus ventral thalamus,neuroblast (sensu Nematoda and Protostomia),BRC2006,cell,10x 3' v2,9th week post-fertilization stage,normal,4707
+5262.0,6231.0,dorsal plus ventral thalamus,neuroblast (sensu Nematoda and Protostomia),BRC2021,cell,10x 3' v2,9th week post-fertilization stage,normal,11598
+4545.0,6819.0,dorsal plus ventral thalamus,neuroblast (sensu Nematoda and Protostomia),BRC2057,cell,10x 3' v2,9th week post-fertilization stage,normal,8826
+4896.0,8805.0,dorsal plus ventral thalamus,neuroblast (sensu Nematoda and Protostomia),BRC2061,cell,10x 3' v3,Carnegie stage 20,normal,5304
+540.0,1278.0,dorsal plus ventral thalamus,neuroblast (sensu Nematoda and Protostomia),BRC2073,cell,10x 3' v2,Carnegie stage 20,normal,1815
+5700.0,8721.0,dorsal plus ventral thalamus,neuroblast (sensu Nematoda and Protostomia),BRC2191,cell,10x 3' v3,Carnegie stage 20,normal,16665
+3003.0,2268.0,dorsal plus ventral thalamus,neuroblast (sensu Nematoda and Protostomia),XDD:385,cell,10x 3' v3,15th week post-fertilization stage,normal,6522
+2985.0,4440.0,dorsal plus ventral thalamus,neuroblast (sensu Vertebrata),BRC2006,cell,10x 3' v2,9th week post-fertilization stage,normal,4605
+2979.0,3708.0,dorsal plus ventral thalamus,neuroblast (sensu Vertebrata),BRC2021,cell,10x 3' v2,9th week post-fertilization stage,normal,6177
+4986.0,7908.0,dorsal plus ventral thalamus,neuroblast (sensu Vertebrata),BRC2057,cell,10x 3' v2,9th week post-fertilization stage,normal,9708
+13839.0,19890.0,dorsal plus ventral thalamus,neuroblast (sensu Vertebrata),BRC2061,cell,10x 3' v3,Carnegie stage 20,normal,10905
+1791.0,2274.0,dorsal plus ventral thalamus,neuroblast (sensu Vertebrata),BRC2073,cell,10x 3' v2,Carnegie stage 20,normal,3801
+2166.0,4275.0,dorsal plus ventral thalamus,neuroblast (sensu Vertebrata),BRC2191,cell,10x 3' v3,Carnegie stage 20,normal,7143
+1998.0,2822.0,dorsal plus ventral thalamus,neuroepithelial stem cell,HES-3 NKX2.1GFP/w,cell,10x 3' v2,blastula stage,normal,2706
+12282.0,13425.0,dorsal plus ventral thalamus,neuron,BRC2006,cell,10x 3' v2,9th week post-fertilization stage,normal,10764
+6318.0,5811.0,dorsal plus ventral thalamus,neuron,BRC2021,cell,10x 3' v2,9th week post-fertilization stage,normal,7470
+12072.0,14691.0,dorsal plus ventral thalamus,neuron,BRC2057,cell,10x 3' v2,9th week post-fertilization stage,normal,13296
+52767.0,50676.0,dorsal plus ventral thalamus,neuron,BRC2061,cell,10x 3' v3,Carnegie stage 20,normal,33414
+6894.0,5787.0,dorsal plus ventral thalamus,neuron,BRC2073,cell,10x 3' v2,Carnegie stage 20,normal,12900
+5298.0,8187.0,dorsal plus ventral thalamus,neuron,BRC2191,cell,10x 3' v3,Carnegie stage 20,normal,8547
+15530.0,34658.0,dorsal plus ventral thalamus,neuron,HES-3 NKX2.1GFP/w,cell,10x 3' v2,blastula stage,normal,6752
+1107.0,1200.0,dorsal plus ventral thalamus,neuron,XDD:385,cell,10x 3' v3,15th week post-fertilization stage,normal,4275
+0.0,4.0,dorsal plus ventral thalamus,oligodendrocyte,BRC2057,cell,10x 3' v2,9th week post-fertilization stage,normal,4
+68.0,60.0,dorsal plus ventral thalamus,oligodendrocyte,XDD:385,cell,10x 3' v3,15th week post-fertilization stage,normal,120
+6942.0,6630.0,dorsal plus ventral thalamus,radial glial cell,BRC2006,cell,10x 3' v2,9th week post-fertilization stage,normal,11358
+7236.0,5223.0,dorsal plus ventral thalamus,radial glial cell,BRC2021,cell,10x 3' v2,9th week post-fertilization stage,normal,14844
+4659.0,4257.0,dorsal plus ventral thalamus,radial glial cell,BRC2057,cell,10x 3' v2,9th week post-fertilization stage,normal,8880
+29055.0,26607.0,dorsal plus ventral thalamus,radial glial cell,BRC2061,cell,10x 3' v3,Carnegie stage 20,normal,26847
+11832.0,12021.0,dorsal plus ventral thalamus,radial glial cell,BRC2073,cell,10x 3' v2,Carnegie stage 20,normal,24531
+20280.0,17784.0,dorsal plus ventral thalamus,radial glial cell,BRC2191,cell,10x 3' v3,Carnegie stage 20,normal,41571
+2016.0,18878.0,dorsal plus ventral thalamus,radial glial cell,HES-3 NKX2.1GFP/w,cell,10x 3' v2,blastula stage,normal,1778
+153.0,213.0,dorsal plus ventral thalamus,radial glial cell,XDD:385,cell,10x 3' v3,15th week post-fertilization stage,normal,504
+0.0,0.0,midbrain,Bergmann glial cell,H19.30.001,nucleus,10x 3' v3,42-year-old stage,normal,27
+0.0,21.0,midbrain,Bergmann glial cell,H19.30.002,nucleus,10x 3' v3,29-year-old stage,normal,60
+410.0,1026.0,midbrain,GABAergic neuron,BRC2256,nucleus,10x multiome,embryonic stage,normal,6252
+28.0,76.0,midbrain,GABAergic neuron,HDBR15777,nucleus,10x multiome,12th week post-fertilization stage,normal,366
+0.0,12.0,midbrain,GABAergic neuron,HDBR15853,nucleus,10x multiome,13th week post-fertilization stage,normal,90
+336.0,774.0,midbrain,GABAergic neuron,XDD431,nucleus,10x multiome,10th week post-fertilization stage,normal,4042
+22.0,50.0,midbrain,Purkinje cell,BRC2256,nucleus,10x multiome,embryonic stage,normal,126
+0.0,0.0,midbrain,Purkinje cell,HDBR15777,nucleus,10x multiome,12th week post-fertilization stage,normal,6
+0.0,24.0,midbrain,Purkinje cell,HDBR15853,nucleus,10x multiome,13th week post-fertilization stage,normal,62
+6.0,16.0,midbrain,Purkinje cell,XDD431,nucleus,10x multiome,10th week post-fertilization stage,normal,24
+0.0,0.0,midbrain,Schwann cell,HDBR15777,nucleus,10x multiome,12th week post-fertilization stage,normal,8
+2.0,38.0,midbrain,Schwann cell,HDBR15853,nucleus,10x multiome,13th week post-fertilization stage,normal,26
+402.0,7692.0,midbrain,astrocyte,H18.30.002,nucleus,10x 3' v3,50-year-old stage,normal,21459
+123.0,1203.0,midbrain,astrocyte,H19.30.001,nucleus,10x 3' v3,42-year-old stage,normal,9087
+180.0,2685.0,midbrain,astrocyte,H19.30.002,nucleus,10x 3' v3,29-year-old stage,normal,9288
+32.0,10.0,midbrain,cell,BRC2061,cell,10x 3' v3,Carnegie stage 20,normal,52
+82.0,110.0,midbrain,cell,BRC2106A,cell,10x 3' v2,Carnegie stage 20,normal,138
+36.0,34.0,midbrain,cell,BRC2110,cell,10x 3' v2,Carnegie stage 20,normal,134
+76.0,42.0,midbrain,cell,BRC2114,cell,10x 3' v2,Carnegie stage 20,normal,140
+52.0,26.0,midbrain,cell,BRC2147,cell,10x 3' v2,Carnegie stage 20,normal,96
+60.0,36.0,midbrain,cell,XDD:334,cell,10x 3' v2,9th week post-fertilization stage,normal,130
+50.0,48.0,midbrain,cell,XDD:342,cell,10x 3' v3,9th week post-fertilization stage,normal,98
+2.0,8.0,midbrain,cell,XDD:348,cell,10x 3' v3,Carnegie stage 15,normal,16
+226.0,340.0,midbrain,cell,XDD:351,cell,10x 3' v3,13th week post-fertilization stage,normal,356
+1314.0,2134.0,midbrain,cell,XDD:358,cell,10x 3' v3,12th week post-fertilization stage,normal,1046
+90.0,66.0,midbrain,cell,XDD:398,cell,10x 3' v3,Carnegie stage 20,normal,86
+246.0,304.0,midbrain,cell,XDD:400,cell,10x 3' v3,Carnegie stage 16,normal,358
+14.0,14.0,midbrain,cell,XHU:307,cell,10x 3' v2,10th week post-fertilization stage,normal,60
+324.0,3690.0,midbrain,central nervous system macrophage,H18.30.002,nucleus,10x 3' v3,50-year-old stage,normal,23490
+156.0,783.0,midbrain,central nervous system macrophage,H19.30.001,nucleus,10x 3' v3,42-year-old stage,normal,10980
+120.0,912.0,midbrain,central nervous system macrophage,H19.30.002,nucleus,10x 3' v3,29-year-old stage,normal,8250
+0.0,21.0,midbrain,choroid plexus epithelial cell,H19.30.001,nucleus,10x 3' v3,42-year-old stage,normal,6
+0.0,0.0,midbrain,choroid plexus epithelial cell,H19.30.002,nucleus,10x 3' v3,29-year-old stage,normal,3
+4.0,2.0,midbrain,committed oligodendrocyte precursor,HDBR15777,nucleus,10x multiome,12th week post-fertilization stage,normal,48
+0.0,6.0,midbrain,committed oligodendrocyte precursor,HDBR15853,nucleus,10x multiome,13th week post-fertilization stage,normal,16
+12.0,36.0,midbrain,dopaminergic neuron,BRC2256,nucleus,10x multiome,embryonic stage,normal,148
+0.0,4.0,midbrain,dopaminergic neuron,XDD431,nucleus,10x multiome,10th week post-fertilization stage,normal,18
+12.0,52.0,midbrain,endothelial cell,BRC2256,nucleus,10x multiome,embryonic stage,normal,254
+21.0,180.0,midbrain,endothelial cell,H18.30.002,nucleus,10x 3' v3,50-year-old stage,normal,396
+6.0,84.0,midbrain,endothelial cell,H19.30.001,nucleus,10x 3' v3,42-year-old stage,normal,306
+3.0,108.0,midbrain,endothelial cell,H19.30.002,nucleus,10x 3' v3,29-year-old stage,normal,153
+34.0,286.0,midbrain,endothelial cell,HDBR15777,nucleus,10x multiome,12th week post-fertilization stage,normal,1096
+24.0,330.0,midbrain,endothelial cell,HDBR15853,nucleus,10x multiome,13th week post-fertilization stage,normal,1530
+0.0,8.0,midbrain,endothelial cell,XDD431,nucleus,10x multiome,10th week post-fertilization stage,normal,34
+30.0,300.0,midbrain,ependymal cell,H18.30.002,nucleus,10x 3' v3,50-year-old stage,normal,555
+0.0,12.0,midbrain,ependymal cell,H19.30.001,nucleus,10x 3' v3,42-year-old stage,normal,51
+24.0,45.0,midbrain,ependymal cell,H19.30.002,nucleus,10x 3' v3,29-year-old stage,normal,222
+0.0,0.0,midbrain,erythrocyte,BRC2061,cell,10x 3' v3,Carnegie stage 20,normal,24
+6.0,12.0,midbrain,erythrocyte,BRC2106A,cell,10x 3' v2,Carnegie stage 20,normal,81
+0.0,3.0,midbrain,erythrocyte,BRC2110,cell,10x 3' v2,Carnegie stage 20,normal,15
+0.0,12.0,midbrain,erythrocyte,BRC2114,cell,10x 3' v2,Carnegie stage 20,normal,72
+15.0,21.0,midbrain,erythrocyte,BRC2147,cell,10x 3' v2,Carnegie stage 20,normal,93
+0.0,0.0,midbrain,erythrocyte,XDD:334,cell,10x 3' v2,9th week post-fertilization stage,normal,69
+15.0,12.0,midbrain,erythrocyte,XDD:342,cell,10x 3' v3,9th week post-fertilization stage,normal,189
+6.0,6.0,midbrain,erythrocyte,XDD:348,cell,10x 3' v3,Carnegie stage 15,normal,72
+27.0,15.0,midbrain,erythrocyte,XDD:351,cell,10x 3' v3,13th week post-fertilization stage,normal,852
+27.0,57.0,midbrain,erythrocyte,XDD:358,cell,10x 3' v3,12th week post-fertilization stage,normal,2124
+0.0,0.0,midbrain,erythrocyte,XDD:398,cell,10x 3' v3,Carnegie stage 20,normal,52
+45.0,126.0,midbrain,erythrocyte,XDD:400,cell,10x 3' v3,Carnegie stage 16,normal,945
+3.0,0.0,midbrain,erythrocyte,XHU:307,cell,10x 3' v2,10th week post-fertilization stage,normal,72
+387.0,261.0,midbrain,fibroblast,BRC2106A,cell,10x 3' v2,Carnegie stage 20,normal,1140
+24.0,132.0,midbrain,fibroblast,H18.30.002,nucleus,10x 3' v3,50-year-old stage,normal,951
+9.0,45.0,midbrain,fibroblast,H19.30.001,nucleus,10x 3' v3,42-year-old stage,normal,693
+12.0,42.0,midbrain,fibroblast,H19.30.002,nucleus,10x 3' v3,29-year-old stage,normal,486
+3.0,0.0,midbrain,fibroblast,XDD:334,cell,10x 3' v2,9th week post-fertilization stage,normal,6
+30.0,0.0,midbrain,fibroblast,XDD:351,cell,10x 3' v3,13th week post-fertilization stage,normal,51
+5109.0,723.0,midbrain,fibroblast,XDD:358,cell,10x 3' v3,12th week post-fertilization stage,normal,3021
+3858.0,2328.0,midbrain,fibroblast,XDD:400,cell,10x 3' v3,Carnegie stage 16,normal,6669
+0.0,3.0,midbrain,fibroblast,XHU:307,cell,10x 3' v2,10th week post-fertilization stage,normal,15
+8.0,20.0,midbrain,glioblast,BRC2106A,cell,10x 3' v2,Carnegie stage 20,normal,24
+392.0,820.0,midbrain,glioblast,BRC2110,cell,10x 3' v2,Carnegie stage 20,normal,900
+96.0,72.0,midbrain,glioblast,BRC2114,cell,10x 3' v2,Carnegie stage 20,normal,164
+16.0,0.0,midbrain,glioblast,BRC2147,cell,10x 3' v2,Carnegie stage 20,normal,28
+8.0,30.0,midbrain,glioblast,BRC2256,nucleus,10x multiome,embryonic stage,normal,202
+358.0,644.0,midbrain,glioblast,HDBR15777,nucleus,10x multiome,12th week post-fertilization stage,normal,4248
+98.0,422.0,midbrain,glioblast,HDBR15853,nucleus,10x multiome,13th week post-fertilization stage,normal,3198
+18.0,18.0,midbrain,glioblast,XDD431,nucleus,10x multiome,10th week post-fertilization stage,normal,198
+2488.0,1704.0,midbrain,glioblast,XDD:334,cell,10x 3' v2,9th week post-fertilization stage,normal,4828
+536.0,392.0,midbrain,glioblast,XDD:342,cell,10x 3' v3,9th week post-fertilization stage,normal,648
+3620.0,2032.0,midbrain,glioblast,XDD:351,cell,10x 3' v3,13th week post-fertilization stage,normal,6820
+14032.0,8944.0,midbrain,glioblast,XDD:358,cell,10x 3' v3,12th week post-fertilization stage,normal,11788
+28.0,20.0,midbrain,glioblast,XDD:398,cell,10x 3' v3,Carnegie stage 20,normal,32
+940.0,724.0,midbrain,glioblast,XHU:307,cell,10x 3' v2,10th week post-fertilization stage,normal,2840
+144.0,500.0,midbrain,glutamatergic neuron,BRC2256,nucleus,10x multiome,embryonic stage,normal,1950
+62.0,202.0,midbrain,glutamatergic neuron,HDBR15777,nucleus,10x multiome,12th week post-fertilization stage,normal,692
+2.0,44.0,midbrain,glutamatergic neuron,HDBR15853,nucleus,10x multiome,13th week post-fertilization stage,normal,268
+42.0,224.0,midbrain,glutamatergic neuron,XDD431,nucleus,10x multiome,10th week post-fertilization stage,normal,686
+6.0,12.0,midbrain,glycinergic neuron,BRC2256,nucleus,10x multiome,embryonic stage,normal,82
+0.0,0.0,midbrain,glycinergic neuron,HDBR15777,nucleus,10x multiome,12th week post-fertilization stage,normal,10
+0.0,4.0,midbrain,glycinergic neuron,XDD431,nucleus,10x multiome,10th week post-fertilization stage,normal,16
+0.0,14.0,midbrain,immature T cell,HDBR15777,nucleus,10x multiome,12th week post-fertilization stage,normal,34
+0.0,0.0,midbrain,immature T cell,HDBR15853,nucleus,10x multiome,13th week post-fertilization stage,normal,18
+14.0,26.0,midbrain,interneuron,BRC2256,nucleus,10x multiome,embryonic stage,normal,154
+0.0,2.0,midbrain,interneuron,HDBR15777,nucleus,10x multiome,12th week post-fertilization stage,normal,32
+0.0,4.0,midbrain,interneuron,HDBR15853,nucleus,10x multiome,13th week post-fertilization stage,normal,18
+0.0,4.0,midbrain,interneuron,XDD431,nucleus,10x multiome,10th week post-fertilization stage,normal,2
+0.0,2.0,midbrain,leukocyte,BRC2256,nucleus,10x multiome,embryonic stage,normal,14
+9.0,72.0,midbrain,leukocyte,H18.30.002,nucleus,10x 3' v3,50-year-old stage,normal,951
+12.0,42.0,midbrain,leukocyte,H19.30.001,nucleus,10x 3' v3,42-year-old stage,normal,237
+6.0,51.0,midbrain,leukocyte,H19.30.002,nucleus,10x 3' v3,29-year-old stage,normal,360
+16.0,36.0,midbrain,leukocyte,HDBR15777,nucleus,10x multiome,12th week post-fertilization stage,normal,212
+6.0,28.0,midbrain,leukocyte,HDBR15853,nucleus,10x multiome,13th week post-fertilization stage,normal,336
+0.0,2.0,midbrain,leukocyte,XDD431,nucleus,10x multiome,10th week post-fertilization stage,normal,10
+30.0,36.0,midbrain,macrophage,BRC2061,cell,10x 3' v3,Carnegie stage 20,normal,54
+15.0,51.0,midbrain,macrophage,BRC2106A,cell,10x 3' v2,Carnegie stage 20,normal,90
+0.0,30.0,midbrain,macrophage,BRC2110,cell,10x 3' v2,Carnegie stage 20,normal,45
+6.0,21.0,midbrain,macrophage,BRC2114,cell,10x 3' v2,Carnegie stage 20,normal,90
+36.0,39.0,midbrain,macrophage,BRC2147,cell,10x 3' v2,Carnegie stage 20,normal,150
+33.0,99.0,midbrain,macrophage,XDD:334,cell,10x 3' v2,9th week post-fertilization stage,normal,144
+36.0,60.0,midbrain,macrophage,XDD:342,cell,10x 3' v3,9th week post-fertilization stage,normal,84
+3.0,15.0,midbrain,macrophage,XDD:348,cell,10x 3' v3,Carnegie stage 15,normal,66
+111.0,168.0,midbrain,macrophage,XDD:351,cell,10x 3' v3,13th week post-fertilization stage,normal,384
+396.0,1404.0,midbrain,macrophage,XDD:358,cell,10x 3' v3,12th week post-fertilization stage,normal,969
+18.0,36.0,midbrain,macrophage,XDD:398,cell,10x 3' v3,Carnegie stage 20,normal,30
+126.0,639.0,midbrain,macrophage,XDD:400,cell,10x 3' v3,Carnegie stage 16,normal,333
+0.0,3.0,midbrain,macrophage,XHU:307,cell,10x 3' v2,10th week post-fertilization stage,normal,42
+0.0,2.0,midbrain,microglial cell,BRC2256,nucleus,10x multiome,embryonic stage,normal,30
+208.0,484.0,midbrain,microglial cell,HDBR15777,nucleus,10x multiome,12th week post-fertilization stage,normal,2666
+152.0,1168.0,midbrain,microglial cell,HDBR15853,nucleus,10x multiome,13th week post-fertilization stage,normal,3852
+2.0,4.0,midbrain,microglial cell,XDD431,nucleus,10x multiome,10th week post-fertilization stage,normal,18
+0.0,0.0,midbrain,neural crest cell,BRC2106A,cell,10x 3' v2,Carnegie stage 20,normal,3
+3.0,0.0,midbrain,neural crest cell,XDD:351,cell,10x 3' v3,13th week post-fertilization stage,normal,6
+24.0,156.0,midbrain,neural crest cell,XDD:358,cell,10x 3' v3,12th week post-fertilization stage,normal,15
+63.0,96.0,midbrain,neural crest cell,XDD:400,cell,10x 3' v3,Carnegie stage 16,normal,57
+8.0,28.0,midbrain,neural progenitor cell,BRC2256,nucleus,10x multiome,embryonic stage,normal,104
+0.0,0.0,midbrain,neural progenitor cell,HDBR15853,nucleus,10x multiome,13th week post-fertilization stage,normal,4
+4.0,2.0,midbrain,neural progenitor cell,XDD431,nucleus,10x multiome,10th week post-fertilization stage,normal,10
+309.0,228.0,midbrain,neuroblast (sensu Nematoda and Protostomia),BRC2061,cell,10x 3' v3,Carnegie stage 20,normal,348
+54.0,51.0,midbrain,neuroblast (sensu Nematoda and Protostomia),BRC2106A,cell,10x 3' v2,Carnegie stage 20,normal,114
+114.0,219.0,midbrain,neuroblast (sensu Nematoda and Protostomia),BRC2110,cell,10x 3' v2,Carnegie stage 20,normal,213
+240.0,210.0,midbrain,neuroblast (sensu Nematoda and Protostomia),BRC2114,cell,10x 3' v2,Carnegie stage 20,normal,462
+348.0,378.0,midbrain,neuroblast (sensu Nematoda and Protostomia),BRC2147,cell,10x 3' v2,Carnegie stage 20,normal,642
+10.0,44.0,midbrain,neuroblast (sensu Nematoda and Protostomia),BRC2256,nucleus,10x multiome,embryonic stage,normal,158
+2.0,8.0,midbrain,neuroblast (sensu Nematoda and Protostomia),HDBR15777,nucleus,10x multiome,12th week post-fertilization stage,normal,52
+0.0,0.0,midbrain,neuroblast (sensu Nematoda and Protostomia),HDBR15853,nucleus,10x multiome,13th week post-fertilization stage,normal,10
+4.0,20.0,midbrain,neuroblast (sensu Nematoda and Protostomia),XDD431,nucleus,10x multiome,10th week post-fertilization stage,normal,44
+78.0,102.0,midbrain,neuroblast (sensu Nematoda and Protostomia),XDD:334,cell,10x 3' v2,9th week post-fertilization stage,normal,174
+18.0,15.0,midbrain,neuroblast (sensu Nematoda and Protostomia),XDD:342,cell,10x 3' v3,9th week post-fertilization stage,normal,9
+102.0,276.0,midbrain,neuroblast (sensu Nematoda and Protostomia),XDD:348,cell,10x 3' v3,Carnegie stage 15,normal,798
+3.0,0.0,midbrain,neuroblast (sensu Nematoda and Protostomia),XDD:351,cell,10x 3' v3,13th week post-fertilization stage,normal,12
+66.0,54.0,midbrain,neuroblast (sensu Nematoda and Protostomia),XDD:358,cell,10x 3' v3,12th week post-fertilization stage,normal,21
+156.0,210.0,midbrain,neuroblast (sensu Nematoda and Protostomia),XDD:398,cell,10x 3' v3,Carnegie stage 20,normal,153
+594.0,1494.0,midbrain,neuroblast (sensu Nematoda and Protostomia),XDD:400,cell,10x 3' v3,Carnegie stage 16,normal,1350
+21.0,3.0,midbrain,neuroblast (sensu Nematoda and Protostomia),XHU:307,cell,10x 3' v2,10th week post-fertilization stage,normal,24
+8880.0,10872.0,midbrain,neuroblast (sensu Vertebrata),BRC2061,cell,10x 3' v3,Carnegie stage 20,normal,10326
+3144.0,4857.0,midbrain,neuroblast (sensu Vertebrata),BRC2106A,cell,10x 3' v2,Carnegie stage 20,normal,6699
+2994.0,8577.0,midbrain,neuroblast (sensu Vertebrata),BRC2110,cell,10x 3' v2,Carnegie stage 20,normal,5325
+4842.0,4644.0,midbrain,neuroblast (sensu Vertebrata),BRC2114,cell,10x 3' v2,Carnegie stage 20,normal,10218
+8139.0,6966.0,midbrain,neuroblast (sensu Vertebrata),BRC2147,cell,10x 3' v2,Carnegie stage 20,normal,12591
+0.0,4.0,midbrain,neuroblast (sensu Vertebrata),BRC2256,nucleus,10x multiome,embryonic stage,normal,14
+2.0,2.0,midbrain,neuroblast (sensu Vertebrata),XDD431,nucleus,10x multiome,10th week post-fertilization stage,normal,10
+4344.0,5349.0,midbrain,neuroblast (sensu Vertebrata),XDD:334,cell,10x 3' v2,9th week post-fertilization stage,normal,7944
+4284.0,6921.0,midbrain,neuroblast (sensu Vertebrata),XDD:342,cell,10x 3' v3,9th week post-fertilization stage,normal,5232
+981.0,2241.0,midbrain,neuroblast (sensu Vertebrata),XDD:348,cell,10x 3' v3,Carnegie stage 15,normal,4266
+1248.0,1653.0,midbrain,neuroblast (sensu Vertebrata),XDD:351,cell,10x 3' v3,13th week post-fertilization stage,normal,2007
+2643.0,3417.0,midbrain,neuroblast (sensu Vertebrata),XDD:358,cell,10x 3' v3,12th week post-fertilization stage,normal,2070
+3258.0,4548.0,midbrain,neuroblast (sensu Vertebrata),XDD:398,cell,10x 3' v3,Carnegie stage 20,normal,3090
+5220.0,8781.0,midbrain,neuroblast (sensu Vertebrata),XDD:400,cell,10x 3' v3,Carnegie stage 16,normal,8322
+546.0,600.0,midbrain,neuroblast (sensu Vertebrata),XHU:307,cell,10x 3' v2,10th week post-fertilization stage,normal,1482
+30174.0,31125.0,midbrain,neuron,BRC2061,cell,10x 3' v3,Carnegie stage 20,normal,24471
+5463.0,7632.0,midbrain,neuron,BRC2106A,cell,10x 3' v2,Carnegie stage 20,normal,7503
+4629.0,10515.0,midbrain,neuron,BRC2110,cell,10x 3' v2,Carnegie stage 20,normal,6909
+12369.0,10980.0,midbrain,neuron,BRC2114,cell,10x 3' v2,Carnegie stage 20,normal,18198
+14259.0,12573.0,midbrain,neuron,BRC2147,cell,10x 3' v2,Carnegie stage 20,normal,17238
+0.0,2.0,midbrain,neuron,BRC2256,nucleus,10x multiome,embryonic stage,normal,14
+38505.0,97659.0,midbrain,neuron,H18.30.002,nucleus,10x 3' v3,50-year-old stage,normal,70938
+82299.0,140301.0,midbrain,neuron,H19.30.001,nucleus,10x 3' v3,42-year-old stage,normal,177360
+40179.0,86925.0,midbrain,neuron,H19.30.002,nucleus,10x 3' v3,29-year-old stage,normal,133701
+0.0,4.0,midbrain,neuron,XDD431,nucleus,10x multiome,10th week post-fertilization stage,normal,4
+31362.0,26196.0,midbrain,neuron,XDD:334,cell,10x 3' v2,9th week post-fertilization stage,normal,45618
+33369.0,32538.0,midbrain,neuron,XDD:342,cell,10x 3' v3,9th week post-fertilization stage,normal,38550
+1428.0,4428.0,midbrain,neuron,XDD:348,cell,10x 3' v3,Carnegie stage 15,normal,4194
+1419.0,870.0,midbrain,neuron,XDD:351,cell,10x 3' v3,13th week post-fertilization stage,normal,3351
+12300.0,8505.0,midbrain,neuron,XDD:358,cell,10x 3' v3,12th week post-fertilization stage,normal,12903
+11214.0,13125.0,midbrain,neuron,XDD:398,cell,10x 3' v3,Carnegie stage 20,normal,8229
+12378.0,19410.0,midbrain,neuron,XDD:400,cell,10x 3' v3,Carnegie stage 16,normal,12522
+6822.0,5001.0,midbrain,neuron,XHU:307,cell,10x 3' v2,10th week post-fertilization stage,normal,18249
+6.0,33.0,midbrain,neuroplacodal cell,BRC2147,cell,10x 3' v2,Carnegie stage 20,normal,6
+6.0,8.0,midbrain,oligodendrocyte precursor cell,BRC2256,nucleus,10x multiome,embryonic stage,normal,68
+1728.0,1467.0,midbrain,oligodendrocyte precursor cell,H18.30.002,nucleus,10x 3' v3,50-year-old stage,normal,20838
+387.0,333.0,midbrain,oligodendrocyte precursor cell,H19.30.001,nucleus,10x 3' v3,42-year-old stage,normal,8907
+432.0,333.0,midbrain,oligodendrocyte precursor cell,H19.30.002,nucleus,10x 3' v3,29-year-old stage,normal,5937
+66.0,86.0,midbrain,oligodendrocyte precursor cell,HDBR15777,nucleus,10x multiome,12th week post-fertilization stage,normal,968
+6.0,36.0,midbrain,oligodendrocyte precursor cell,HDBR15853,nucleus,10x multiome,13th week post-fertilization stage,normal,304
+4.0,6.0,midbrain,oligodendrocyte precursor cell,XDD431,nucleus,10x multiome,10th week post-fertilization stage,normal,38
+16.0,44.0,midbrain,oligodendrocyte,BRC2110,cell,10x 3' v2,Carnegie stage 20,normal,40
+0.0,0.0,midbrain,oligodendrocyte,BRC2114,cell,10x 3' v2,Carnegie stage 20,normal,4
+0.0,0.0,midbrain,oligodendrocyte,BRC2256,nucleus,10x multiome,embryonic stage,normal,24
+9990.0,108318.0,midbrain,oligodendrocyte,H18.30.002,nucleus,10x 3' v3,50-year-old stage,normal,130524
+2067.0,17016.0,midbrain,oligodendrocyte,H19.30.001,nucleus,10x 3' v3,42-year-old stage,normal,61722
+3246.0,22464.0,midbrain,oligodendrocyte,H19.30.002,nucleus,10x 3' v3,29-year-old stage,normal,48885
+42.0,34.0,midbrain,oligodendrocyte,HDBR15777,nucleus,10x multiome,12th week post-fertilization stage,normal,420
+2.0,0.0,midbrain,oligodendrocyte,HDBR15853,nucleus,10x multiome,13th week post-fertilization stage,normal,52
+0.0,2.0,midbrain,oligodendrocyte,XDD431,nucleus,10x multiome,10th week post-fertilization stage,normal,12
+52.0,40.0,midbrain,oligodendrocyte,XDD:334,cell,10x 3' v2,9th week post-fertilization stage,normal,56
+148.0,112.0,midbrain,oligodendrocyte,XDD:342,cell,10x 3' v3,9th week post-fertilization stage,normal,112
+332.0,104.0,midbrain,oligodendrocyte,XDD:351,cell,10x 3' v3,13th week post-fertilization stage,normal,464
+580.0,188.0,midbrain,oligodendrocyte,XDD:358,cell,10x 3' v3,12th week post-fertilization stage,normal,520
+20.0,4.0,midbrain,oligodendrocyte,XHU:307,cell,10x 3' v2,10th week post-fertilization stage,normal,76
+0.0,2.0,midbrain,pericyte,BRC2256,nucleus,10x multiome,embryonic stage,normal,18
+39.0,39.0,midbrain,pericyte,H18.30.002,nucleus,10x 3' v3,50-year-old stage,normal,402
+12.0,12.0,midbrain,pericyte,H19.30.001,nucleus,10x 3' v3,42-year-old stage,normal,195
+9.0,15.0,midbrain,pericyte,H19.30.002,nucleus,10x 3' v3,29-year-old stage,normal,171
+220.0,274.0,midbrain,pericyte,HDBR15777,nucleus,10x multiome,12th week post-fertilization stage,normal,2626
+108.0,102.0,midbrain,pericyte,HDBR15853,nucleus,10x multiome,13th week post-fertilization stage,normal,1676
+0.0,2.0,midbrain,pericyte,XDD431,nucleus,10x multiome,10th week post-fertilization stage,normal,50
+0.0,0.0,midbrain,perivascular macrophage,BRC2256,nucleus,10x multiome,embryonic stage,normal,2
+2.0,26.0,midbrain,perivascular macrophage,HDBR15777,nucleus,10x multiome,12th week post-fertilization stage,normal,56
+4.0,134.0,midbrain,perivascular macrophage,HDBR15853,nucleus,10x multiome,13th week post-fertilization stage,normal,162
+0.0,2.0,midbrain,perivascular macrophage,XDD431,nucleus,10x multiome,10th week post-fertilization stage,normal,2
+0.0,10.0,midbrain,progenitor cell,BRC2256,nucleus,10x multiome,embryonic stage,normal,14
+2.0,4.0,midbrain,progenitor cell,HDBR15853,nucleus,10x multiome,13th week post-fertilization stage,normal,12
+0.0,0.0,midbrain,progenitor cell,XDD431,nucleus,10x multiome,10th week post-fertilization stage,normal,10
+22854.0,20577.0,midbrain,radial glial cell,BRC2061,cell,10x 3' v3,Carnegie stage 20,normal,33240
+15465.0,14763.0,midbrain,radial glial cell,BRC2106A,cell,10x 3' v2,Carnegie stage 20,normal,28692
+1839.0,3750.0,midbrain,radial glial cell,BRC2110,cell,10x 3' v2,Carnegie stage 20,normal,5028
+14385.0,10908.0,midbrain,radial glial cell,BRC2114,cell,10x 3' v2,Carnegie stage 20,normal,29667
+22473.0,11715.0,midbrain,radial glial cell,BRC2147,cell,10x 3' v2,Carnegie stage 20,normal,33699
+238.0,1018.0,midbrain,radial glial cell,BRC2256,nucleus,10x multiome,embryonic stage,normal,4500
+248.0,468.0,midbrain,radial glial cell,HDBR15777,nucleus,10x multiome,12th week post-fertilization stage,normal,2416
+12.0,154.0,midbrain,radial glial cell,HDBR15853,nucleus,10x multiome,13th week post-fertilization stage,normal,558
+100.0,450.0,midbrain,radial glial cell,XDD431,nucleus,10x multiome,10th week post-fertilization stage,normal,1664
+9894.0,8877.0,midbrain,radial glial cell,XDD:334,cell,10x 3' v2,9th week post-fertilization stage,normal,22476
+13386.0,14913.0,midbrain,radial glial cell,XDD:342,cell,10x 3' v3,9th week post-fertilization stage,normal,17805
+1692.0,2187.0,midbrain,radial glial cell,XDD:348,cell,10x 3' v3,Carnegie stage 15,normal,8295
+390.0,384.0,midbrain,radial glial cell,XDD:351,cell,10x 3' v3,13th week post-fertilization stage,normal,729
+1983.0,1599.0,midbrain,radial glial cell,XDD:358,cell,10x 3' v3,12th week post-fertilization stage,normal,1476
+13794.0,17355.0,midbrain,radial glial cell,XDD:398,cell,10x 3' v3,Carnegie stage 20,normal,13224
+30756.0,27357.0,midbrain,radial glial cell,XDD:400,cell,10x 3' v3,Carnegie stage 16,normal,45252
+1284.0,1101.0,midbrain,radial glial cell,XHU:307,cell,10x 3' v2,10th week post-fertilization stage,normal,4497
+2.0,6.0,midbrain,sensory neuron of dorsal root ganglion,BRC2256,nucleus,10x multiome,embryonic stage,normal,12
+6.0,2.0,midbrain,serotonergic neuron,BRC2256,nucleus,10x multiome,embryonic stage,normal,32
+2.0,24.0,midbrain,unknown,BRC2256,nucleus,10x multiome,embryonic stage,normal,324
+212.0,364.0,midbrain,unknown,HDBR15777,nucleus,10x multiome,12th week post-fertilization stage,normal,3134
+42.0,240.0,midbrain,unknown,HDBR15853,nucleus,10x multiome,13th week post-fertilization stage,normal,2206
+6.0,16.0,midbrain,unknown,XDD431,nucleus,10x multiome,10th week post-fertilization stage,normal,164
+0.0,15.0,midbrain,vascular associated smooth muscle cell,H18.30.002,nucleus,10x 3' v3,50-year-old stage,normal,165
+3.0,12.0,midbrain,vascular associated smooth muscle cell,H19.30.001,nucleus,10x 3' v3,42-year-old stage,normal,135
+0.0,0.0,midbrain,vascular associated smooth muscle cell,H19.30.002,nucleus,10x 3' v3,29-year-old stage,normal,24
+6.0,16.0,midbrain,vascular associated smooth muscle cell,HDBR15777,nucleus,10x multiome,12th week post-fertilization stage,normal,180
+14.0,10.0,midbrain,vascular associated smooth muscle cell,HDBR15853,nucleus,10x multiome,13th week post-fertilization stage,normal,218
+4.0,4.0,midbrain,vascular leptomeningeal cell,HDBR15777,nucleus,10x multiome,12th week post-fertilization stage,normal,88
+44.0,52.0,midbrain,vascular leptomeningeal cell,HDBR15853,nucleus,10x multiome,13th week post-fertilization stage,normal,1070
+0.0,2.0,midbrain,vascular leptomeningeal cell,XDD431,nucleus,10x multiome,10th week post-fertilization stage,normal,12
+0.0,0.0,thalamic complex,Bergmann glial cell,H18.30.002,nucleus,10x 3' v3,50-year-old stage,normal,3
+465.0,2367.0,thalamic complex,astrocyte,H18.30.002,nucleus,10x 3' v3,50-year-old stage,normal,14592
+180.0,951.0,thalamic complex,astrocyte,H19.30.001,nucleus,10x 3' v3,42-year-old stage,normal,9015
+327.0,1134.0,thalamic complex,astrocyte,H19.30.002,nucleus,10x 3' v3,29-year-old stage,normal,17337
+228.0,1272.0,thalamic complex,central nervous system macrophage,H18.30.002,nucleus,10x 3' v3,50-year-old stage,normal,10323
+156.0,714.0,thalamic complex,central nervous system macrophage,H19.30.001,nucleus,10x 3' v3,42-year-old stage,normal,8499
+87.0,396.0,thalamic complex,central nervous system macrophage,H19.30.002,nucleus,10x 3' v3,29-year-old stage,normal,5757
+3.0,36.0,thalamic complex,choroid plexus epithelial cell,H18.30.002,nucleus,10x 3' v3,50-year-old stage,normal,33
+0.0,96.0,thalamic complex,choroid plexus epithelial cell,H19.30.001,nucleus,10x 3' v3,42-year-old stage,normal,42
+0.0,15.0,thalamic complex,choroid plexus epithelial cell,H19.30.002,nucleus,10x 3' v3,29-year-old stage,normal,42
+54.0,258.0,thalamic complex,endothelial cell,H18.30.002,nucleus,10x 3' v3,50-year-old stage,normal,651
+21.0,111.0,thalamic complex,endothelial cell,H19.30.001,nucleus,10x 3' v3,42-year-old stage,normal,405
+21.0,276.0,thalamic complex,endothelial cell,H19.30.002,nucleus,10x 3' v3,29-year-old stage,normal,906
+9.0,108.0,thalamic complex,ependymal cell,H18.30.002,nucleus,10x 3' v3,50-year-old stage,normal,228
+9.0,114.0,thalamic complex,ependymal cell,H19.30.001,nucleus,10x 3' v3,42-year-old stage,normal,273
+69.0,201.0,thalamic complex,ependymal cell,H19.30.002,nucleus,10x 3' v3,29-year-old stage,normal,900
+78.0,177.0,thalamic complex,fibroblast,H18.30.002,nucleus,10x 3' v3,50-year-old stage,normal,2667
+66.0,198.0,thalamic complex,fibroblast,H19.30.001,nucleus,10x 3' v3,42-year-old stage,normal,2208
+63.0,132.0,thalamic complex,fibroblast,H19.30.002,nucleus,10x 3' v3,29-year-old stage,normal,2823
+15.0,111.0,thalamic complex,leukocyte,H18.30.002,nucleus,10x 3' v3,50-year-old stage,normal,669
+9.0,45.0,thalamic complex,leukocyte,H19.30.001,nucleus,10x 3' v3,42-year-old stage,normal,285
+3.0,111.0,thalamic complex,leukocyte,H19.30.002,nucleus,10x 3' v3,29-year-old stage,normal,510
+144669.0,82137.0,thalamic complex,neuron,H18.30.002,nucleus,10x 3' v3,50-year-old stage,normal,185088
+217599.0,179640.0,thalamic complex,neuron,H19.30.001,nucleus,10x 3' v3,42-year-old stage,normal,210579
+126480.0,95259.0,thalamic complex,neuron,H19.30.002,nucleus,10x 3' v3,29-year-old stage,normal,241572
+951.0,768.0,thalamic complex,oligodendrocyte precursor cell,H18.30.002,nucleus,10x 3' v3,50-year-old stage,normal,12300
+345.0,342.0,thalamic complex,oligodendrocyte precursor cell,H19.30.001,nucleus,10x 3' v3,42-year-old stage,normal,8757
+444.0,279.0,thalamic complex,oligodendrocyte precursor cell,H19.30.002,nucleus,10x 3' v3,29-year-old stage,normal,11028
+7740.0,64860.0,thalamic complex,oligodendrocyte,H18.30.002,nucleus,10x 3' v3,50-year-old stage,normal,111123
+2658.0,20865.0,thalamic complex,oligodendrocyte,H19.30.001,nucleus,10x 3' v3,42-year-old stage,normal,81702
+3342.0,16284.0,thalamic complex,oligodendrocyte,H19.30.002,nucleus,10x 3' v3,29-year-old stage,normal,85383
+99.0,159.0,thalamic complex,pericyte,H18.30.002,nucleus,10x 3' v3,50-year-old stage,normal,1848
+18.0,15.0,thalamic complex,pericyte,H19.30.001,nucleus,10x 3' v3,42-year-old stage,normal,603
+21.0,63.0,thalamic complex,pericyte,H19.30.002,nucleus,10x 3' v3,29-year-old stage,normal,1062
+21.0,24.0,thalamic complex,vascular associated smooth muscle cell,H18.30.002,nucleus,10x 3' v3,50-year-old stage,normal,414
+12.0,9.0,thalamic complex,vascular associated smooth muscle cell,H19.30.001,nucleus,10x 3' v3,42-year-old stage,normal,153
+0.0,6.0,thalamic complex,vascular associated smooth muscle cell,H19.30.002,nucleus,10x 3' v3,29-year-old stage,normal,180

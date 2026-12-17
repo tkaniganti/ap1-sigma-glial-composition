@@ -1,0 +1,69 @@
+region,donor_id,cell_type,n_cells,AP1S1,AP1S2,sex,share_AP1S2
+M1,H18.30.001,astrocyte,487,16.0,95.0,female,0.8558558558558559
+M1,H18.30.001,central nervous system macrophage,2,0.0,2.0,female,
+M1,H18.30.001,choroid plexus epithelial cell,1,0.0,2.0,female,
+M1,H18.30.001,committed oligodendrocyte precursor,6,0.0,5.0,female,
+M1,H18.30.001,endothelial cell,23,3.0,10.0,female,
+M1,H18.30.001,fibroblast,18,0.0,1.0,female,
+M1,H18.30.001,microglial cell,33,2.0,4.0,female,
+M1,H18.30.001,oligodendrocyte,2175,121.0,971.0,female,0.8891941391941391
+M1,H18.30.001,oligodendrocyte precursor cell,220,7.0,34.0,female,0.8292682926829268
+M1,H18.30.001,pericyte,11,0.0,0.0,female,
+M1,H18.30.001,vascular associated smooth muscle cell,5,0.0,1.0,female,
+M1,H18.30.002,astrocyte,213,2.0,34.0,male,0.9444444444444444
+M1,H18.30.002,committed oligodendrocyte precursor,5,2.0,4.0,male,
+M1,H18.30.002,endothelial cell,20,0.0,8.0,male,
+M1,H18.30.002,fibroblast,13,1.0,3.0,male,
+M1,H18.30.002,microglial cell,28,1.0,2.0,male,
+M1,H18.30.002,oligodendrocyte,566,29.0,328.0,male,0.9187675070028011
+M1,H18.30.002,oligodendrocyte precursor cell,72,2.0,18.0,male,0.9
+M1,H18.30.002,pericyte,10,0.0,0.0,male,
+M1,H18.30.002,vascular associated smooth muscle cell,3,0.0,0.0,male,
+M1,H19.30.001,astrocyte,520,27.0,73.0,male,0.73
+M1,H19.30.001,central nervous system macrophage,6,0.0,0.0,male,
+M1,H19.30.001,committed oligodendrocyte precursor,5,0.0,1.0,male,
+M1,H19.30.001,endothelial cell,6,0.0,0.0,male,
+M1,H19.30.001,fibroblast,13,0.0,0.0,male,
+M1,H19.30.001,microglial cell,111,7.0,7.0,male,
+M1,H19.30.001,oligodendrocyte,754,48.0,152.0,male,0.76
+M1,H19.30.001,oligodendrocyte precursor cell,145,9.0,9.0,male,
+M1,H19.30.001,pericyte,5,1.0,0.0,male,
+M1,H19.30.001,vascular associated smooth muscle cell,3,1.0,1.0,male,
+M1,H19.30.002,astrocyte,272,5.0,31.0,male,0.8611111111111112
+M1,H19.30.002,central nervous system macrophage,2,0.0,1.0,male,
+M1,H19.30.002,committed oligodendrocyte precursor,8,2.0,0.0,male,
+M1,H19.30.002,endothelial cell,6,2.0,1.0,male,
+M1,H19.30.002,fibroblast,3,0.0,1.0,male,
+M1,H19.30.002,microglial cell,92,4.0,2.0,male,
+M1,H19.30.002,oligodendrocyte,337,14.0,59.0,male,0.8082191780821918
+M1,H19.30.002,oligodendrocyte precursor cell,113,8.0,13.0,male,0.6190476190476191
+M1,H19.30.002,pericyte,7,0.0,0.0,male,
+M1,H19.30.002,vascular associated smooth muscle cell,1,0.0,0.0,male,
+MTG,H18.30.002,astrocyte,3558,131.0,1005.0,male,0.8846830985915493
+MTG,H18.30.002,central nervous system macrophage,71,1.0,22.0,male,0.9565217391304348
+MTG,H18.30.002,committed oligodendrocyte precursor,31,5.0,7.0,male,
+MTG,H18.30.002,endothelial cell,89,4.0,19.0,male,0.8260869565217391
+MTG,H18.30.002,fibroblast,67,2.0,4.0,male,
+MTG,H18.30.002,microglial cell,1336,29.0,101.0,male,0.7769230769230769
+MTG,H18.30.002,oligodendrocyte,7036,385.0,2439.0,male,0.8636685552407932
+MTG,H18.30.002,oligodendrocyte precursor cell,1975,146.0,264.0,male,0.6439024390243903
+MTG,H18.30.002,pericyte,37,0.0,0.0,male,
+MTG,H18.30.002,vascular associated smooth muscle cell,5,0.0,0.0,male,
+MTG,H19.30.001,astrocyte,486,26.0,110.0,male,0.8088235294117647
+MTG,H19.30.001,central nervous system macrophage,17,0.0,2.0,male,
+MTG,H19.30.001,committed oligodendrocyte precursor,8,0.0,0.0,male,
+MTG,H19.30.001,endothelial cell,16,1.0,5.0,male,
+MTG,H19.30.001,fibroblast,19,1.0,1.0,male,
+MTG,H19.30.001,microglial cell,429,6.0,15.0,male,0.7142857142857143
+MTG,H19.30.001,oligodendrocyte,2075,81.0,431.0,male,0.841796875
+MTG,H19.30.001,oligodendrocyte precursor cell,467,17.0,33.0,male,0.66
+MTG,H19.30.001,pericyte,21,1.0,0.0,male,
+MTG,H19.30.002,astrocyte,903,33.0,193.0,male,0.8539823008849557
+MTG,H19.30.002,central nervous system macrophage,15,0.0,5.0,male,
+MTG,H19.30.002,committed oligodendrocyte precursor,33,1.0,1.0,male,
+MTG,H19.30.002,endothelial cell,26,0.0,8.0,male,
+MTG,H19.30.002,fibroblast,31,3.0,1.0,male,
+MTG,H19.30.002,microglial cell,373,13.0,20.0,male,0.6060606060606061
+MTG,H19.30.002,oligodendrocyte,2419,125.0,694.0,male,0.8473748473748474
+MTG,H19.30.002,oligodendrocyte precursor cell,573,57.0,65.0,male,0.5327868852459017
+MTG,H19.30.002,pericyte,18,1.0,0.0,male,

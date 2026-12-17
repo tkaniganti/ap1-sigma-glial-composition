@@ -1,0 +1,42 @@
+{
+ "C1_median_odd": {
+  "got": 0.5,
+  "true": 0.5,
+  "pass": true
+ },
+ "C1_median_even": {
+  "got": 3.0,
+  "true": 3.0,
+  "pass": true
+ },
+ "C2_all_zero": {
+  "got": 0.0,
+  "true": 0.0,
+  "n": 4,
+  "pass": true
+ },
+ "C3_all_nan": {
+  "got": "nan",
+  "n": 0,
+  "pass": true
+ },
+ "C4_gap_planted": {
+  "got": 0.51,
+  "true": 0.51,
+  "pass": true
+ },
+ "C4_gap_zero": {
+  "got": 0.0,
+  "true": 0.0,
+  "pass": true
+ },
+ "C4_gap_missing": {
+  "got": "nan",
+  "pass": true
+ },
+ "C5_completeness": {
+  "cell_types_in_file": 84,
+  "cell_types_grouped": 84,
+  "pass": true
+ }
+}

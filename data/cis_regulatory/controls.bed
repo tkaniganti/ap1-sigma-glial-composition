@@ -1,0 +1,12 @@
+hg38	chrX	16023955	16024956	pos_ctrl	synthetic
+mm10	chrX	163885490	163886448	mm_pos_ctrl	synthetic
+mm10	chr15	79192911	79193720	classA_Sox10_E1_An2025	An2025_recorded
+hg38	chr22	38016348	38017125	classA_Sox10_E1_An2025_lift	liftchain_mm10ToHg38
+hg38	chr10	35949192	35950411	classB_HARE5	recorded
+mm10	chr18	8871183	8872412	classB_HARE5_mm10	recorded_confirmed_hg38ToMm10
+hg38	chr18	49999022	49999522	classC_OPC_peak_33302c	ZemkeT8xT10_OPConly_minLFC7.19
+hg38	chr3	19739476	19739976	classC_dual_OPC_peak_48333b	ZemkeT8xT10_OPC+ODC_minLFC5.58/4.52
+hg38	chrX	15955164	15956165	classD_desert_bg_excl	recorded
+mm10	chrX	163772000	163773001	classD_desert_bg_excl_mm10	recorded
+mm10	chr18	74619442	74619900	classC_OPC_peak_33302c_lift	liftchain_hg38ToMm10
+mm10	chr17	53243582	53244016	classC_dual_OPC_peak_48333b_lift	liftchain_hg38ToMm10

@@ -1,0 +1,22 @@
+stage,path,kind,n_files,bytes,sha256,purpose
+B,expected_values.csv,file,1,2029,03d333eda449030182045676d49ef5d57ac0e5b672da891d73e067ef866c26b9,the acceptance table; every value keyed to its source file
+B,report_tables/master_shares.csv,file,1,104142,64b3ed5b1849702e7bcbd61fab0652f0c3b3c4012f1d063e98196a3c966e2f84,one row per donor per cell type; the spine of every claim
+B,report_tables/phenotype_composition_map.csv,file,1,5796,dfe18fd680065da17f2b547b52ec51b9af2c82611942c8d9a08c170095d85299,per-cell-type human and mouse medians and the gap
+B,report_tables/adipose_sigma.csv,file,1,6325,43badc4d214d9ca867a75f4c0c840202864bd1c752e3cc1268726eb7ba5075cd,"the second lineage, per donor and differentiation state"
+B,report_tables/stoich_opc_to_oligo.csv,file,1,1638,9e213553ce2d248b34d91279f377d5b477762ace54c09674b18651a9ec8f6608,"the loss-at-AP1S2 result, per reference subunit"
+C,scripts/sigma_share.py,file,1,6719,1db1177aa85485973084b55600933f500b21e301d1bf64d45cba4849b858ac80,"defines the share, the count floor and the chunked CSR scan"
+C,scripts/stoich_ratio.py,file,1,9704,c02a52e309bb72676368a4894a5cce811500bb4a7109c3e78ae8fbb812abfd97,defines the stoichiometric ratio and the dual floor
+C,scripts/verify_controls.py,file,1,4853,eb3143cec94feaeca2194386662aa103cc67d95b963fce3b42c218848095c953,the control checker
+C,expected_controls.json,file,1,911,09c311da7084a8c7f0a7ed5a491014bd9945021ddd16967e78a63d1ac361a56e,the control manifest it enforces
+C,report_tables/controls_stoich.json,file,1,3797,1bef1212c5c00dc950f75eb00a8e02038e75b0b9f3f8281a8e87b3b904a240c5,"the 14 controls on the ratio, including C4b"
+C,report_tables/controls.json,file,1,1379,a06ab608d1f3ae434c431147c27f07bc0615f7c28ea132f79b1a0a59155ddba1,the controls on the share
+D,depgraph.json,file,1,2363,dfc90391bb646151c7914066d9a1a898c16739eea20ae34bc7b83ca3e9d28555,the read/write dependency graph the run order is derived from
+D,scripts/run_all.sh,file,1,1793,0ebe1a31284e1009726f98b179d248ad9b94810cf4818c54c32aa501fc22e190,"the run order, generated from that graph"
+D,scripts/build_master.py,file,1,8162,a5eba15916a8052b8a33f5b87573a4f12fdcca840d6a3579a369e992f17c56d8,how the per-dataset results become master_shares.csv
+D,figure_source_data_and_statistics.xlsx,file,1,97717,efb149a01ca821c099bd96e0e0565b448a4694b639ebcce5860bee7055003f03,plotted values and the test applied to each
+E,scripts/,directory,39,198567,,all 36 analysis scripts plus the three handover additions
+E,report_tables/,directory,73,2941521,,"every output table, to diff your rerun against"
+E,scripts/configure_paths.py,file,1,4240,ab79789a0bdea4a47f12d28a8a760892812e246f5e98a430dc3465497311a5a4,rewrites the 93 absolute paths
+E,requirements.txt,file,1,317,91d19dbab5734403bdffd469de54d1be09f5b89a9905a03a7078d284a9572f02,pinned package versions
+E,provenance.json,file,1,53743,564b13fc66e82c4fa6435af82bde8d0533ceb4fe0dc5383634a4da21f722ff5b,"dataset ids and version ids, as read from each h5ad"
+E,x_paralogs.json,file,1,494322,6a862778a3c628c981f423b375a86872dd178ee6c53893af89f299411c8baba4,the Ensembl fetch as used

@@ -1,0 +1,103 @@
+{
+ "controls": {
+  "C1_pure_CG_gc": {
+   "got": 1.0,
+   "expected": 1.0,
+   "pass": true
+  },
+  "C1_pure_CG_oe": {
+   "got": 2.0,
+   "expected": 2.0,
+   "pass": true
+  },
+  "C2_no_GC_gc": {
+   "got": 0.0,
+   "expected": 0.0,
+   "pass": true
+  },
+  "C2_no_GC_oe_is_nan": {
+   "got": "nan",
+   "expected": "nan",
+   "pass": true
+  },
+  "C3_zero_cpg_case": {
+   "got": 0.0,
+   "expected": 0.0,
+   "pass": true
+  },
+  "C3_zero_not_island": {
+   "got": false,
+   "expected": false,
+   "pass": true
+  },
+  "C4_threshold": {
+   "pass": true
+  }
+ },
+ "results": {
+  "homo_sapiens|AP1S2": {
+   "chrom": "X",
+   "strand": -1,
+   "tss": 15855705,
+   "n_coding_tss": 5,
+   "tss_spread_bp": 3144,
+   "window": [
+    15855205,
+    15856705
+   ],
+   "len": 1501,
+   "gc": 0.44903397734843437,
+   "cpg_count": 45,
+   "obs_exp": 0.5991856504151586,
+   "island": false
+  },
+  "mus_musculus|Ap1s2": {
+   "chrom": "X",
+   "strand": 1,
+   "tss": 162691623,
+   "n_coding_tss": 3,
+   "tss_spread_bp": 2774,
+   "window": [
+    162690623,
+    162692123
+   ],
+   "len": 1501,
+   "gc": 0.5116588940706196,
+   "cpg_count": 78,
+   "obs_exp": 0.7955451969531212,
+   "island": true
+  },
+  "homo_sapiens|AP1S1": {
+   "chrom": "7",
+   "strand": 1,
+   "tss": 101154352,
+   "n_coding_tss": 4,
+   "tss_spread_bp": 633,
+   "window": [
+    101153352,
+    101154852
+   ],
+   "len": 1501,
+   "gc": 0.5896069287141905,
+   "cpg_count": 86,
+   "obs_exp": 0.6593960074375268,
+   "island": true
+  },
+  "mus_musculus|Ap1s1": {
+   "chrom": "5",
+   "strand": -1,
+   "tss": 137075005,
+   "n_coding_tss": 4,
+   "tss_spread_bp": 744,
+   "window": [
+    137074505,
+    137076005
+   ],
+   "len": 1501,
+   "gc": 0.5343104596935376,
+   "cpg_count": 44,
+   "obs_exp": 0.4112200740948289,
+   "island": false
+  }
+ }
+}

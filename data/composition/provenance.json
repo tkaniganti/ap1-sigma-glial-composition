@@ -1,0 +1,2108 @@
+{
+ "local": [
+  {
+   "local_file": "human_m1.h5ad",
+   "size_gb": 2.63,
+   "title": "Dissection: Primary motor cortex (M1)",
+   "doi": "https://doi.org/10.1126/science.adf6812",
+   "collection_id": "d17249d2-0e6e-4500-abb8-e6c93fa1ac6f",
+   "dataset_id": "5bdc423a-59e6-457d-aa01-debd2c9c564f",
+   "dataset_version_id": "cd53eef3-1db2-4d0f-adf7-89946ea5cd7d",
+   "n_obs": 114605,
+   "n_var": 29582
+  },
+  {
+   "local_file": "human_mtg.h5ad",
+   "size_gb": 3.91,
+   "title": "Human: Great apes study",
+   "doi": "https://doi.org/10.1126/science.ade9516",
+   "collection_id": "4dca242c-d302-4dba-a68f-4c61e7bad553",
+   "dataset_id": "2bdd3a2c-2ff4-4314-adf3-8a06b797a33a",
+   "dataset_version_id": "224db6b4-2895-4c4e-8503-bb647fae9b29",
+   "n_obs": 156285,
+   "n_var": 29752
+  },
+  {
+   "local_file": "human_nonneuronal.h5ad",
+   "size_gb": 4.67,
+   "title": "All non-neuronal cells",
+   "doi": "https://doi.org/10.1126/science.add7046",
+   "collection_id": "283d65eb-dd53-496d-adb7-7570c7caa443",
+   "dataset_id": "b165f033-9dec-468a-9248-802fc6902a74",
+   "dataset_version_id": "bef677f9-90fa-4cc4-a0f8-6892c6f646bb",
+   "n_obs": 888263,
+   "n_var": 58232
+  },
+  {
+   "local_file": "macaque_m1.h5ad",
+   "size_gb": 2.74,
+   "title": "Single-cell, multi-region profiling of the macaque brain across the lifespan (region subset: primary motor cortex)",
+   "doi": "https://doi.org/10.1016/j.cell.2026.09.014",
+   "collection_id": "48091e0a-0d1d-4734-8ff0-ee949a001caf",
+   "dataset_id": "06523095-45bc-4a0d-ac2a-908a71ec91a0",
+   "dataset_version_id": "4cc4a8fc-6a4d-4a95-acc8-8efeaf8f182c",
+   "n_obs": 298201,
+   "n_var": 29060
+  },
+  {
+   "local_file": "macaque_mtg.h5ad",
+   "size_gb": 0.81,
+   "title": "Macaque: Great apes study",
+   "doi": "https://doi.org/10.1126/science.ade9516",
+   "collection_id": "4dca242c-d302-4dba-a68f-4c61e7bad553",
+   "dataset_id": "e374c7eb-d99f-4196-adb3-726eb89a37d1",
+   "dataset_version_id": "261dd26f-1507-41a5-94e5-b96903de74a9",
+   "n_obs": 89136,
+   "n_var": 19784
+  },
+  {
+   "local_file": "mouse_m1.h5ad",
+   "size_gb": 2.9,
+   "title": "An integrated transcriptomic and epigenomic atlas of mouse primary motor cortex cell types: 10X_nuclei_v3_Broad",
+   "doi": "https://doi.org/10.1038/s41586-021-03500-8",
+   "collection_id": "ae1420fe-6630-46ed-8b3d-cc6056a66467",
+   "dataset_id": "a9affc92-a291-4eb9-996f-147392132323",
+   "dataset_version_id": "49cb9246-f508-41b2-b90c-4d8313f539a3",
+   "n_obs": 159738,
+   "n_var": 30177
+  },
+  {
+   "local_file": "mouse_m2.h5ad",
+   "size_gb": 3.34,
+   "title": "Single-nucleus RNA sequencing of M2: WT-THR vs DN-THR",
+   "doi": "https://doi.org/10.1016/j.cell.2024.07.041",
+   "collection_id": "c450e15d-321a-42d6-986b-11409d04896d",
+   "dataset_id": "1229ecc2-b067-4664-91da-0251aec31574",
+   "dataset_version_id": "c025da2e-b6bf-48c2-ba7f-edaba60b7b5d",
+   "n_obs": 205722,
+   "n_var": 21486
+  },
+  {
+   "local_file": "rat_ade.h5ad",
+   "size_gb": 2.71,
+   "title": null,
+   "doi": null,
+   "collection_id": null,
+   "dataset_id": null,
+   "dataset_version_id": null,
+   "n_obs": 217774,
+   "n_var": 23096
+  },
+  {
+   "local_file": "rat_amygdala.h5ad",
+   "size_gb": 1.32,
+   "title": "Single-nucleus genomics in outbred rats with divergent cocaine addiction-like behaviors reveals changes in amygdala GABAergic inhibition",
+   "doi": "https://doi.org/10.1038/s41593-023-01452-y",
+   "collection_id": "350c2efe-97d2-4cb3-9129-2f6dbbd4cb56",
+   "dataset_id": "0c8e4dd1-c592-4e60-8800-a658494537e5",
+   "dataset_version_id": "fa67572f-85de-46a8-a777-9f42017d514e",
+   "n_obs": 163003,
+   "n_var": 15710
+  },
+  {
+   "local_file": "zebrafish_atlas.h5ad",
+   "size_gb": 1.32,
+   "title": "Developmental Zebrafish Atlas",
+   "doi": "https://doi.org/10.1101/2025.04.03.646654",
+   "collection_id": "4ea9a90e-1dad-4c67-b1e3-8488ab7dc269",
+   "dataset_id": "bcd4103c-afdc-4233-af6e-554589d70cd3",
+   "dataset_version_id": "e3ae71af-1cd6-451b-8735-3d06e12d7360",
+   "n_obs": 1220178,
+   "n_var": 32031
+  },
+  {
+   "local_file": "zebrahub.h5ad",
+   "size_gb": 1.65,
+   "title": "zf_atlas_full_v4_release",
+   "doi": "https://doi.org/10.1101/2023.03.06.531398",
+   "collection_id": "051dcb93-8464-4f9a-86e5-6db84a90e425",
+   "dataset_id": "2e9e7165-484a-429e-8e1f-dbd0459c8aec",
+   "dataset_version_id": "866b50f9-ba4d-4f8f-bfa8-11de7a0f1223",
+   "n_obs": 120444,
+   "n_var": 32057
+  }
+ ],
+ "emont": [
+  {
+   "assay": [
+    {
+     "label": "10x 3' v3",
+     "ontology_term_id": "EFO:0009922"
+    }
+   ],
+   "assets": [
+    {
+     "filesize": 45485616,
+     "filetype": "H5AD",
+     "url": "https://datasets.cellxgene.cziscience.com/e86943bb-693a-40f1-bf55-f1a51c2c6584.h5ad"
+    }
+   ],
+   "cell_count": 7632,
+   "cell_type": [
+    {
+     "label": "endothelial cell",
+     "ontology_term_id": "CL:0000115"
+    },
+    {
+     "label": "endothelial cell of lymphatic vessel",
+     "ontology_term_id": "CL:0002138"
+    },
+    {
+     "label": "pericyte",
+     "ontology_term_id": "CL:0000669"
+    },
+    {
+     "label": "smooth muscle cell",
+     "ontology_term_id": "CL:0000192"
+    }
+   ],
+   "citation": "Publication: https://doi.org/10.1038/s41586-022-04518-2 Dataset Version: https://datasets.cellxgene.cziscience.com/e86943bb-693a-40f1-bf55-f1a51c2c6584.h5ad curated and distributed by CZ CELLxGENE Discover in Collection: https://cellxgene.cziscience.com/collections/fe0e718d-2ee9-42cc-894b-0b490f437dfd",
+   "collection_doi": "10.1038/s41586-022-04518-2",
+   "collection_doi_label": "Emont et al. (2022) Nature",
+   "collection_id": "fe0e718d-2ee9-42cc-894b-0b490f437dfd",
+   "collection_name": "A single-cell atlas of human and mouse white adipose tissue",
+   "collection_version_id": "0b69d863-f3aa-455c-be5c-c0add71bfe2b",
+   "dataset_id": "e2529f66-d051-4670-b34a-7dca4e474f9f",
+   "dataset_version_id": "e86943bb-693a-40f1-bf55-f1a51c2c6584",
+   "development_stage": [
+    {
+     "label": "19-week-old stage",
+     "ontology_term_id": "MmusDv:0000165"
+    }
+   ],
+   "disease": [
+    {
+     "label": "normal",
+     "ontology_term_id": "PATO:0000461"
+    }
+   ],
+   "donor_id": [
+    "HFD06.F",
+    "NCD01.F",
+    "HFD07.F",
+    "NCD02.F",
+    "HFD01",
+    "NCD06",
+    "HFD02",
+    "HFD03",
+    "HFD04",
+    "HFD05",
+    "NCD09",
+    "NCD10",
+    "NCD07",
+    "NCD08"
+   ],
+   "explorer_url": "https://cellxgene.cziscience.com/e/e2529f66-d051-4670-b34a-7dca4e474f9f.cxg/",
+   "genetic_perturbation_strategy": null,
+   "is_pre_analysis": false,
+   "is_primary_data": [
+    false
+   ],
+   "mean_genes_per_cell": 1131.6928721174004,
+   "organism": [
+    {
+     "label": "Mus musculus",
+     "ontology_term_id": "NCBITaxon:10090"
+    }
+   ],
+   "perturbation_types": null,
+   "primary_cell_count": 0,
+   "processing_status": "SUCCESS",
+   "published_at": "2024-01-17T17:27:41+00:00",
+   "revised_at": "2026-06-11T16:52:44+00:00",
+   "revision_of_collection": null,
+   "revision_of_dataset": null,
+   "schema_version": "7.1.0",
+   "self_reported_ethnicity": [
+    {
+     "label": "na",
+     "ontology_term_id": "na"
+    }
+   ],
+   "sex": [
+    {
+     "label": "female",
+     "ontology_term_id": "PATO:0000383"
+    },
+    {
+     "label": "male",
+     "ontology_term_id": "PATO:0000384"
+    }
+   ],
+   "spatial": null,
+   "suspension_type": [
+    "nucleus"
+   ],
+   "tissue": [
+    {
+     "label": "epididymal fat pad",
+     "ontology_term_id": "UBERON:0010412",
+     "tissue_type": "tissue"
+    },
+    {
+     "label": "inguinal fat pad",
+     "ontology_term_id": "UBERON:0010410",
+     "tissue_type": "tissue"
+    },
+    {
+     "label": "periovarian fat pad",
+     "ontology_term_id": "UBERON:0018131",
+     "tissue_type": "tissue"
+    }
+   ],
+   "title": "A Single-Cell Atlas of Mouse White Adipose Tissue - Mouse vascular cells",
+   "tombstone": false,
+   "visibility": "PUBLIC",
+   "x_approximate_distribution": null
+  },
+  {
+   "assay": [
+    {
+     "label": "10x 3' v3",
+     "ontology_term_id": "EFO:0009922"
+    }
+   ],
+   "assets": [
+    {
+     "filesize": 471610149,
+     "filetype": "H5AD",
+     "url": "https://datasets.cellxgene.cziscience.com/836c1ab0-237c-4742-bb2e-5fce485bf9ca.h5ad"
+    }
+   ],
+   "cell_count": 39934,
+   "cell_type": [
+    {
+     "label": "adipocyte",
+     "ontology_term_id": "CL:0000136"
+    }
+   ],
+   "citation": "Publication: https://doi.org/10.1038/s41586-022-04518-2 Dataset Version: https://datasets.cellxgene.cziscience.com/836c1ab0-237c-4742-bb2e-5fce485bf9ca.h5ad curated and distributed by CZ CELLxGENE Discover in Collection: https://cellxgene.cziscience.com/collections/fe0e718d-2ee9-42cc-894b-0b490f437dfd",
+   "collection_doi": "10.1038/s41586-022-04518-2",
+   "collection_doi_label": "Emont et al. (2022) Nature",
+   "collection_id": "fe0e718d-2ee9-42cc-894b-0b490f437dfd",
+   "collection_name": "A single-cell atlas of human and mouse white adipose tissue",
+   "collection_version_id": "0b69d863-f3aa-455c-be5c-c0add71bfe2b",
+   "dataset_id": "d2c38509-334d-4a38-b572-ba23d33be21e",
+   "dataset_version_id": "836c1ab0-237c-4742-bb2e-5fce485bf9ca",
+   "development_stage": [
+    {
+     "label": "19-week-old stage",
+     "ontology_term_id": "MmusDv:0000165"
+    }
+   ],
+   "disease": [
+    {
+     "label": "normal",
+     "ontology_term_id": "PATO:0000461"
+    }
+   ],
+   "donor_id": [
+    "HFD06.F",
+    "NCD01.F",
+    "HFD07.F",
+    "NCD02.F",
+    "HFD01",
+    "NCD06",
+    "HFD02",
+    "HFD03",
+    "HFD04",
+    "HFD05",
+    "NCD09",
+    "NCD10",
+    "NCD07",
+    "NCD08"
+   ],
+   "explorer_url": "https://cellxgene.cziscience.com/e/d2c38509-334d-4a38-b572-ba23d33be21e.cxg/",
+   "genetic_perturbation_strategy": null,
+   "is_pre_analysis": false,
+   "is_primary_data": [
+    false
+   ],
+   "mean_genes_per_cell": 2560.094881554565,
+   "organism": [
+    {
+     "label": "Mus musculus",
+     "ontology_term_id": "NCBITaxon:10090"
+    }
+   ],
+   "perturbation_types": null,
+   "primary_cell_count": 0,
+   "processing_status": "SUCCESS",
+   "published_at": "2024-01-17T17:27:41+00:00",
+   "revised_at": "2026-06-11T16:52:44+00:00",
+   "revision_of_collection": null,
+   "revision_of_dataset": null,
+   "schema_version": "7.1.0",
+   "self_reported_ethnicity": [
+    {
+     "label": "na",
+     "ontology_term_id": "na"
+    }
+   ],
+   "sex": [
+    {
+     "label": "female",
+     "ontology_term_id": "PATO:0000383"
+    },
+    {
+     "label": "male",
+     "ontology_term_id": "PATO:0000384"
+    }
+   ],
+   "spatial": null,
+   "suspension_type": [
+    "nucleus"
+   ],
+   "tissue": [
+    {
+     "label": "epididymal fat pad",
+     "ontology_term_id": "UBERON:0010412",
+     "tissue_type": "tissue"
+    },
+    {
+     "label": "inguinal fat pad",
+     "ontology_term_id": "UBERON:0010410",
+     "tissue_type": "tissue"
+    },
+    {
+     "label": "periovarian fat pad",
+     "ontology_term_id": "UBERON:0018131",
+     "tissue_type": "tissue"
+    }
+   ],
+   "title": "A Single-Cell Atlas of Mouse White Adipose Tissue - Mouse adipocytes",
+   "tombstone": false,
+   "visibility": "PUBLIC",
+   "x_approximate_distribution": null
+  },
+  {
+   "assay": [
+    {
+     "label": "10x 3' v3",
+     "ontology_term_id": "EFO:0009922"
+    },
+    {
+     "label": "Drop-seq",
+     "ontology_term_id": "EFO:0008722"
+    }
+   ],
+   "assets": [
+    {
+     "filesize": 161209956,
+     "filetype": "H5AD",
+     "url": "https://datasets.cellxgene.cziscience.com/07eb26c9-5c25-4acc-8fd9-3f84556ac514.h5ad"
+    }
+   ],
+   "cell_count": 22734,
+   "cell_type": [
+    {
+     "label": "endothelial cell",
+     "ontology_term_id": "CL:0000115"
+    },
+    {
+     "label": "endothelial cell of lymphatic vessel",
+     "ontology_term_id": "CL:0002138"
+    },
+    {
+     "label": "pericyte",
+     "ontology_term_id": "CL:0000669"
+    },
+    {
+     "label": "smooth muscle cell",
+     "ontology_term_id": "CL:0000192"
+    }
+   ],
+   "citation": "Publication: https://doi.org/10.1038/s41586-022-04518-2 Dataset Version: https://datasets.cellxgene.cziscience.com/07eb26c9-5c25-4acc-8fd9-3f84556ac514.h5ad curated and distributed by CZ CELLxGENE Discover in Collection: https://cellxgene.cziscience.com/collections/fe0e718d-2ee9-42cc-894b-0b490f437dfd",
+   "collection_doi": "10.1038/s41586-022-04518-2",
+   "collection_doi_label": "Emont et al. (2022) Nature",
+   "collection_id": "fe0e718d-2ee9-42cc-894b-0b490f437dfd",
+   "collection_name": "A single-cell atlas of human and mouse white adipose tissue",
+   "collection_version_id": "0b69d863-f3aa-455c-be5c-c0add71bfe2b",
+   "dataset_id": "cda48edf-331d-4ada-96ea-104ccb3147dd",
+   "dataset_version_id": "07eb26c9-5c25-4acc-8fd9-3f84556ac514",
+   "development_stage": [
+    {
+     "label": "24-year-old stage",
+     "ontology_term_id": "HsapDv:0000118"
+    },
+    {
+     "label": "29-year-old stage",
+     "ontology_term_id": "HsapDv:0000123"
+    },
+    {
+     "label": "35-year-old stage",
+     "ontology_term_id": "HsapDv:0000129"
+    },
+    {
+     "label": "36-year-old stage",
+     "ontology_term_id": "HsapDv:0000130"
+    },
+    {
+     "label": "41-year-old stage",
+     "ontology_term_id": "HsapDv:0000135"
+    },
+    {
+     "label": "49-year-old stage",
+     "ontology_term_id": "HsapDv:0000143"
+    },
+    {
+     "label": "51-year-old stage",
+     "ontology_term_id": "HsapDv:0000145"
+    },
+    {
+     "label": "53-year-old stage",
+     "ontology_term_id": "HsapDv:0000147"
+    },
+    {
+     "label": "57-year-old stage",
+     "ontology_term_id": "HsapDv:0000151"
+    },
+    {
+     "label": "58-year-old stage",
+     "ontology_term_id": "HsapDv:0000152"
+    },
+    {
+     "label": "59-year-old stage",
+     "ontology_term_id": "HsapDv:0000153"
+    },
+    {
+     "label": "68-year-old stage",
+     "ontology_term_id": "HsapDv:0000162"
+    },
+    {
+     "label": "71-year-old stage",
+     "ontology_term_id": "HsapDv:0000165"
+    },
+    {
+     "label": "73-year-old stage",
+     "ontology_term_id": "HsapDv:0000167"
+    }
+   ],
+   "disease": [
+    {
+     "label": "normal",
+     "ontology_term_id": "PATO:0000461"
+    }
+   ],
+   "donor_id": [
+    "Hs012",
+    "Hs013",
+    "Hs266",
+    "Hs001",
+    "Hs002",
+    "Hs004",
+    "Hs253",
+    "Hs254",
+    "Hs256",
+    "Hs255",
+    "Hs009",
+    "Hs010",
+    "Hs011",
+    "Hs235",
+    "Hs236",
+    "Hs237",
+    "Hs238",
+    "Hs239",
+    "Hs242"
+   ],
+   "explorer_url": "https://cellxgene.cziscience.com/e/cda48edf-331d-4ada-96ea-104ccb3147dd.cxg/",
+   "genetic_perturbation_strategy": null,
+   "is_pre_analysis": false,
+   "is_primary_data": [
+    false
+   ],
+   "mean_genes_per_cell": 1480.7549485352336,
+   "organism": [
+    {
+     "label": "Homo sapiens",
+     "ontology_term_id": "NCBITaxon:9606"
+    }
+   ],
+   "perturbation_types": null,
+   "primary_cell_count": 0,
+   "processing_status": "SUCCESS",
+   "published_at": "2024-01-17T17:27:41+00:00",
+   "revised_at": "2026-06-11T16:52:44+00:00",
+   "revision_of_collection": null,
+   "revision_of_dataset": null,
+   "schema_version": "7.1.0",
+   "self_reported_ethnicity": [
+    {
+     "label": "African American",
+     "ontology_term_id": "HANCESTRO:0568"
+    },
+    {
+     "label": "European American",
+     "ontology_term_id": "HANCESTRO:0590"
+    },
+    {
+     "label": "Hispanic or Latin",
+     "ontology_term_id": "HANCESTRO:0612"
+    }
+   ],
+   "sex": [
+    {
+     "label": "female",
+     "ontology_term_id": "PATO:0000383"
+    },
+    {
+     "label": "male",
+     "ontology_term_id": "PATO:0000384"
+    }
+   ],
+   "spatial": null,
+   "suspension_type": [
+    "nucleus",
+    "cell"
+   ],
+   "tissue": [
+    {
+     "label": "omental fat pad",
+     "ontology_term_id": "UBERON:0010414",
+     "tissue_type": "tissue"
+    },
+    {
+     "label": "subcutaneous adipose tissue",
+     "ontology_term_id": "UBERON:0002190",
+     "tissue_type": "tissue"
+    }
+   ],
+   "title": "A Single-Cell Atlas of Human White Adipose Tissue - Human vascular cells",
+   "tombstone": false,
+   "visibility": "PUBLIC",
+   "x_approximate_distribution": null
+  },
+  {
+   "assay": [
+    {
+     "label": "10x 3' v3",
+     "ontology_term_id": "EFO:0009922"
+    },
+    {
+     "label": "Drop-seq",
+     "ontology_term_id": "EFO:0008722"
+    }
+   ],
+   "assets": [
+    {
+     "filesize": 1324873289,
+     "filetype": "H5AD",
+     "url": "https://datasets.cellxgene.cziscience.com/dba721a5-b215-450a-bda5-0ad3ff5f9665.h5ad"
+    }
+   ],
+   "cell_count": 166149,
+   "cell_type": [
+    {
+     "label": "B cell",
+     "ontology_term_id": "CL:0000236"
+    },
+    {
+     "label": "T cell",
+     "ontology_term_id": "CL:0000084"
+    },
+    {
+     "label": "adipocyte",
+     "ontology_term_id": "CL:0000136"
+    },
+    {
+     "label": "dendritic cell",
+     "ontology_term_id": "CL:0000451"
+    },
+    {
+     "label": "endothelial cell",
+     "ontology_term_id": "CL:0000115"
+    },
+    {
+     "label": "endothelial cell of lymphatic vessel",
+     "ontology_term_id": "CL:0002138"
+    },
+    {
+     "label": "immature NK T cell",
+     "ontology_term_id": "CL:0000914"
+    },
+    {
+     "label": "macrophage",
+     "ontology_term_id": "CL:0000235"
+    },
+    {
+     "label": "mast cell",
+     "ontology_term_id": "CL:0000097"
+    },
+    {
+     "label": "mesothelial cell",
+     "ontology_term_id": "CL:0000077"
+    },
+    {
+     "label": "monocyte",
+     "ontology_term_id": "CL:0000576"
+    },
+    {
+     "label": "neutrophil",
+     "ontology_term_id": "CL:0000775"
+    },
+    {
+     "label": "pericyte",
+     "ontology_term_id": "CL:0000669"
+    },
+    {
+     "label": "preadipocyte",
+     "ontology_term_id": "CL:0002334"
+    },
+    {
+     "label": "smooth muscle cell",
+     "ontology_term_id": "CL:0000192"
+    },
+    {
+     "label": "stromal cell of endometrium",
+     "ontology_term_id": "CL:0002255"
+    }
+   ],
+   "citation": "Publication: https://doi.org/10.1038/s41586-022-04518-2 Dataset Version: https://datasets.cellxgene.cziscience.com/dba721a5-b215-450a-bda5-0ad3ff5f9665.h5ad curated and distributed by CZ CELLxGENE Discover in Collection: https://cellxgene.cziscience.com/collections/fe0e718d-2ee9-42cc-894b-0b490f437dfd",
+   "collection_doi": "10.1038/s41586-022-04518-2",
+   "collection_doi_label": "Emont et al. (2022) Nature",
+   "collection_id": "fe0e718d-2ee9-42cc-894b-0b490f437dfd",
+   "collection_name": "A single-cell atlas of human and mouse white adipose tissue",
+   "collection_version_id": "0b69d863-f3aa-455c-be5c-c0add71bfe2b",
+   "dataset_id": "ca46ffe6-0a26-4d8d-82fa-81722daf1102",
+   "dataset_version_id": "dba721a5-b215-450a-bda5-0ad3ff5f9665",
+   "development_stage": [
+    {
+     "label": "24-year-old stage",
+     "ontology_term_id": "HsapDv:0000118"
+    },
+    {
+     "label": "29-year-old stage",
+     "ontology_term_id": "HsapDv:0000123"
+    },
+    {
+     "label": "35-year-old stage",
+     "ontology_term_id": "HsapDv:0000129"
+    },
+    {
+     "label": "36-year-old stage",
+     "ontology_term_id": "HsapDv:0000130"
+    },
+    {
+     "label": "41-year-old stage",
+     "ontology_term_id": "HsapDv:0000135"
+    },
+    {
+     "label": "49-year-old stage",
+     "ontology_term_id": "HsapDv:0000143"
+    },
+    {
+     "label": "51-year-old stage",
+     "ontology_term_id": "HsapDv:0000145"
+    },
+    {
+     "label": "53-year-old stage",
+     "ontology_term_id": "HsapDv:0000147"
+    },
+    {
+     "label": "54-year-old stage",
+     "ontology_term_id": "HsapDv:0000148"
+    },
+    {
+     "label": "57-year-old stage",
+     "ontology_term_id": "HsapDv:0000151"
+    },
+    {
+     "label": "58-year-old stage",
+     "ontology_term_id": "HsapDv:0000152"
+    },
+    {
+     "label": "59-year-old stage",
+     "ontology_term_id": "HsapDv:0000153"
+    },
+    {
+     "label": "68-year-old stage",
+     "ontology_term_id": "HsapDv:0000162"
+    },
+    {
+     "label": "71-year-old stage",
+     "ontology_term_id": "HsapDv:0000165"
+    },
+    {
+     "label": "73-year-old stage",
+     "ontology_term_id": "HsapDv:0000167"
+    }
+   ],
+   "disease": [
+    {
+     "label": "normal",
+     "ontology_term_id": "PATO:0000461"
+    }
+   ],
+   "donor_id": [
+    "Hs012",
+    "Hs013",
+    "Hs266",
+    "Hs001",
+    "Hs002",
+    "Hs004",
+    "Hs253",
+    "Hs254",
+    "Hs256",
+    "Hs255",
+    "Hs009",
+    "Hs010",
+    "Hs011",
+    "Hs235",
+    "Hs236",
+    "Hs237",
+    "Hs238",
+    "Hs239",
+    "Hs240",
+    "Hs242",
+    "Hs248",
+    "Hs249"
+   ],
+   "explorer_url": "https://cellxgene.cziscience.com/e/ca46ffe6-0a26-4d8d-82fa-81722daf1102.cxg/",
+   "genetic_perturbation_strategy": null,
+   "is_pre_analysis": false,
+   "is_primary_data": [
+    true
+   ],
+   "mean_genes_per_cell": 1739.1458028636946,
+   "organism": [
+    {
+     "label": "Homo sapiens",
+     "ontology_term_id": "NCBITaxon:9606"
+    }
+   ],
+   "perturbation_types": null,
+   "primary_cell_count": 166149,
+   "processing_status": "SUCCESS",
+   "published_at": "2024-01-17T17:27:41+00:00",
+   "revised_at": "2026-06-11T16:52:44+00:00",
+   "revision_of_collection": null,
+   "revision_of_dataset": null,
+   "schema_version": "7.1.0",
+   "self_reported_ethnicity": [
+    {
+     "label": "African American",
+     "ontology_term_id": "HANCESTRO:0568"
+    },
+    {
+     "label": "European American",
+     "ontology_term_id": "HANCESTRO:0590"
+    },
+    {
+     "label": "Hispanic or Latin",
+     "ontology_term_id": "HANCESTRO:0612"
+    }
+   ],
+   "sex": [
+    {
+     "label": "female",
+     "ontology_term_id": "PATO:0000383"
+    },
+    {
+     "label": "male",
+     "ontology_term_id": "PATO:0000384"
+    }
+   ],
+   "spatial": null,
+   "suspension_type": [
+    "nucleus",
+    "cell"
+   ],
+   "tissue": [
+    {
+     "label": "omental fat pad",
+     "ontology_term_id": "UBERON:0010414",
+     "tissue_type": "tissue"
+    },
+    {
+     "label": "subcutaneous adipose tissue",
+     "ontology_term_id": "UBERON:0002190",
+     "tissue_type": "tissue"
+    }
+   ],
+   "title": "A Single-Cell Atlas of Human White Adipose Tissue",
+   "tombstone": false,
+   "visibility": "PUBLIC",
+   "x_approximate_distribution": null
+  },
+  {
+   "assay": [
+    {
+     "label": "10x 3' v3",
+     "ontology_term_id": "EFO:0009922"
+    }
+   ],
+   "assets": [
+    {
+     "filesize": 263868596,
+     "filetype": "H5AD",
+     "url": "https://datasets.cellxgene.cziscience.com/c8fa056d-e29b-4a2c-a7d7-3b4abf72599a.h5ad"
+    }
+   ],
+   "cell_count": 30482,
+   "cell_type": [
+    {
+     "label": "mesothelial cell",
+     "ontology_term_id": "CL:0000077"
+    }
+   ],
+   "citation": "Publication: https://doi.org/10.1038/s41586-022-04518-2 Dataset Version: https://datasets.cellxgene.cziscience.com/c8fa056d-e29b-4a2c-a7d7-3b4abf72599a.h5ad curated and distributed by CZ CELLxGENE Discover in Collection: https://cellxgene.cziscience.com/collections/fe0e718d-2ee9-42cc-894b-0b490f437dfd",
+   "collection_doi": "10.1038/s41586-022-04518-2",
+   "collection_doi_label": "Emont et al. (2022) Nature",
+   "collection_id": "fe0e718d-2ee9-42cc-894b-0b490f437dfd",
+   "collection_name": "A single-cell atlas of human and mouse white adipose tissue",
+   "collection_version_id": "0b69d863-f3aa-455c-be5c-c0add71bfe2b",
+   "dataset_id": "b410249d-3a76-49b2-9f6f-7dede0481af6",
+   "dataset_version_id": "c8fa056d-e29b-4a2c-a7d7-3b4abf72599a",
+   "development_stage": [
+    {
+     "label": "24-year-old stage",
+     "ontology_term_id": "HsapDv:0000118"
+    },
+    {
+     "label": "29-year-old stage",
+     "ontology_term_id": "HsapDv:0000123"
+    },
+    {
+     "label": "35-year-old stage",
+     "ontology_term_id": "HsapDv:0000129"
+    },
+    {
+     "label": "36-year-old stage",
+     "ontology_term_id": "HsapDv:0000130"
+    },
+    {
+     "label": "41-year-old stage",
+     "ontology_term_id": "HsapDv:0000135"
+    },
+    {
+     "label": "53-year-old stage",
+     "ontology_term_id": "HsapDv:0000147"
+    },
+    {
+     "label": "68-year-old stage",
+     "ontology_term_id": "HsapDv:0000162"
+    },
+    {
+     "label": "73-year-old stage",
+     "ontology_term_id": "HsapDv:0000167"
+    }
+   ],
+   "disease": [
+    {
+     "label": "normal",
+     "ontology_term_id": "PATO:0000461"
+    }
+   ],
+   "donor_id": [
+    "Hs012",
+    "Hs013",
+    "Hs266",
+    "Hs001",
+    "Hs253",
+    "Hs254",
+    "Hs256",
+    "Hs255",
+    "Hs009",
+    "Hs010"
+   ],
+   "explorer_url": "https://cellxgene.cziscience.com/e/b410249d-3a76-49b2-9f6f-7dede0481af6.cxg/",
+   "genetic_perturbation_strategy": null,
+   "is_pre_analysis": false,
+   "is_primary_data": [
+    false
+   ],
+   "mean_genes_per_cell": 1895.281182337117,
+   "organism": [
+    {
+     "label": "Homo sapiens",
+     "ontology_term_id": "NCBITaxon:9606"
+    }
+   ],
+   "perturbation_types": null,
+   "primary_cell_count": 0,
+   "processing_status": "SUCCESS",
+   "published_at": "2024-01-17T17:27:41+00:00",
+   "revised_at": "2026-06-11T16:52:44+00:00",
+   "revision_of_collection": null,
+   "revision_of_dataset": null,
+   "schema_version": "7.1.0",
+   "self_reported_ethnicity": [
+    {
+     "label": "African American",
+     "ontology_term_id": "HANCESTRO:0568"
+    },
+    {
+     "label": "European American",
+     "ontology_term_id": "HANCESTRO:0590"
+    },
+    {
+     "label": "Hispanic or Latin",
+     "ontology_term_id": "HANCESTRO:0612"
+    }
+   ],
+   "sex": [
+    {
+     "label": "female",
+     "ontology_term_id": "PATO:0000383"
+    },
+    {
+     "label": "male",
+     "ontology_term_id": "PATO:0000384"
+    }
+   ],
+   "spatial": null,
+   "suspension_type": [
+    "nucleus"
+   ],
+   "tissue": [
+    {
+     "label": "omental fat pad",
+     "ontology_term_id": "UBERON:0010414",
+     "tissue_type": "tissue"
+    }
+   ],
+   "title": "A Single-Cell Atlas of Human White Adipose Tissue - Human mesothelium",
+   "tombstone": false,
+   "visibility": "PUBLIC",
+   "x_approximate_distribution": null
+  },
+  {
+   "assay": [
+    {
+     "label": "10x 3' v3",
+     "ontology_term_id": "EFO:0009922"
+    },
+    {
+     "label": "Drop-seq",
+     "ontology_term_id": "EFO:0008722"
+    }
+   ],
+   "assets": [
+    {
+     "filesize": 356850280,
+     "filetype": "H5AD",
+     "url": "https://datasets.cellxgene.cziscience.com/4725e5fc-fe4f-4619-93ff-cc74f27dcb5b.h5ad"
+    }
+   ],
+   "cell_count": 52482,
+   "cell_type": [
+    {
+     "label": "preadipocyte",
+     "ontology_term_id": "CL:0002334"
+    }
+   ],
+   "citation": "Publication: https://doi.org/10.1038/s41586-022-04518-2 Dataset Version: https://datasets.cellxgene.cziscience.com/4725e5fc-fe4f-4619-93ff-cc74f27dcb5b.h5ad curated and distributed by CZ CELLxGENE Discover in Collection: https://cellxgene.cziscience.com/collections/fe0e718d-2ee9-42cc-894b-0b490f437dfd",
+   "collection_doi": "10.1038/s41586-022-04518-2",
+   "collection_doi_label": "Emont et al. (2022) Nature",
+   "collection_id": "fe0e718d-2ee9-42cc-894b-0b490f437dfd",
+   "collection_name": "A single-cell atlas of human and mouse white adipose tissue",
+   "collection_version_id": "0b69d863-f3aa-455c-be5c-c0add71bfe2b",
+   "dataset_id": "b3be4624-0723-4f1d-846c-d31025da3718",
+   "dataset_version_id": "4725e5fc-fe4f-4619-93ff-cc74f27dcb5b",
+   "development_stage": [
+    {
+     "label": "24-year-old stage",
+     "ontology_term_id": "HsapDv:0000118"
+    },
+    {
+     "label": "29-year-old stage",
+     "ontology_term_id": "HsapDv:0000123"
+    },
+    {
+     "label": "35-year-old stage",
+     "ontology_term_id": "HsapDv:0000129"
+    },
+    {
+     "label": "36-year-old stage",
+     "ontology_term_id": "HsapDv:0000130"
+    },
+    {
+     "label": "41-year-old stage",
+     "ontology_term_id": "HsapDv:0000135"
+    },
+    {
+     "label": "49-year-old stage",
+     "ontology_term_id": "HsapDv:0000143"
+    },
+    {
+     "label": "51-year-old stage",
+     "ontology_term_id": "HsapDv:0000145"
+    },
+    {
+     "label": "53-year-old stage",
+     "ontology_term_id": "HsapDv:0000147"
+    },
+    {
+     "label": "54-year-old stage",
+     "ontology_term_id": "HsapDv:0000148"
+    },
+    {
+     "label": "57-year-old stage",
+     "ontology_term_id": "HsapDv:0000151"
+    },
+    {
+     "label": "58-year-old stage",
+     "ontology_term_id": "HsapDv:0000152"
+    },
+    {
+     "label": "59-year-old stage",
+     "ontology_term_id": "HsapDv:0000153"
+    },
+    {
+     "label": "68-year-old stage",
+     "ontology_term_id": "HsapDv:0000162"
+    },
+    {
+     "label": "71-year-old stage",
+     "ontology_term_id": "HsapDv:0000165"
+    },
+    {
+     "label": "73-year-old stage",
+     "ontology_term_id": "HsapDv:0000167"
+    }
+   ],
+   "disease": [
+    {
+     "label": "normal",
+     "ontology_term_id": "PATO:0000461"
+    }
+   ],
+   "donor_id": [
+    "Hs012",
+    "Hs013",
+    "Hs266",
+    "Hs001",
+    "Hs002",
+    "Hs004",
+    "Hs253",
+    "Hs254",
+    "Hs256",
+    "Hs255",
+    "Hs009",
+    "Hs010",
+    "Hs011",
+    "Hs235",
+    "Hs236",
+    "Hs237",
+    "Hs238",
+    "Hs239",
+    "Hs240",
+    "Hs242",
+    "Hs248",
+    "Hs249"
+   ],
+   "explorer_url": "https://cellxgene.cziscience.com/e/b3be4624-0723-4f1d-846c-d31025da3718.cxg/",
+   "genetic_perturbation_strategy": null,
+   "is_pre_analysis": false,
+   "is_primary_data": [
+    false
+   ],
+   "mean_genes_per_cell": 1456.5260851339508,
+   "organism": [
+    {
+     "label": "Homo sapiens",
+     "ontology_term_id": "NCBITaxon:9606"
+    }
+   ],
+   "perturbation_types": null,
+   "primary_cell_count": 0,
+   "processing_status": "SUCCESS",
+   "published_at": "2024-01-17T17:27:41+00:00",
+   "revised_at": "2026-06-11T16:52:44+00:00",
+   "revision_of_collection": null,
+   "revision_of_dataset": null,
+   "schema_version": "7.1.0",
+   "self_reported_ethnicity": [
+    {
+     "label": "African American",
+     "ontology_term_id": "HANCESTRO:0568"
+    },
+    {
+     "label": "European American",
+     "ontology_term_id": "HANCESTRO:0590"
+    },
+    {
+     "label": "Hispanic or Latin",
+     "ontology_term_id": "HANCESTRO:0612"
+    }
+   ],
+   "sex": [
+    {
+     "label": "female",
+     "ontology_term_id": "PATO:0000383"
+    },
+    {
+     "label": "male",
+     "ontology_term_id": "PATO:0000384"
+    }
+   ],
+   "spatial": null,
+   "suspension_type": [
+    "nucleus",
+    "cell"
+   ],
+   "tissue": [
+    {
+     "label": "omental fat pad",
+     "ontology_term_id": "UBERON:0010414",
+     "tissue_type": "tissue"
+    },
+    {
+     "label": "subcutaneous adipose tissue",
+     "ontology_term_id": "UBERON:0002190",
+     "tissue_type": "tissue"
+    }
+   ],
+   "title": "A Single-Cell Atlas of Human White Adipose Tissue - Human ASPCs",
+   "tombstone": false,
+   "visibility": "PUBLIC",
+   "x_approximate_distribution": null
+  },
+  {
+   "assay": [
+    {
+     "label": "10x 3' v3",
+     "ontology_term_id": "EFO:0009922"
+    }
+   ],
+   "assets": [
+    {
+     "filesize": 118962829,
+     "filetype": "H5AD",
+     "url": "https://datasets.cellxgene.cziscience.com/2ee1538d-c720-4d27-8691-a099e7dd0c3b.h5ad"
+    }
+   ],
+   "cell_count": 14947,
+   "cell_type": [
+    {
+     "label": "mesothelial cell",
+     "ontology_term_id": "CL:0000077"
+    }
+   ],
+   "citation": "Publication: https://doi.org/10.1038/s41586-022-04518-2 Dataset Version: https://datasets.cellxgene.cziscience.com/2ee1538d-c720-4d27-8691-a099e7dd0c3b.h5ad curated and distributed by CZ CELLxGENE Discover in Collection: https://cellxgene.cziscience.com/collections/fe0e718d-2ee9-42cc-894b-0b490f437dfd",
+   "collection_doi": "10.1038/s41586-022-04518-2",
+   "collection_doi_label": "Emont et al. (2022) Nature",
+   "collection_id": "fe0e718d-2ee9-42cc-894b-0b490f437dfd",
+   "collection_name": "A single-cell atlas of human and mouse white adipose tissue",
+   "collection_version_id": "0b69d863-f3aa-455c-be5c-c0add71bfe2b",
+   "dataset_id": "ac3a5f67-f02d-4e60-8d6f-093dcde05584",
+   "dataset_version_id": "2ee1538d-c720-4d27-8691-a099e7dd0c3b",
+   "development_stage": [
+    {
+     "label": "19-week-old stage",
+     "ontology_term_id": "MmusDv:0000165"
+    }
+   ],
+   "disease": [
+    {
+     "label": "normal",
+     "ontology_term_id": "PATO:0000461"
+    }
+   ],
+   "donor_id": [
+    "HFD06.F",
+    "NCD01.F",
+    "HFD07.F",
+    "NCD02.F",
+    "HFD01",
+    "NCD06",
+    "HFD02",
+    "HFD03",
+    "HFD04",
+    "HFD05",
+    "NCD09",
+    "NCD10"
+   ],
+   "explorer_url": "https://cellxgene.cziscience.com/e/ac3a5f67-f02d-4e60-8d6f-093dcde05584.cxg/",
+   "genetic_perturbation_strategy": null,
+   "is_pre_analysis": false,
+   "is_primary_data": [
+    false
+   ],
+   "mean_genes_per_cell": 1677.5528199638723,
+   "organism": [
+    {
+     "label": "Mus musculus",
+     "ontology_term_id": "NCBITaxon:10090"
+    }
+   ],
+   "perturbation_types": null,
+   "primary_cell_count": 0,
+   "processing_status": "SUCCESS",
+   "published_at": "2024-01-17T17:27:41+00:00",
+   "revised_at": "2026-06-11T16:52:44+00:00",
+   "revision_of_collection": null,
+   "revision_of_dataset": null,
+   "schema_version": "7.1.0",
+   "self_reported_ethnicity": [
+    {
+     "label": "na",
+     "ontology_term_id": "na"
+    }
+   ],
+   "sex": [
+    {
+     "label": "female",
+     "ontology_term_id": "PATO:0000383"
+    },
+    {
+     "label": "male",
+     "ontology_term_id": "PATO:0000384"
+    }
+   ],
+   "spatial": null,
+   "suspension_type": [
+    "nucleus"
+   ],
+   "tissue": [
+    {
+     "label": "epididymal fat pad",
+     "ontology_term_id": "UBERON:0010412",
+     "tissue_type": "tissue"
+    },
+    {
+     "label": "periovarian fat pad",
+     "ontology_term_id": "UBERON:0018131",
+     "tissue_type": "tissue"
+    }
+   ],
+   "title": "A Single-Cell Atlas of Mouse White Adipose Tissue - Mouse mesothelium",
+   "tombstone": false,
+   "visibility": "PUBLIC",
+   "x_approximate_distribution": null
+  },
+  {
+   "assay": [
+    {
+     "label": "10x 3' v3",
+     "ontology_term_id": "EFO:0009922"
+    }
+   ],
+   "assets": [
+    {
+     "filesize": 1447148473,
+     "filetype": "H5AD",
+     "url": "https://datasets.cellxgene.cziscience.com/9f2152ad-e7fe-4ba3-b584-fa6d3be4fde2.h5ad"
+    }
+   ],
+   "cell_count": 197721,
+   "cell_type": [
+    {
+     "label": "B cell",
+     "ontology_term_id": "CL:0000236"
+    },
+    {
+     "label": "T cell",
+     "ontology_term_id": "CL:0000084"
+    },
+    {
+     "label": "adipocyte",
+     "ontology_term_id": "CL:0000136"
+    },
+    {
+     "label": "dendritic cell",
+     "ontology_term_id": "CL:0000451"
+    },
+    {
+     "label": "endothelial cell",
+     "ontology_term_id": "CL:0000115"
+    },
+    {
+     "label": "endothelial cell of lymphatic vessel",
+     "ontology_term_id": "CL:0002138"
+    },
+    {
+     "label": "epithelial cell",
+     "ontology_term_id": "CL:0000066"
+    },
+    {
+     "label": "macrophage",
+     "ontology_term_id": "CL:0000235"
+    },
+    {
+     "label": "mammary gland epithelial cell",
+     "ontology_term_id": "CL:0002327"
+    },
+    {
+     "label": "mast cell",
+     "ontology_term_id": "CL:0000097"
+    },
+    {
+     "label": "mature NK T cell",
+     "ontology_term_id": "CL:0000814"
+    },
+    {
+     "label": "mesothelial cell",
+     "ontology_term_id": "CL:0000077"
+    },
+    {
+     "label": "monocyte",
+     "ontology_term_id": "CL:0000576"
+    },
+    {
+     "label": "neutrophil",
+     "ontology_term_id": "CL:0000775"
+    },
+    {
+     "label": "pericyte",
+     "ontology_term_id": "CL:0000669"
+    },
+    {
+     "label": "preadipocyte",
+     "ontology_term_id": "CL:0002334"
+    },
+    {
+     "label": "smooth muscle cell",
+     "ontology_term_id": "CL:0000192"
+    }
+   ],
+   "citation": "Publication: https://doi.org/10.1038/s41586-022-04518-2 Dataset Version: https://datasets.cellxgene.cziscience.com/9f2152ad-e7fe-4ba3-b584-fa6d3be4fde2.h5ad curated and distributed by CZ CELLxGENE Discover in Collection: https://cellxgene.cziscience.com/collections/fe0e718d-2ee9-42cc-894b-0b490f437dfd",
+   "collection_doi": "10.1038/s41586-022-04518-2",
+   "collection_doi_label": "Emont et al. (2022) Nature",
+   "collection_id": "fe0e718d-2ee9-42cc-894b-0b490f437dfd",
+   "collection_name": "A single-cell atlas of human and mouse white adipose tissue",
+   "collection_version_id": "0b69d863-f3aa-455c-be5c-c0add71bfe2b",
+   "dataset_id": "a2da8d7b-54a8-47d1-a0d3-aafcd0535f00",
+   "dataset_version_id": "9f2152ad-e7fe-4ba3-b584-fa6d3be4fde2",
+   "development_stage": [
+    {
+     "label": "19-week-old stage",
+     "ontology_term_id": "MmusDv:0000165"
+    }
+   ],
+   "disease": [
+    {
+     "label": "normal",
+     "ontology_term_id": "PATO:0000461"
+    }
+   ],
+   "donor_id": [
+    "HFD06.F",
+    "NCD01.F",
+    "HFD07.F",
+    "NCD02.F",
+    "HFD01",
+    "NCD06",
+    "HFD02",
+    "HFD03",
+    "HFD04",
+    "HFD05",
+    "NCD09",
+    "NCD10",
+    "NCD07",
+    "NCD08"
+   ],
+   "explorer_url": "https://cellxgene.cziscience.com/e/a2da8d7b-54a8-47d1-a0d3-aafcd0535f00.cxg/",
+   "genetic_perturbation_strategy": null,
+   "is_pre_analysis": false,
+   "is_primary_data": [
+    true
+   ],
+   "mean_genes_per_cell": 1600.3834595212445,
+   "organism": [
+    {
+     "label": "Mus musculus",
+     "ontology_term_id": "NCBITaxon:10090"
+    }
+   ],
+   "perturbation_types": null,
+   "primary_cell_count": 197721,
+   "processing_status": "SUCCESS",
+   "published_at": "2024-01-17T17:27:41+00:00",
+   "revised_at": "2026-06-11T16:52:44+00:00",
+   "revision_of_collection": null,
+   "revision_of_dataset": null,
+   "schema_version": "7.1.0",
+   "self_reported_ethnicity": [
+    {
+     "label": "na",
+     "ontology_term_id": "na"
+    }
+   ],
+   "sex": [
+    {
+     "label": "female",
+     "ontology_term_id": "PATO:0000383"
+    },
+    {
+     "label": "male",
+     "ontology_term_id": "PATO:0000384"
+    }
+   ],
+   "spatial": null,
+   "suspension_type": [
+    "nucleus"
+   ],
+   "tissue": [
+    {
+     "label": "epididymal fat pad",
+     "ontology_term_id": "UBERON:0010412",
+     "tissue_type": "tissue"
+    },
+    {
+     "label": "inguinal fat pad",
+     "ontology_term_id": "UBERON:0010410",
+     "tissue_type": "tissue"
+    },
+    {
+     "label": "periovarian fat pad",
+     "ontology_term_id": "UBERON:0018131",
+     "tissue_type": "tissue"
+    }
+   ],
+   "title": "A Single-Cell Atlas of Mouse White Adipose Tissue",
+   "tombstone": false,
+   "visibility": "PUBLIC",
+   "x_approximate_distribution": null
+  },
+  {
+   "assay": [
+    {
+     "label": "10x 3' v3",
+     "ontology_term_id": "EFO:0009922"
+    }
+   ],
+   "assets": [
+    {
+     "filesize": 313162539,
+     "filetype": "H5AD",
+     "url": "https://datasets.cellxgene.cziscience.com/385036ab-701b-4d88-9a20-828ce57228cc.h5ad"
+    }
+   ],
+   "cell_count": 51227,
+   "cell_type": [
+    {
+     "label": "preadipocyte",
+     "ontology_term_id": "CL:0002334"
+    }
+   ],
+   "citation": "Publication: https://doi.org/10.1038/s41586-022-04518-2 Dataset Version: https://datasets.cellxgene.cziscience.com/385036ab-701b-4d88-9a20-828ce57228cc.h5ad curated and distributed by CZ CELLxGENE Discover in Collection: https://cellxgene.cziscience.com/collections/fe0e718d-2ee9-42cc-894b-0b490f437dfd",
+   "collection_doi": "10.1038/s41586-022-04518-2",
+   "collection_doi_label": "Emont et al. (2022) Nature",
+   "collection_id": "fe0e718d-2ee9-42cc-894b-0b490f437dfd",
+   "collection_name": "A single-cell atlas of human and mouse white adipose tissue",
+   "collection_version_id": "0b69d863-f3aa-455c-be5c-c0add71bfe2b",
+   "dataset_id": "4955c9f0-6b12-4929-85a7-c3fb4d4cb600",
+   "dataset_version_id": "385036ab-701b-4d88-9a20-828ce57228cc",
+   "development_stage": [
+    {
+     "label": "19-week-old stage",
+     "ontology_term_id": "MmusDv:0000165"
+    }
+   ],
+   "disease": [
+    {
+     "label": "normal",
+     "ontology_term_id": "PATO:0000461"
+    }
+   ],
+   "donor_id": [
+    "HFD06.F",
+    "NCD01.F",
+    "HFD07.F",
+    "NCD02.F",
+    "HFD01",
+    "NCD06",
+    "HFD02",
+    "HFD03",
+    "HFD04",
+    "HFD05",
+    "NCD09",
+    "NCD10",
+    "NCD07",
+    "NCD08"
+   ],
+   "explorer_url": "https://cellxgene.cziscience.com/e/4955c9f0-6b12-4929-85a7-c3fb4d4cb600.cxg/",
+   "genetic_perturbation_strategy": null,
+   "is_pre_analysis": false,
+   "is_primary_data": [
+    false
+   ],
+   "mean_genes_per_cell": 1327.6507310597926,
+   "organism": [
+    {
+     "label": "Mus musculus",
+     "ontology_term_id": "NCBITaxon:10090"
+    }
+   ],
+   "perturbation_types": null,
+   "primary_cell_count": 0,
+   "processing_status": "SUCCESS",
+   "published_at": "2024-01-17T17:27:41+00:00",
+   "revised_at": "2026-06-11T16:52:44+00:00",
+   "revision_of_collection": null,
+   "revision_of_dataset": null,
+   "schema_version": "7.1.0",
+   "self_reported_ethnicity": [
+    {
+     "label": "na",
+     "ontology_term_id": "na"
+    }
+   ],
+   "sex": [
+    {
+     "label": "female",
+     "ontology_term_id": "PATO:0000383"
+    },
+    {
+     "label": "male",
+     "ontology_term_id": "PATO:0000384"
+    }
+   ],
+   "spatial": null,
+   "suspension_type": [
+    "nucleus"
+   ],
+   "tissue": [
+    {
+     "label": "epididymal fat pad",
+     "ontology_term_id": "UBERON:0010412",
+     "tissue_type": "tissue"
+    },
+    {
+     "label": "inguinal fat pad",
+     "ontology_term_id": "UBERON:0010410",
+     "tissue_type": "tissue"
+    },
+    {
+     "label": "periovarian fat pad",
+     "ontology_term_id": "UBERON:0018131",
+     "tissue_type": "tissue"
+    }
+   ],
+   "title": "A Single-Cell Atlas of Mouse White Adipose Tissue - Mouse ASPCs",
+   "tombstone": false,
+   "visibility": "PUBLIC",
+   "x_approximate_distribution": null
+  },
+  {
+   "assay": [
+    {
+     "label": "10x 3' v3",
+     "ontology_term_id": "EFO:0009922"
+    }
+   ],
+   "assets": [
+    {
+     "filesize": 316906277,
+     "filetype": "H5AD",
+     "url": "https://datasets.cellxgene.cziscience.com/749e5658-71af-44bc-8950-1059c2db2c4f.h5ad"
+    }
+   ],
+   "cell_count": 25871,
+   "cell_type": [
+    {
+     "label": "adipocyte",
+     "ontology_term_id": "CL:0000136"
+    }
+   ],
+   "citation": "Publication: https://doi.org/10.1038/s41586-022-04518-2 Dataset Version: https://datasets.cellxgene.cziscience.com/749e5658-71af-44bc-8950-1059c2db2c4f.h5ad curated and distributed by CZ CELLxGENE Discover in Collection: https://cellxgene.cziscience.com/collections/fe0e718d-2ee9-42cc-894b-0b490f437dfd",
+   "collection_doi": "10.1038/s41586-022-04518-2",
+   "collection_doi_label": "Emont et al. (2022) Nature",
+   "collection_id": "fe0e718d-2ee9-42cc-894b-0b490f437dfd",
+   "collection_name": "A single-cell atlas of human and mouse white adipose tissue",
+   "collection_version_id": "0b69d863-f3aa-455c-be5c-c0add71bfe2b",
+   "dataset_id": "3a1df9df-425e-451f-9d69-1ba7985296d9",
+   "dataset_version_id": "749e5658-71af-44bc-8950-1059c2db2c4f",
+   "development_stage": [
+    {
+     "label": "24-year-old stage",
+     "ontology_term_id": "HsapDv:0000118"
+    },
+    {
+     "label": "29-year-old stage",
+     "ontology_term_id": "HsapDv:0000123"
+    },
+    {
+     "label": "35-year-old stage",
+     "ontology_term_id": "HsapDv:0000129"
+    },
+    {
+     "label": "36-year-old stage",
+     "ontology_term_id": "HsapDv:0000130"
+    },
+    {
+     "label": "41-year-old stage",
+     "ontology_term_id": "HsapDv:0000135"
+    },
+    {
+     "label": "51-year-old stage",
+     "ontology_term_id": "HsapDv:0000145"
+    },
+    {
+     "label": "53-year-old stage",
+     "ontology_term_id": "HsapDv:0000147"
+    },
+    {
+     "label": "57-year-old stage",
+     "ontology_term_id": "HsapDv:0000151"
+    },
+    {
+     "label": "58-year-old stage",
+     "ontology_term_id": "HsapDv:0000152"
+    },
+    {
+     "label": "68-year-old stage",
+     "ontology_term_id": "HsapDv:0000162"
+    },
+    {
+     "label": "73-year-old stage",
+     "ontology_term_id": "HsapDv:0000167"
+    }
+   ],
+   "disease": [
+    {
+     "label": "normal",
+     "ontology_term_id": "PATO:0000461"
+    }
+   ],
+   "donor_id": [
+    "Hs012",
+    "Hs013",
+    "Hs266",
+    "Hs001",
+    "Hs002",
+    "Hs004",
+    "Hs253",
+    "Hs254",
+    "Hs256",
+    "Hs255",
+    "Hs009",
+    "Hs010",
+    "Hs011"
+   ],
+   "explorer_url": "https://cellxgene.cziscience.com/e/3a1df9df-425e-451f-9d69-1ba7985296d9.cxg/",
+   "genetic_perturbation_strategy": null,
+   "is_pre_analysis": false,
+   "is_primary_data": [
+    false
+   ],
+   "mean_genes_per_cell": 2649.2637702446755,
+   "organism": [
+    {
+     "label": "Homo sapiens",
+     "ontology_term_id": "NCBITaxon:9606"
+    }
+   ],
+   "perturbation_types": null,
+   "primary_cell_count": 0,
+   "processing_status": "SUCCESS",
+   "published_at": "2024-01-17T17:27:41+00:00",
+   "revised_at": "2026-06-11T16:52:44+00:00",
+   "revision_of_collection": null,
+   "revision_of_dataset": null,
+   "schema_version": "7.1.0",
+   "self_reported_ethnicity": [
+    {
+     "label": "African American",
+     "ontology_term_id": "HANCESTRO:0568"
+    },
+    {
+     "label": "European American",
+     "ontology_term_id": "HANCESTRO:0590"
+    },
+    {
+     "label": "Hispanic or Latin",
+     "ontology_term_id": "HANCESTRO:0612"
+    }
+   ],
+   "sex": [
+    {
+     "label": "female",
+     "ontology_term_id": "PATO:0000383"
+    },
+    {
+     "label": "male",
+     "ontology_term_id": "PATO:0000384"
+    }
+   ],
+   "spatial": null,
+   "suspension_type": [
+    "nucleus"
+   ],
+   "tissue": [
+    {
+     "label": "omental fat pad",
+     "ontology_term_id": "UBERON:0010414",
+     "tissue_type": "tissue"
+    },
+    {
+     "label": "subcutaneous adipose tissue",
+     "ontology_term_id": "UBERON:0002190",
+     "tissue_type": "tissue"
+    }
+   ],
+   "title": "A Single-Cell Atlas of Human White Adipose Tissue - Human adipocytes",
+   "tombstone": false,
+   "visibility": "PUBLIC",
+   "x_approximate_distribution": null
+  },
+  {
+   "assay": [
+    {
+     "label": "10x 3' v3",
+     "ontology_term_id": "EFO:0009922"
+    },
+    {
+     "label": "Drop-seq",
+     "ontology_term_id": "EFO:0008722"
+    }
+   ],
+   "assets": [
+    {
+     "filesize": 245858919,
+     "filetype": "H5AD",
+     "url": "https://datasets.cellxgene.cziscience.com/d34cb071-d048-4e5a-b8e9-4417d89474ab.h5ad"
+    }
+   ],
+   "cell_count": 34268,
+   "cell_type": [
+    {
+     "label": "B cell",
+     "ontology_term_id": "CL:0000236"
+    },
+    {
+     "label": "T cell",
+     "ontology_term_id": "CL:0000084"
+    },
+    {
+     "label": "dendritic cell",
+     "ontology_term_id": "CL:0000451"
+    },
+    {
+     "label": "immature NK T cell",
+     "ontology_term_id": "CL:0000914"
+    },
+    {
+     "label": "macrophage",
+     "ontology_term_id": "CL:0000235"
+    },
+    {
+     "label": "mast cell",
+     "ontology_term_id": "CL:0000097"
+    },
+    {
+     "label": "monocyte",
+     "ontology_term_id": "CL:0000576"
+    },
+    {
+     "label": "neutrophil",
+     "ontology_term_id": "CL:0000775"
+    }
+   ],
+   "citation": "Publication: https://doi.org/10.1038/s41586-022-04518-2 Dataset Version: https://datasets.cellxgene.cziscience.com/d34cb071-d048-4e5a-b8e9-4417d89474ab.h5ad curated and distributed by CZ CELLxGENE Discover in Collection: https://cellxgene.cziscience.com/collections/fe0e718d-2ee9-42cc-894b-0b490f437dfd",
+   "collection_doi": "10.1038/s41586-022-04518-2",
+   "collection_doi_label": "Emont et al. (2022) Nature",
+   "collection_id": "fe0e718d-2ee9-42cc-894b-0b490f437dfd",
+   "collection_name": "A single-cell atlas of human and mouse white adipose tissue",
+   "collection_version_id": "0b69d863-f3aa-455c-be5c-c0add71bfe2b",
+   "dataset_id": "2a156c92-c62f-4a51-b340-9df09caa589c",
+   "dataset_version_id": "d34cb071-d048-4e5a-b8e9-4417d89474ab",
+   "development_stage": [
+    {
+     "label": "24-year-old stage",
+     "ontology_term_id": "HsapDv:0000118"
+    },
+    {
+     "label": "29-year-old stage",
+     "ontology_term_id": "HsapDv:0000123"
+    },
+    {
+     "label": "35-year-old stage",
+     "ontology_term_id": "HsapDv:0000129"
+    },
+    {
+     "label": "36-year-old stage",
+     "ontology_term_id": "HsapDv:0000130"
+    },
+    {
+     "label": "41-year-old stage",
+     "ontology_term_id": "HsapDv:0000135"
+    },
+    {
+     "label": "49-year-old stage",
+     "ontology_term_id": "HsapDv:0000143"
+    },
+    {
+     "label": "51-year-old stage",
+     "ontology_term_id": "HsapDv:0000145"
+    },
+    {
+     "label": "53-year-old stage",
+     "ontology_term_id": "HsapDv:0000147"
+    },
+    {
+     "label": "54-year-old stage",
+     "ontology_term_id": "HsapDv:0000148"
+    },
+    {
+     "label": "57-year-old stage",
+     "ontology_term_id": "HsapDv:0000151"
+    },
+    {
+     "label": "58-year-old stage",
+     "ontology_term_id": "HsapDv:0000152"
+    },
+    {
+     "label": "59-year-old stage",
+     "ontology_term_id": "HsapDv:0000153"
+    },
+    {
+     "label": "68-year-old stage",
+     "ontology_term_id": "HsapDv:0000162"
+    },
+    {
+     "label": "71-year-old stage",
+     "ontology_term_id": "HsapDv:0000165"
+    },
+    {
+     "label": "73-year-old stage",
+     "ontology_term_id": "HsapDv:0000167"
+    }
+   ],
+   "disease": [
+    {
+     "label": "normal",
+     "ontology_term_id": "PATO:0000461"
+    }
+   ],
+   "donor_id": [
+    "Hs012",
+    "Hs013",
+    "Hs266",
+    "Hs001",
+    "Hs002",
+    "Hs004",
+    "Hs253",
+    "Hs254",
+    "Hs256",
+    "Hs255",
+    "Hs009",
+    "Hs010",
+    "Hs011",
+    "Hs235",
+    "Hs236",
+    "Hs237",
+    "Hs238",
+    "Hs239",
+    "Hs242",
+    "Hs248",
+    "Hs249"
+   ],
+   "explorer_url": "https://cellxgene.cziscience.com/e/2a156c92-c62f-4a51-b340-9df09caa589c.cxg/",
+   "genetic_perturbation_strategy": null,
+   "is_pre_analysis": false,
+   "is_primary_data": [
+    false
+   ],
+   "mean_genes_per_cell": 1520.3043364071436,
+   "organism": [
+    {
+     "label": "Homo sapiens",
+     "ontology_term_id": "NCBITaxon:9606"
+    }
+   ],
+   "perturbation_types": null,
+   "primary_cell_count": 0,
+   "processing_status": "SUCCESS",
+   "published_at": "2024-01-17T17:27:41+00:00",
+   "revised_at": "2026-06-11T16:52:44+00:00",
+   "revision_of_collection": null,
+   "revision_of_dataset": null,
+   "schema_version": "7.1.0",
+   "self_reported_ethnicity": [
+    {
+     "label": "African American",
+     "ontology_term_id": "HANCESTRO:0568"
+    },
+    {
+     "label": "European American",
+     "ontology_term_id": "HANCESTRO:0590"
+    },
+    {
+     "label": "Hispanic or Latin",
+     "ontology_term_id": "HANCESTRO:0612"
+    }
+   ],
+   "sex": [
+    {
+     "label": "female",
+     "ontology_term_id": "PATO:0000383"
+    },
+    {
+     "label": "male",
+     "ontology_term_id": "PATO:0000384"
+    }
+   ],
+   "spatial": null,
+   "suspension_type": [
+    "nucleus",
+    "cell"
+   ],
+   "tissue": [
+    {
+     "label": "omental fat pad",
+     "ontology_term_id": "UBERON:0010414",
+     "tissue_type": "tissue"
+    },
+    {
+     "label": "subcutaneous adipose tissue",
+     "ontology_term_id": "UBERON:0002190",
+     "tissue_type": "tissue"
+    }
+   ],
+   "title": "A Single-Cell Atlas of Human White Adipose Tissue - Human immune cells",
+   "tombstone": false,
+   "visibility": "PUBLIC",
+   "x_approximate_distribution": null
+  },
+  {
+   "assay": [
+    {
+     "label": "10x 3' v3",
+     "ontology_term_id": "EFO:0009922"
+    }
+   ],
+   "assets": [
+    {
+     "filesize": 394829933,
+     "filetype": "H5AD",
+     "url": "https://datasets.cellxgene.cziscience.com/b90f7324-1d52-4705-b55f-da172e8116ad.h5ad"
+    }
+   ],
+   "cell_count": 70547,
+   "cell_type": [
+    {
+     "label": "B cell",
+     "ontology_term_id": "CL:0000236"
+    },
+    {
+     "label": "T cell",
+     "ontology_term_id": "CL:0000084"
+    },
+    {
+     "label": "dendritic cell",
+     "ontology_term_id": "CL:0000451"
+    },
+    {
+     "label": "macrophage",
+     "ontology_term_id": "CL:0000235"
+    },
+    {
+     "label": "mast cell",
+     "ontology_term_id": "CL:0000097"
+    },
+    {
+     "label": "mature NK T cell",
+     "ontology_term_id": "CL:0000814"
+    },
+    {
+     "label": "monocyte",
+     "ontology_term_id": "CL:0000576"
+    },
+    {
+     "label": "neutrophil",
+     "ontology_term_id": "CL:0000775"
+    }
+   ],
+   "citation": "Publication: https://doi.org/10.1038/s41586-022-04518-2 Dataset Version: https://datasets.cellxgene.cziscience.com/b90f7324-1d52-4705-b55f-da172e8116ad.h5ad curated and distributed by CZ CELLxGENE Discover in Collection: https://cellxgene.cziscience.com/collections/fe0e718d-2ee9-42cc-894b-0b490f437dfd",
+   "collection_doi": "10.1038/s41586-022-04518-2",
+   "collection_doi_label": "Emont et al. (2022) Nature",
+   "collection_id": "fe0e718d-2ee9-42cc-894b-0b490f437dfd",
+   "collection_name": "A single-cell atlas of human and mouse white adipose tissue",
+   "collection_version_id": "0b69d863-f3aa-455c-be5c-c0add71bfe2b",
+   "dataset_id": "138423b0-4fde-47d2-acac-c2de8082a152",
+   "dataset_version_id": "b90f7324-1d52-4705-b55f-da172e8116ad",
+   "development_stage": [
+    {
+     "label": "19-week-old stage",
+     "ontology_term_id": "MmusDv:0000165"
+    }
+   ],
+   "disease": [
+    {
+     "label": "normal",
+     "ontology_term_id": "PATO:0000461"
+    }
+   ],
+   "donor_id": [
+    "HFD06.F",
+    "NCD01.F",
+    "HFD07.F",
+    "NCD02.F",
+    "HFD01",
+    "NCD06",
+    "HFD02",
+    "HFD03",
+    "HFD04",
+    "HFD05",
+    "NCD09",
+    "NCD10",
+    "NCD07",
+    "NCD08"
+   ],
+   "explorer_url": "https://cellxgene.cziscience.com/e/138423b0-4fde-47d2-acac-c2de8082a152.cxg/",
+   "genetic_perturbation_strategy": null,
+   "is_pre_analysis": false,
+   "is_primary_data": [
+    false
+   ],
+   "mean_genes_per_cell": 1226.9799424497144,
+   "organism": [
+    {
+     "label": "Mus musculus",
+     "ontology_term_id": "NCBITaxon:10090"
+    }
+   ],
+   "perturbation_types": null,
+   "primary_cell_count": 0,
+   "processing_status": "SUCCESS",
+   "published_at": "2024-01-17T17:27:41+00:00",
+   "revised_at": "2026-06-11T16:52:44+00:00",
+   "revision_of_collection": null,
+   "revision_of_dataset": null,
+   "schema_version": "7.1.0",
+   "self_reported_ethnicity": [
+    {
+     "label": "na",
+     "ontology_term_id": "na"
+    }
+   ],
+   "sex": [
+    {
+     "label": "female",
+     "ontology_term_id": "PATO:0000383"
+    },
+    {
+     "label": "male",
+     "ontology_term_id": "PATO:0000384"
+    }
+   ],
+   "spatial": null,
+   "suspension_type": [
+    "nucleus"
+   ],
+   "tissue": [
+    {
+     "label": "epididymal fat pad",
+     "ontology_term_id": "UBERON:0010412",
+     "tissue_type": "tissue"
+    },
+    {
+     "label": "inguinal fat pad",
+     "ontology_term_id": "UBERON:0010410",
+     "tissue_type": "tissue"
+    },
+    {
+     "label": "periovarian fat pad",
+     "ontology_term_id": "UBERON:0018131",
+     "tissue_type": "tissue"
+    }
+   ],
+   "title": "A Single-Cell Atlas of Mouse White Adipose Tissue - Mouse immune cells",
+   "tombstone": false,
+   "visibility": "PUBLIC",
+   "x_approximate_distribution": null
+  }
+ ]
+}

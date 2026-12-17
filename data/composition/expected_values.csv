@@ -1,0 +1,16 @@
+claim,value,source_file,key
+"oligodendrocyte sigma1B share, human",0.8418 (n=13 donors),master_shares.csv,"species=human, cell_type=oligodendrocyte, column share_AP1S2"
+"oligodendrocyte sigma1B share, macaque",0.8678 (n=3 donors),master_shares.csv,"species=macaque, cell_type=oligodendrocyte, column share_AP1S2"
+"oligodendrocyte sigma1B share, mouse",0.3369 (n=14 donors),master_shares.csv,"species=mouse, cell_type=oligodendrocyte, column share_AP1S2"
+"oligodendrocyte sigma1B share, rat",0.2681 (n=36 donors),master_shares.csv,"species=rat, cell_type=oligodendrocyte, column share_AP1S2"
+"oligodendrocyte sigma1B share, zebrafish",0.8056 (n=4 donors),master_shares.csv,"species=zebrafish, cell_type=oligodendrocyte, column share_AP1S2"
+"human minus mouse gap, vip gabaergic interneuron",-0.0150 (5/2 donors),phenotype_composition_map.csv,"cell_type=vip gabaergic interneuron, column gap_human_minus_mouse"
+"human minus mouse gap, pvalb gabaergic interneuron",+0.2966 (5/2 donors),phenotype_composition_map.csv,"cell_type=pvalb gabaergic interneuron, column gap_human_minus_mouse"
+"human minus mouse gap, astrocyte",+0.3644 (10/14 donors),phenotype_composition_map.csv,"cell_type=astrocyte, column gap_human_minus_mouse"
+"human minus mouse gap, oligodendrocyte",+0.5049 (13/14 donors),phenotype_composition_map.csv,"cell_type=oligodendrocyte, column gap_human_minus_mouse"
+human preadipocyte share,0.8077 (n=19 donors),adipose_sigma.csv,"species=human, state=preadipocyte, column share_AP1S2"
+human adipocyte share,0.7143 (n=13 donors),adipose_sigma.csv,"species=human, state=adipocyte, column share_AP1S2"
+mouse preadipocyte share,0.4707 (n=14 donors),adipose_sigma.csv,"species=mouse, state=preadipocyte, column share_AP1S2"
+mouse adipocyte share,0.0115 (n=14 donors),adipose_sigma.csv,"species=mouse, state=adipocyte, column share_AP1S2"
+rows in the OPC to oligodendrocyte table,18,stoich_opc_to_oligo.csv,row count
+TDEP gene universe,see file; AP1S2 membership is the claim,tdep_ap1_membership.csv,all rows

@@ -1,0 +1,11 @@
+peptide,len,M,C,NG_DG_NS_motif,Nterm_Q,IL_nprot[human reviewed],IL_nprot[mouse reviewed],IL_nprot[rat reference proteome],IL_unique_all3
+LQDLIEEIR,9,False,False,False,False,1,1,1,True
+VLAVNILGR,9,False,False,False,False,1,1,1,True
+LVQSDHSAVQR,11,False,False,False,False,1,1,1,True
+ALELSLALVNSSNVR,15,False,False,True,False,1,1,1,True
+ADCASGILLAAER,13,False,True,False,False,1,1,1,True
+VLQSHMSLPATR,12,True,False,False,False,1,1,1,True
+VGYLGAMLLLDER,13,True,False,False,False,1,1,1,True
+NHEESSETMNDLLAQVATNTDTSR,24,True,False,False,False,1,1,1,True
+AMMQELQAFLESCPPDLR,18,True,True,False,False,1,1,1,True
+LLYVHMLGYPAHFGQMECLK,20,True,True,False,False,1,1,1,True

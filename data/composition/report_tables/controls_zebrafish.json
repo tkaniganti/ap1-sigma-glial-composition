@@ -1,0 +1,48 @@
+{
+ "C1_planted_0.75": {
+  "expected": [
+   0.75,
+   0.75
+  ],
+  "got": [
+   0.75,
+   0.75
+  ],
+  "pass": true
+ },
+ "C2_zero_case": {
+  "expected": [
+   0.0
+  ],
+  "got": [
+   0.0
+  ],
+  "pass": true
+ },
+ "C3_unit_case": {
+  "expected": [
+   1.0
+  ],
+  "got": [
+   1.0
+  ],
+  "pass": true
+ },
+ "C4_floor": {
+  "tot19_is_nan": true,
+  "tot20_value": 0.5,
+  "pass": true
+ },
+ "C5_gene_completeness_zebrafish": {
+  "match_counts": {
+   "ap1s1": 1,
+   "ap1s2": 1
+  },
+  "pass": true
+ },
+ "C6_roundtrip_zebrafish": {
+  "n_cells_checked": 400,
+  "max_abs_diff": 0.0,
+  "pass": true
+ }
+}

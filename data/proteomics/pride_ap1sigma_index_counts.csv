@@ -1,0 +1,17 @@
+protein,uniprot_accession,n_projects_in_index,role
+AP1S1_human,P61966,6472,target
+AP1S2_human,P56377,5148,target
+AP1S3_human,Q96PC3,2415,target
+Ap1s1_mouse,P61967,2885,target
+Ap1s2_mouse,Q9DB50,1745,target
+Ap1s3_mouse,Q7TN05,881,target
+ACTB_h,P60709,12159,coverage_control
+Actb_m,P60710,4626,coverage_control
+GFAP_h,P14136,7041,coverage_control
+Gfap_m,P03995,3324,coverage_control
+PLP1_h,P60201,1390,coverage_control
+Plp1_m,P60202,1255,coverage_control
+PIK3C3_h,Q8NEB9,5735,coverage_control
+Pik3c3_m,Q6PF93,2473,coverage_control
+FTH1_h,P02794,7940,coverage_control
+Fth1_m,P09528,3598,coverage_control

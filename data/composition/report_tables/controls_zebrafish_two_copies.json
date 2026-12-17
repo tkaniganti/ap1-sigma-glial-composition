@@ -1,0 +1,52 @@
+{
+ "C1_planted_0.75": {
+  "expected": [
+   0.75,
+   0.75
+  ],
+  "got": [
+   0.75,
+   0.75
+  ],
+  "pass": true
+ },
+ "C2_zero_case": {
+  "expected": [
+   0.0
+  ],
+  "got": [
+   0.0
+  ],
+  "pass": true
+ },
+ "C3_unit_case": {
+  "expected": [
+   1.0
+  ],
+  "got": [
+   1.0
+  ],
+  "pass": true
+ },
+ "C4_floor": {
+  "tot19_is_nan": true,
+  "tot20_value": 0.5,
+  "pass": true
+ },
+ "C5b_ohnolog_set_declared": {
+  "ap1s1_ids": [
+   "ENSDARG00000056803"
+  ],
+  "ap1s2_ids": [
+   "ENSDARG00000058504",
+   "ENSDARG00000098990"
+  ],
+  "note": "Set declared from the Ensembl ids of the two ap1s2 ohnologs, not from a symbol search, because a symbol search cannot reveal a copy whose symbol differs.",
+  "pass": true
+ },
+ "C6_roundtrip_zebrafish_2copy": {
+  "n_cells_checked": 400,
+  "max_abs_diff": 0.0,
+  "pass": true
+ }
+}

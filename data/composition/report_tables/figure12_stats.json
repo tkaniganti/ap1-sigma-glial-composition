@@ -1,0 +1,81 @@
+{
+ "controls": {
+  "C1_planted_delta": {
+   "got": [
+    2.0,
+    0.0,
+    -3.0
+   ],
+   "expected": [
+    2.0,
+    0.0,
+    -3.0
+   ],
+   "pass": true
+  },
+  "C2_matches_adipose_table": {
+   "human_adipocyte": {
+    "got": 0.7143,
+    "expected": 0.7143,
+    "match": true
+   },
+   "mouse_adipocyte": {
+    "got": 0.0115,
+    "expected": 0.0115,
+    "match": true
+   },
+   "human_preadipocyte": {
+    "got": 0.8077,
+    "expected": 0.8077,
+    "match": true
+   },
+   "mouse_preadipocyte": {
+    "got": 0.4707,
+    "expected": 0.4707,
+    "match": true
+   },
+   "pass": true
+  },
+  "C3_pairing": {
+   "adipose_pairs": {
+    "human": 12,
+    "mouse": 14
+   },
+   "brain_pairs": {
+    "human": 12,
+    "mouse": 14
+   },
+   "pass": true
+  }
+ },
+ "stats": {
+  "adipose_human": {
+   "n_pairs": 12,
+   "median_start": 0.8410089910089911,
+   "median_end": 0.734920634920635,
+   "median_delta": -0.12466923121757878,
+   "n_down": 10
+  },
+  "adipose_mouse": {
+   "n_pairs": 14,
+   "median_start": 0.47067715975279,
+   "median_end": 0.011545007564296501,
+   "median_delta": -0.46538215218849355,
+   "n_down": 14
+  },
+  "brain_human": {
+   "n_pairs": 12,
+   "median_start": 0.6356767097082736,
+   "median_end": 0.8445858611874237,
+   "median_delta": 0.20128618737396775,
+   "n_down": 0
+  },
+  "brain_mouse": {
+   "n_pairs": 14,
+   "median_start": 0.4753242644732679,
+   "median_end": 0.33694530443756443,
+   "median_delta": -0.1336843007662447,
+   "n_down": 14
+  }
+ }
+}

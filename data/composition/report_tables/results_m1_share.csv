@@ -1,0 +1,453 @@
+donor_id,cell_type,n_cells,AP1S1,AP1S2,sex,share_AP1S2,dataset
+nsm_u01_animal_id:B01,GABAergic neuron,676,21.0,178.0,female,0.8944723618090452,macaque_M1
+nsm_u01_animal_id:B01,astrocyte,454,5.0,61.0,female,0.9242424242424242,macaque_M1
+nsm_u01_animal_id:B01,brain vascular cell,384,8.0,11.0,female,,macaque_M1
+nsm_u01_animal_id:B01,glutamatergic neuron,1614,229.0,275.0,female,0.5456349206349206,macaque_M1
+nsm_u01_animal_id:B01,microglial cell,133,1.0,9.0,female,,macaque_M1
+nsm_u01_animal_id:B01,oligodendrocyte,1894,19.0,141.0,female,0.88125,macaque_M1
+nsm_u01_animal_id:B01,oligodendrocyte precursor cell,112,3.0,3.0,female,,macaque_M1
+nsm_u01_animal_id:B02,GABAergic neuron,794,57.0,257.0,male,0.8184713375796179,macaque_M1
+nsm_u01_animal_id:B02,astrocyte,637,14.0,84.0,male,0.8571428571428571,macaque_M1
+nsm_u01_animal_id:B02,brain vascular cell,609,13.0,18.0,male,0.5806451612903226,macaque_M1
+nsm_u01_animal_id:B02,glutamatergic neuron,1843,559.0,359.0,male,0.39106753812636164,macaque_M1
+nsm_u01_animal_id:B02,microglial cell,211,0.0,12.0,male,,macaque_M1
+nsm_u01_animal_id:B02,oligodendrocyte,991,24.0,62.0,male,0.7209302325581395,macaque_M1
+nsm_u01_animal_id:B02,oligodendrocyte precursor cell,165,4.0,3.0,male,,macaque_M1
+nsm_u01_animal_id:B03,GABAergic neuron,1230,66.0,299.0,female,0.8191780821917808,macaque_M1
+nsm_u01_animal_id:B03,astrocyte,969,26.0,134.0,female,0.8375,macaque_M1
+nsm_u01_animal_id:B03,brain vascular cell,836,26.0,38.0,female,0.59375,macaque_M1
+nsm_u01_animal_id:B03,glutamatergic neuron,2677,638.0,579.0,female,0.47576006573541496,macaque_M1
+nsm_u01_animal_id:B03,microglial cell,185,1.0,8.0,female,,macaque_M1
+nsm_u01_animal_id:B03,oligodendrocyte,1542,29.0,210.0,female,0.8786610878661087,macaque_M1
+nsm_u01_animal_id:B03,oligodendrocyte precursor cell,186,2.0,2.0,female,,macaque_M1
+nsm_u01_animal_id:B04,GABAergic neuron,1128,41.0,305.0,female,0.8815028901734104,macaque_M1
+nsm_u01_animal_id:B04,astrocyte,706,14.0,171.0,female,0.9243243243243243,macaque_M1
+nsm_u01_animal_id:B04,brain vascular cell,568,3.0,18.0,female,0.8571428571428571,macaque_M1
+nsm_u01_animal_id:B04,glutamatergic neuron,2710,432.0,490.0,female,0.5314533622559653,macaque_M1
+nsm_u01_animal_id:B04,microglial cell,207,2.0,15.0,female,,macaque_M1
+nsm_u01_animal_id:B04,oligodendrocyte,1983,19.0,334.0,female,0.9461756373937678,macaque_M1
+nsm_u01_animal_id:B04,oligodendrocyte precursor cell,179,2.0,4.0,female,,macaque_M1
+nsm_u01_animal_id:B05,GABAergic neuron,1273,38.0,321.0,female,0.8941504178272981,macaque_M1
+nsm_u01_animal_id:B05,astrocyte,941,11.0,109.0,female,0.9083333333333333,macaque_M1
+nsm_u01_animal_id:B05,brain vascular cell,1351,26.0,83.0,female,0.7614678899082569,macaque_M1
+nsm_u01_animal_id:B05,glutamatergic neuron,2993,424.0,577.0,female,0.5764235764235764,macaque_M1
+nsm_u01_animal_id:B05,microglial cell,222,2.0,10.0,female,,macaque_M1
+nsm_u01_animal_id:B05,oligodendrocyte,1998,24.0,132.0,female,0.8461538461538461,macaque_M1
+nsm_u01_animal_id:B05,oligodendrocyte precursor cell,225,1.0,6.0,female,,macaque_M1
+nsm_u01_animal_id:B06,GABAergic neuron,620,29.0,135.0,male,0.823170731707317,macaque_M1
+nsm_u01_animal_id:B06,astrocyte,352,3.0,22.0,male,0.88,macaque_M1
+nsm_u01_animal_id:B06,brain vascular cell,185,2.0,6.0,male,,macaque_M1
+nsm_u01_animal_id:B06,glutamatergic neuron,1778,516.0,357.0,male,0.40893470790378006,macaque_M1
+nsm_u01_animal_id:B06,microglial cell,17,1.0,1.0,male,,macaque_M1
+nsm_u01_animal_id:B06,oligodendrocyte,1252,17.0,87.0,male,0.8365384615384616,macaque_M1
+nsm_u01_animal_id:B06,oligodendrocyte precursor cell,84,0.0,1.0,male,,macaque_M1
+nsm_u01_animal_id:B07,GABAergic neuron,965,29.0,215.0,female,0.8811475409836066,macaque_M1
+nsm_u01_animal_id:B07,astrocyte,708,13.0,112.0,female,0.896,macaque_M1
+nsm_u01_animal_id:B07,brain vascular cell,352,10.0,15.0,female,0.6,macaque_M1
+nsm_u01_animal_id:B07,glutamatergic neuron,2753,455.0,454.0,female,0.49944994499449946,macaque_M1
+nsm_u01_animal_id:B07,microglial cell,36,0.0,1.0,female,,macaque_M1
+nsm_u01_animal_id:B07,oligodendrocyte,1195,14.0,187.0,female,0.9303482587064676,macaque_M1
+nsm_u01_animal_id:B07,oligodendrocyte precursor cell,130,3.0,3.0,female,,macaque_M1
+nsm_u01_animal_id:B08,GABAergic neuron,975,74.0,256.0,female,0.7757575757575758,macaque_M1
+nsm_u01_animal_id:B08,astrocyte,837,18.0,41.0,female,0.6949152542372882,macaque_M1
+nsm_u01_animal_id:B08,brain vascular cell,468,13.0,17.0,female,0.5666666666666667,macaque_M1
+nsm_u01_animal_id:B08,glutamatergic neuron,2420,782.0,230.0,female,0.22727272727272727,macaque_M1
+nsm_u01_animal_id:B08,microglial cell,172,7.0,9.0,female,,macaque_M1
+nsm_u01_animal_id:B08,oligodendrocyte,460,9.0,33.0,female,0.7857142857142857,macaque_M1
+nsm_u01_animal_id:B08,oligodendrocyte precursor cell,282,8.0,5.0,female,,macaque_M1
+nsm_u01_animal_id:B09,GABAergic neuron,1057,62.0,287.0,female,0.8223495702005731,macaque_M1
+nsm_u01_animal_id:B09,astrocyte,957,25.0,69.0,female,0.7340425531914894,macaque_M1
+nsm_u01_animal_id:B09,brain vascular cell,653,9.0,22.0,female,0.7096774193548387,macaque_M1
+nsm_u01_animal_id:B09,glutamatergic neuron,2769,896.0,618.0,female,0.4081902245706737,macaque_M1
+nsm_u01_animal_id:B09,microglial cell,162,3.0,6.0,female,,macaque_M1
+nsm_u01_animal_id:B09,oligodendrocyte,2636,53.0,199.0,female,0.7896825396825397,macaque_M1
+nsm_u01_animal_id:B09,oligodendrocyte precursor cell,239,4.0,8.0,female,,macaque_M1
+nsm_u01_animal_id:B10,GABAergic neuron,976,51.0,291.0,female,0.8508771929824561,macaque_M1
+nsm_u01_animal_id:B10,astrocyte,806,15.0,81.0,female,0.84375,macaque_M1
+nsm_u01_animal_id:B10,brain vascular cell,534,11.0,18.0,female,0.6206896551724138,macaque_M1
+nsm_u01_animal_id:B10,glutamatergic neuron,2217,580.0,555.0,female,0.4889867841409692,macaque_M1
+nsm_u01_animal_id:B10,microglial cell,208,3.0,16.0,female,,macaque_M1
+nsm_u01_animal_id:B10,oligodendrocyte,2620,40.0,170.0,female,0.8095238095238095,macaque_M1
+nsm_u01_animal_id:B10,oligodendrocyte precursor cell,196,3.0,2.0,female,,macaque_M1
+nsm_u01_animal_id:B11,GABAergic neuron,1132,48.0,228.0,female,0.8260869565217391,macaque_M1
+nsm_u01_animal_id:B11,astrocyte,800,20.0,75.0,female,0.7894736842105263,macaque_M1
+nsm_u01_animal_id:B11,brain vascular cell,558,10.0,22.0,female,0.6875,macaque_M1
+nsm_u01_animal_id:B11,glutamatergic neuron,2772,512.0,511.0,female,0.4995112414467253,macaque_M1
+nsm_u01_animal_id:B11,microglial cell,243,3.0,14.0,female,,macaque_M1
+nsm_u01_animal_id:B11,oligodendrocyte,2199,24.0,147.0,female,0.8596491228070176,macaque_M1
+nsm_u01_animal_id:B11,oligodendrocyte precursor cell,232,2.0,7.0,female,,macaque_M1
+nsm_u01_animal_id:B12,GABAergic neuron,855,62.0,312.0,male,0.8342245989304813,macaque_M1
+nsm_u01_animal_id:B12,astrocyte,590,10.0,84.0,male,0.8936170212765957,macaque_M1
+nsm_u01_animal_id:B12,brain vascular cell,534,15.0,25.0,male,0.625,macaque_M1
+nsm_u01_animal_id:B12,glutamatergic neuron,2021,778.0,571.0,male,0.42327650111193477,macaque_M1
+nsm_u01_animal_id:B12,microglial cell,188,6.0,13.0,male,,macaque_M1
+nsm_u01_animal_id:B12,oligodendrocyte,1553,33.0,188.0,male,0.8506787330316742,macaque_M1
+nsm_u01_animal_id:B12,oligodendrocyte precursor cell,186,6.0,2.0,male,,macaque_M1
+nsm_u01_animal_id:B13,GABAergic neuron,1230,64.0,297.0,male,0.8227146814404432,macaque_M1
+nsm_u01_animal_id:B13,astrocyte,831,22.0,62.0,male,0.7380952380952381,macaque_M1
+nsm_u01_animal_id:B13,brain vascular cell,660,14.0,23.0,male,0.6216216216216216,macaque_M1
+nsm_u01_animal_id:B13,glutamatergic neuron,3511,1178.0,797.0,male,0.40354430379746836,macaque_M1
+nsm_u01_animal_id:B13,microglial cell,185,4.0,8.0,male,,macaque_M1
+nsm_u01_animal_id:B13,oligodendrocyte,1475,19.0,75.0,male,0.7978723404255319,macaque_M1
+nsm_u01_animal_id:B13,oligodendrocyte precursor cell,173,3.0,5.0,male,,macaque_M1
+nsm_u01_animal_id:B14,GABAergic neuron,623,24.0,132.0,male,0.8461538461538461,macaque_M1
+nsm_u01_animal_id:B14,astrocyte,449,10.0,48.0,male,0.8275862068965517,macaque_M1
+nsm_u01_animal_id:B14,brain vascular cell,308,5.0,11.0,male,,macaque_M1
+nsm_u01_animal_id:B14,glutamatergic neuron,1413,302.0,231.0,male,0.4333958724202627,macaque_M1
+nsm_u01_animal_id:B14,microglial cell,92,0.0,6.0,male,,macaque_M1
+nsm_u01_animal_id:B14,oligodendrocyte,1164,10.0,60.0,male,0.8571428571428571,macaque_M1
+nsm_u01_animal_id:B14,oligodendrocyte precursor cell,125,1.0,3.0,male,,macaque_M1
+nsm_u01_animal_id:B15,GABAergic neuron,880,61.0,266.0,male,0.8134556574923547,macaque_M1
+nsm_u01_animal_id:B15,astrocyte,639,19.0,58.0,male,0.7532467532467533,macaque_M1
+nsm_u01_animal_id:B15,brain vascular cell,588,18.0,26.0,male,0.5909090909090909,macaque_M1
+nsm_u01_animal_id:B15,glutamatergic neuron,2169,756.0,389.0,male,0.33973799126637555,macaque_M1
+nsm_u01_animal_id:B15,microglial cell,114,3.0,9.0,male,,macaque_M1
+nsm_u01_animal_id:B15,oligodendrocyte,1061,25.0,68.0,male,0.7311827956989247,macaque_M1
+nsm_u01_animal_id:B15,oligodendrocyte precursor cell,168,4.0,4.0,male,,macaque_M1
+nsm_u01_animal_id:B16,GABAergic neuron,704,21.0,175.0,female,0.8928571428571429,macaque_M1
+nsm_u01_animal_id:B16,astrocyte,384,9.0,30.0,female,0.7692307692307693,macaque_M1
+nsm_u01_animal_id:B16,brain vascular cell,519,8.0,22.0,female,0.7333333333333333,macaque_M1
+nsm_u01_animal_id:B16,glutamatergic neuron,1702,305.0,411.0,female,0.5740223463687151,macaque_M1
+nsm_u01_animal_id:B16,microglial cell,155,1.0,14.0,female,,macaque_M1
+nsm_u01_animal_id:B16,oligodendrocyte,1694,25.0,125.0,female,0.8333333333333334,macaque_M1
+nsm_u01_animal_id:B16,oligodendrocyte precursor cell,125,1.0,2.0,female,,macaque_M1
+nsm_u01_animal_id:B17,GABAergic neuron,533,22.0,107.0,female,0.8294573643410853,macaque_M1
+nsm_u01_animal_id:B17,astrocyte,415,8.0,41.0,female,0.8367346938775511,macaque_M1
+nsm_u01_animal_id:B17,brain vascular cell,322,5.0,14.0,female,,macaque_M1
+nsm_u01_animal_id:B17,glutamatergic neuron,1302,325.0,289.0,female,0.47068403908794787,macaque_M1
+nsm_u01_animal_id:B17,microglial cell,109,0.0,5.0,female,,macaque_M1
+nsm_u01_animal_id:B17,oligodendrocyte,1379,13.0,124.0,female,0.9051094890510949,macaque_M1
+nsm_u01_animal_id:B17,oligodendrocyte precursor cell,97,1.0,1.0,female,,macaque_M1
+nsm_u01_animal_id:B18,GABAergic neuron,474,25.0,124.0,male,0.8322147651006712,macaque_M1
+nsm_u01_animal_id:B18,astrocyte,385,13.0,62.0,male,0.8266666666666667,macaque_M1
+nsm_u01_animal_id:B18,brain vascular cell,360,4.0,27.0,male,0.8709677419354839,macaque_M1
+nsm_u01_animal_id:B18,glutamatergic neuron,1262,455.0,304.0,male,0.4005270092226614,macaque_M1
+nsm_u01_animal_id:B18,microglial cell,122,1.0,6.0,male,,macaque_M1
+nsm_u01_animal_id:B18,oligodendrocyte,898,24.0,116.0,male,0.8285714285714286,macaque_M1
+nsm_u01_animal_id:B18,oligodendrocyte precursor cell,102,2.0,2.0,male,,macaque_M1
+nsm_u01_animal_id:B19,GABAergic neuron,539,22.0,117.0,male,0.841726618705036,macaque_M1
+nsm_u01_animal_id:B19,astrocyte,428,11.0,43.0,male,0.7962962962962963,macaque_M1
+nsm_u01_animal_id:B19,brain vascular cell,373,7.0,8.0,male,,macaque_M1
+nsm_u01_animal_id:B19,glutamatergic neuron,1330,307.0,202.0,male,0.3968565815324165,macaque_M1
+nsm_u01_animal_id:B19,microglial cell,90,3.0,6.0,male,,macaque_M1
+nsm_u01_animal_id:B19,oligodendrocyte,1096,9.0,102.0,male,0.918918918918919,macaque_M1
+nsm_u01_animal_id:B19,oligodendrocyte precursor cell,111,1.0,4.0,male,,macaque_M1
+nsm_u01_animal_id:B20,GABAergic neuron,881,31.0,190.0,female,0.8597285067873304,macaque_M1
+nsm_u01_animal_id:B20,astrocyte,724,14.0,161.0,female,0.92,macaque_M1
+nsm_u01_animal_id:B20,brain vascular cell,702,9.0,24.0,female,0.7272727272727273,macaque_M1
+nsm_u01_animal_id:B20,glutamatergic neuron,2194,306.0,519.0,female,0.6290909090909091,macaque_M1
+nsm_u01_animal_id:B20,microglial cell,193,4.0,5.0,female,,macaque_M1
+nsm_u01_animal_id:B20,oligodendrocyte,2280,19.0,302.0,female,0.940809968847352,macaque_M1
+nsm_u01_animal_id:B20,oligodendrocyte precursor cell,170,2.0,1.0,female,,macaque_M1
+nsm_u01_animal_id:B21,GABAergic neuron,1174,43.0,314.0,male,0.8795518207282913,macaque_M1
+nsm_u01_animal_id:B21,astrocyte,838,9.0,112.0,male,0.9256198347107438,macaque_M1
+nsm_u01_animal_id:B21,brain vascular cell,904,19.0,42.0,male,0.6885245901639344,macaque_M1
+nsm_u01_animal_id:B21,glutamatergic neuron,2930,580.0,616.0,male,0.5150501672240803,macaque_M1
+nsm_u01_animal_id:B21,microglial cell,218,2.0,14.0,male,,macaque_M1
+nsm_u01_animal_id:B21,oligodendrocyte,2533,29.0,179.0,male,0.8605769230769231,macaque_M1
+nsm_u01_animal_id:B21,oligodendrocyte precursor cell,220,3.0,7.0,male,,macaque_M1
+nsm_u01_animal_id:B22,GABAergic neuron,617,20.0,131.0,male,0.8675496688741722,macaque_M1
+nsm_u01_animal_id:B22,astrocyte,491,11.0,53.0,male,0.828125,macaque_M1
+nsm_u01_animal_id:B22,brain vascular cell,394,10.0,16.0,male,0.6153846153846154,macaque_M1
+nsm_u01_animal_id:B22,glutamatergic neuron,1615,324.0,269.0,male,0.4536256323777403,macaque_M1
+nsm_u01_animal_id:B22,microglial cell,121,1.0,9.0,male,,macaque_M1
+nsm_u01_animal_id:B22,oligodendrocyte,1028,11.0,60.0,male,0.8450704225352113,macaque_M1
+nsm_u01_animal_id:B22,oligodendrocyte precursor cell,109,2.0,2.0,male,,macaque_M1
+nsm_u01_animal_id:B23,GABAergic neuron,355,11.0,59.0,male,0.8428571428571429,macaque_M1
+nsm_u01_animal_id:B23,astrocyte,282,1.0,26.0,male,0.9629629629629629,macaque_M1
+nsm_u01_animal_id:B23,brain vascular cell,241,4.0,12.0,male,,macaque_M1
+nsm_u01_animal_id:B23,glutamatergic neuron,705,74.0,81.0,male,0.5225806451612903,macaque_M1
+nsm_u01_animal_id:B23,microglial cell,57,0.0,3.0,male,,macaque_M1
+nsm_u01_animal_id:B23,oligodendrocyte,289,7.0,22.0,male,0.7586206896551724,macaque_M1
+nsm_u01_animal_id:B23,oligodendrocyte precursor cell,62,1.0,3.0,male,,macaque_M1
+nsm_u01_animal_id:B24,GABAergic neuron,1135,67.0,366.0,male,0.8452655889145496,macaque_M1
+nsm_u01_animal_id:B24,astrocyte,1003,36.0,162.0,male,0.8181818181818182,macaque_M1
+nsm_u01_animal_id:B24,brain vascular cell,1220,43.0,90.0,male,0.6766917293233082,macaque_M1
+nsm_u01_animal_id:B24,glutamatergic neuron,2681,1211.0,863.0,male,0.41610414657666345,macaque_M1
+nsm_u01_animal_id:B24,microglial cell,292,5.0,26.0,male,0.8387096774193549,macaque_M1
+nsm_u01_animal_id:B24,oligodendrocyte,2132,51.0,199.0,male,0.796,macaque_M1
+nsm_u01_animal_id:B24,oligodendrocyte precursor cell,198,4.0,8.0,male,,macaque_M1
+nsm_u01_animal_id:B25,GABAergic neuron,923,48.0,257.0,male,0.8426229508196721,macaque_M1
+nsm_u01_animal_id:B25,astrocyte,789,15.0,102.0,male,0.8717948717948718,macaque_M1
+nsm_u01_animal_id:B25,brain vascular cell,706,9.0,26.0,male,0.7428571428571429,macaque_M1
+nsm_u01_animal_id:B25,glutamatergic neuron,2254,468.0,491.0,male,0.5119916579770595,macaque_M1
+nsm_u01_animal_id:B25,microglial cell,200,3.0,12.0,male,,macaque_M1
+nsm_u01_animal_id:B25,oligodendrocyte,2182,26.0,206.0,male,0.8879310344827587,macaque_M1
+nsm_u01_animal_id:B25,oligodendrocyte precursor cell,208,5.0,4.0,male,,macaque_M1
+nsm_u01_animal_id:B26,GABAergic neuron,537,32.0,134.0,male,0.8072289156626506,macaque_M1
+nsm_u01_animal_id:B26,astrocyte,361,14.0,65.0,male,0.8227848101265823,macaque_M1
+nsm_u01_animal_id:B26,brain vascular cell,363,19.0,20.0,male,0.5128205128205128,macaque_M1
+nsm_u01_animal_id:B26,ependymal cell,1,0.0,0.0,male,,macaque_M1
+nsm_u01_animal_id:B26,glutamatergic neuron,1362,468.0,279.0,male,0.37349397590361444,macaque_M1
+nsm_u01_animal_id:B26,microglial cell,126,4.0,4.0,male,,macaque_M1
+nsm_u01_animal_id:B26,oligodendrocyte,1148,20.0,112.0,male,0.8484848484848485,macaque_M1
+nsm_u01_animal_id:B26,oligodendrocyte precursor cell,86,6.0,1.0,male,,macaque_M1
+nsm_u01_animal_id:B27,GABAergic neuron,642,42.0,162.0,male,0.7941176470588235,macaque_M1
+nsm_u01_animal_id:B27,astrocyte,656,33.0,29.0,male,0.46774193548387094,macaque_M1
+nsm_u01_animal_id:B27,brain vascular cell,408,21.0,22.0,male,0.5116279069767442,macaque_M1
+nsm_u01_animal_id:B27,glutamatergic neuron,1734,580.0,156.0,male,0.21195652173913043,macaque_M1
+nsm_u01_animal_id:B27,microglial cell,123,3.0,1.0,male,,macaque_M1
+nsm_u01_animal_id:B27,oligodendrocyte,247,6.0,12.0,male,,macaque_M1
+nsm_u01_animal_id:B27,oligodendrocyte precursor cell,183,1.0,2.0,male,,macaque_M1
+nsm_u01_animal_id:B28,GABAergic neuron,471,61.0,148.0,female,0.7081339712918661,macaque_M1
+nsm_u01_animal_id:B28,astrocyte,330,14.0,44.0,female,0.7586206896551724,macaque_M1
+nsm_u01_animal_id:B28,brain vascular cell,265,2.0,9.0,female,,macaque_M1
+nsm_u01_animal_id:B28,glutamatergic neuron,950,555.0,212.0,female,0.27640156453715775,macaque_M1
+nsm_u01_animal_id:B28,microglial cell,126,5.0,21.0,female,0.8076923076923077,macaque_M1
+nsm_u01_animal_id:B28,oligodendrocyte,621,11.0,45.0,female,0.8035714285714286,macaque_M1
+nsm_u01_animal_id:B28,oligodendrocyte precursor cell,114,1.0,1.0,female,,macaque_M1
+nsm_u01_animal_id:B29,GABAergic neuron,829,42.0,232.0,female,0.8467153284671532,macaque_M1
+nsm_u01_animal_id:B29,astrocyte,606,13.0,63.0,female,0.8289473684210527,macaque_M1
+nsm_u01_animal_id:B29,brain vascular cell,706,12.0,33.0,female,0.7333333333333333,macaque_M1
+nsm_u01_animal_id:B29,glutamatergic neuron,1972,507.0,470.0,female,0.481064483111566,macaque_M1
+nsm_u01_animal_id:B29,microglial cell,188,3.0,21.0,female,0.875,macaque_M1
+nsm_u01_animal_id:B29,oligodendrocyte,2160,17.0,208.0,female,0.9244444444444444,macaque_M1
+nsm_u01_animal_id:B29,oligodendrocyte precursor cell,179,4.0,7.0,female,,macaque_M1
+nsm_u01_animal_id:B30,GABAergic neuron,1125,70.0,427.0,female,0.8591549295774648,macaque_M1
+nsm_u01_animal_id:B30,astrocyte,999,28.0,131.0,female,0.8238993710691824,macaque_M1
+nsm_u01_animal_id:B30,brain vascular cell,809,20.0,33.0,female,0.6226415094339622,macaque_M1
+nsm_u01_animal_id:B30,glutamatergic neuron,3015,959.0,689.0,female,0.41808252427184467,macaque_M1
+nsm_u01_animal_id:B30,microglial cell,197,3.0,22.0,female,0.88,macaque_M1
+nsm_u01_animal_id:B30,oligodendrocyte,2119,42.0,184.0,female,0.8141592920353983,macaque_M1
+nsm_u01_animal_id:B30,oligodendrocyte precursor cell,217,1.0,4.0,female,,macaque_M1
+nsm_u01_animal_id:B31,GABAergic neuron,453,25.0,136.0,male,0.84472049689441,macaque_M1
+nsm_u01_animal_id:B31,astrocyte,368,5.0,53.0,male,0.9137931034482759,macaque_M1
+nsm_u01_animal_id:B31,brain vascular cell,234,2.0,10.0,male,,macaque_M1
+nsm_u01_animal_id:B31,glutamatergic neuron,1062,209.0,206.0,male,0.4963855421686747,macaque_M1
+nsm_u01_animal_id:B31,microglial cell,71,2.0,6.0,male,,macaque_M1
+nsm_u01_animal_id:B31,oligodendrocyte,842,15.0,72.0,male,0.8275862068965517,macaque_M1
+nsm_u01_animal_id:B31,oligodendrocyte precursor cell,79,1.0,2.0,male,,macaque_M1
+nsm_u01_animal_id:B32,GABAergic neuron,501,36.0,160.0,male,0.8163265306122449,macaque_M1
+nsm_u01_animal_id:B32,astrocyte,392,6.0,43.0,male,0.8775510204081632,macaque_M1
+nsm_u01_animal_id:B32,brain vascular cell,374,8.0,27.0,male,0.7714285714285715,macaque_M1
+nsm_u01_animal_id:B32,glutamatergic neuron,1125,350.0,276.0,male,0.44089456869009586,macaque_M1
+nsm_u01_animal_id:B32,microglial cell,102,1.0,7.0,male,,macaque_M1
+nsm_u01_animal_id:B32,oligodendrocyte,1045,20.0,129.0,male,0.8657718120805369,macaque_M1
+nsm_u01_animal_id:B32,oligodendrocyte precursor cell,100,3.0,5.0,male,,macaque_M1
+nsm_u01_animal_id:B33,GABAergic neuron,306,6.0,36.0,male,0.8571428571428571,macaque_M1
+nsm_u01_animal_id:B33,astrocyte,177,3.0,10.0,male,,macaque_M1
+nsm_u01_animal_id:B33,brain vascular cell,80,1.0,0.0,male,,macaque_M1
+nsm_u01_animal_id:B33,glutamatergic neuron,572,67.0,48.0,male,0.41739130434782606,macaque_M1
+nsm_u01_animal_id:B33,microglial cell,40,0.0,1.0,male,,macaque_M1
+nsm_u01_animal_id:B33,oligodendrocyte,404,2.0,29.0,male,0.9354838709677419,macaque_M1
+nsm_u01_animal_id:B33,oligodendrocyte precursor cell,53,0.0,0.0,male,,macaque_M1
+nsm_u01_animal_id:B34,GABAergic neuron,211,11.0,42.0,female,0.7924528301886793,macaque_M1
+nsm_u01_animal_id:B34,astrocyte,213,7.0,20.0,female,0.7407407407407407,macaque_M1
+nsm_u01_animal_id:B34,brain vascular cell,101,3.0,3.0,female,,macaque_M1
+nsm_u01_animal_id:B34,glutamatergic neuron,614,192.0,113.0,female,0.3704918032786885,macaque_M1
+nsm_u01_animal_id:B34,microglial cell,40,0.0,1.0,female,,macaque_M1
+nsm_u01_animal_id:B34,oligodendrocyte,456,6.0,31.0,female,0.8378378378378378,macaque_M1
+nsm_u01_animal_id:B34,oligodendrocyte precursor cell,44,1.0,0.0,female,,macaque_M1
+nsm_u01_animal_id:B35,GABAergic neuron,367,14.0,101.0,female,0.8782608695652174,macaque_M1
+nsm_u01_animal_id:B35,astrocyte,344,5.0,38.0,female,0.8837209302325582,macaque_M1
+nsm_u01_animal_id:B35,brain vascular cell,213,3.0,8.0,female,,macaque_M1
+nsm_u01_animal_id:B35,glutamatergic neuron,794,186.0,132.0,female,0.41509433962264153,macaque_M1
+nsm_u01_animal_id:B35,microglial cell,65,1.0,4.0,female,,macaque_M1
+nsm_u01_animal_id:B35,oligodendrocyte,533,11.0,43.0,female,0.7962962962962963,macaque_M1
+nsm_u01_animal_id:B35,oligodendrocyte precursor cell,96,1.0,1.0,female,,macaque_M1
+nsm_u01_animal_id:B36,GABAergic neuron,716,30.0,189.0,male,0.863013698630137,macaque_M1
+nsm_u01_animal_id:B36,astrocyte,523,14.0,63.0,male,0.8181818181818182,macaque_M1
+nsm_u01_animal_id:B36,brain vascular cell,484,12.0,29.0,male,0.7073170731707317,macaque_M1
+nsm_u01_animal_id:B36,glutamatergic neuron,1657,414.0,296.0,male,0.4169014084507042,macaque_M1
+nsm_u01_animal_id:B36,microglial cell,179,2.0,11.0,male,,macaque_M1
+nsm_u01_animal_id:B36,oligodendrocyte,1244,12.0,73.0,male,0.8588235294117647,macaque_M1
+nsm_u01_animal_id:B36,oligodendrocyte precursor cell,156,2.0,4.0,male,,macaque_M1
+nsm_u01_animal_id:B37,GABAergic neuron,1178,31.0,213.0,female,0.8729508196721312,macaque_M1
+nsm_u01_animal_id:B37,astrocyte,712,11.0,73.0,female,0.8690476190476191,macaque_M1
+nsm_u01_animal_id:B37,brain vascular cell,574,7.0,24.0,female,0.7741935483870968,macaque_M1
+nsm_u01_animal_id:B37,glutamatergic neuron,2988,400.0,401.0,female,0.5006242197253433,macaque_M1
+nsm_u01_animal_id:B37,microglial cell,126,2.0,5.0,female,,macaque_M1
+nsm_u01_animal_id:B37,oligodendrocyte,2147,14.0,180.0,female,0.9278350515463918,macaque_M1
+nsm_u01_animal_id:B37,oligodendrocyte precursor cell,199,1.0,5.0,female,,macaque_M1
+nsm_u01_animal_id:B39,GABAergic neuron,696,38.0,163.0,female,0.8109452736318408,macaque_M1
+nsm_u01_animal_id:B39,astrocyte,500,11.0,56.0,female,0.835820895522388,macaque_M1
+nsm_u01_animal_id:B39,brain vascular cell,558,17.0,23.0,female,0.575,macaque_M1
+nsm_u01_animal_id:B39,glutamatergic neuron,1680,336.0,360.0,female,0.5172413793103449,macaque_M1
+nsm_u01_animal_id:B39,microglial cell,153,1.0,8.0,female,,macaque_M1
+nsm_u01_animal_id:B39,oligodendrocyte,1208,19.0,87.0,female,0.8207547169811321,macaque_M1
+nsm_u01_animal_id:B39,oligodendrocyte precursor cell,138,1.0,6.0,female,,macaque_M1
+nsm_u01_animal_id:B40,GABAergic neuron,1329,45.0,390.0,female,0.896551724137931,macaque_M1
+nsm_u01_animal_id:B40,astrocyte,1081,6.0,261.0,female,0.9775280898876404,macaque_M1
+nsm_u01_animal_id:B40,brain vascular cell,1016,11.0,48.0,female,0.8135593220338984,macaque_M1
+nsm_u01_animal_id:B40,glutamatergic neuron,3225,466.0,708.0,female,0.6030664395229983,macaque_M1
+nsm_u01_animal_id:B40,microglial cell,363,1.0,27.0,female,0.9642857142857143,macaque_M1
+nsm_u01_animal_id:B40,oligodendrocyte,3237,25.0,692.0,female,0.9651324965132496,macaque_M1
+nsm_u01_animal_id:B40,oligodendrocyte precursor cell,341,5.0,8.0,female,,macaque_M1
+nsm_u01_animal_id:B41,GABAergic neuron,628,25.0,196.0,female,0.8868778280542986,macaque_M1
+nsm_u01_animal_id:B41,astrocyte,396,14.0,43.0,female,0.7543859649122807,macaque_M1
+nsm_u01_animal_id:B41,brain vascular cell,416,6.0,20.0,female,0.7692307692307693,macaque_M1
+nsm_u01_animal_id:B41,glutamatergic neuron,1343,405.0,342.0,female,0.4578313253012048,macaque_M1
+nsm_u01_animal_id:B41,microglial cell,151,6.0,12.0,female,,macaque_M1
+nsm_u01_animal_id:B41,oligodendrocyte,1489,20.0,163.0,female,0.8907103825136612,macaque_M1
+nsm_u01_animal_id:B41,oligodendrocyte precursor cell,115,1.0,0.0,female,,macaque_M1
+nsm_u01_animal_id:B42,GABAergic neuron,742,23.0,165.0,female,0.8776595744680851,macaque_M1
+nsm_u01_animal_id:B42,astrocyte,547,6.0,65.0,female,0.9154929577464789,macaque_M1
+nsm_u01_animal_id:B42,brain vascular cell,508,4.0,22.0,female,0.8461538461538461,macaque_M1
+nsm_u01_animal_id:B42,glutamatergic neuron,1863,364.0,409.0,female,0.5291073738680466,macaque_M1
+nsm_u01_animal_id:B42,microglial cell,186,1.0,8.0,female,,macaque_M1
+nsm_u01_animal_id:B42,oligodendrocyte,2036,28.0,204.0,female,0.8793103448275862,macaque_M1
+nsm_u01_animal_id:B42,oligodendrocyte precursor cell,131,3.0,3.0,female,,macaque_M1
+nsm_u01_animal_id:B43,GABAergic neuron,847,28.0,216.0,male,0.8852459016393442,macaque_M1
+nsm_u01_animal_id:B43,astrocyte,487,3.0,78.0,male,0.9629629629629629,macaque_M1
+nsm_u01_animal_id:B43,brain vascular cell,509,5.0,18.0,male,0.782608695652174,macaque_M1
+nsm_u01_animal_id:B43,glutamatergic neuron,2242,326.0,448.0,male,0.5788113695090439,macaque_M1
+nsm_u01_animal_id:B43,microglial cell,180,2.0,16.0,male,,macaque_M1
+nsm_u01_animal_id:B43,oligodendrocyte,2855,32.0,299.0,male,0.9033232628398792,macaque_M1
+nsm_u01_animal_id:B43,oligodendrocyte precursor cell,157,2.0,3.0,male,,macaque_M1
+nsm_u01_animal_id:B44,GABAergic neuron,596,42.0,145.0,male,0.7754010695187166,macaque_M1
+nsm_u01_animal_id:B44,astrocyte,353,6.0,47.0,male,0.8867924528301887,macaque_M1
+nsm_u01_animal_id:B44,brain vascular cell,376,13.0,20.0,male,0.6060606060606061,macaque_M1
+nsm_u01_animal_id:B44,glutamatergic neuron,1711,529.0,459.0,male,0.4645748987854251,macaque_M1
+nsm_u01_animal_id:B44,microglial cell,98,2.0,10.0,male,,macaque_M1
+nsm_u01_animal_id:B44,oligodendrocyte,1035,15.0,107.0,male,0.8770491803278688,macaque_M1
+nsm_u01_animal_id:B44,oligodendrocyte precursor cell,97,0.0,4.0,male,,macaque_M1
+nsm_u01_animal_id:B45,GABAergic neuron,698,51.0,313.0,female,0.8598901098901099,macaque_M1
+nsm_u01_animal_id:B45,astrocyte,629,20.0,96.0,female,0.8275862068965517,macaque_M1
+nsm_u01_animal_id:B45,brain vascular cell,678,17.0,36.0,female,0.6792452830188679,macaque_M1
+nsm_u01_animal_id:B45,glutamatergic neuron,1929,638.0,483.0,female,0.43086529884032115,macaque_M1
+nsm_u01_animal_id:B45,microglial cell,159,1.0,12.0,female,,macaque_M1
+nsm_u01_animal_id:B45,oligodendrocyte,1196,25.0,149.0,female,0.8563218390804598,macaque_M1
+nsm_u01_animal_id:B45,oligodendrocyte precursor cell,132,2.0,5.0,female,,macaque_M1
+nsm_u01_animal_id:B46,GABAergic neuron,780,48.0,208.0,male,0.8125,macaque_M1
+nsm_u01_animal_id:B46,astrocyte,573,15.0,70.0,male,0.8235294117647058,macaque_M1
+nsm_u01_animal_id:B46,brain vascular cell,494,14.0,21.0,male,0.6,macaque_M1
+nsm_u01_animal_id:B46,glutamatergic neuron,2110,602.0,568.0,male,0.48547008547008547,macaque_M1
+nsm_u01_animal_id:B46,microglial cell,130,4.0,9.0,male,,macaque_M1
+nsm_u01_animal_id:B46,oligodendrocyte,1485,32.0,183.0,male,0.8511627906976744,macaque_M1
+nsm_u01_animal_id:B46,oligodendrocyte precursor cell,118,2.0,3.0,male,,macaque_M1
+nsm_u01_animal_id:B47,GABAergic neuron,599,44.0,137.0,female,0.7569060773480663,macaque_M1
+nsm_u01_animal_id:B47,astrocyte,565,23.0,50.0,female,0.684931506849315,macaque_M1
+nsm_u01_animal_id:B47,brain vascular cell,372,9.0,14.0,female,0.6086956521739131,macaque_M1
+nsm_u01_animal_id:B47,glutamatergic neuron,1556,497.0,282.0,female,0.362002567394095,macaque_M1
+nsm_u01_animal_id:B47,microglial cell,93,1.0,5.0,female,,macaque_M1
+nsm_u01_animal_id:B47,oligodendrocyte,1036,26.0,57.0,female,0.6867469879518072,macaque_M1
+nsm_u01_animal_id:B47,oligodendrocyte precursor cell,113,0.0,6.0,female,,macaque_M1
+nsm_u01_animal_id:B48,GABAergic neuron,1032,68.0,184.0,female,0.7301587301587301,macaque_M1
+nsm_u01_animal_id:B48,astrocyte,810,27.0,71.0,female,0.7244897959183674,macaque_M1
+nsm_u01_animal_id:B48,brain vascular cell,510,17.0,22.0,female,0.5641025641025641,macaque_M1
+nsm_u01_animal_id:B48,glutamatergic neuron,2549,728.0,383.0,female,0.34473447344734476,macaque_M1
+nsm_u01_animal_id:B48,microglial cell,87,3.0,3.0,female,,macaque_M1
+nsm_u01_animal_id:B48,oligodendrocyte,983,34.0,66.0,female,0.66,macaque_M1
+nsm_u01_animal_id:B48,oligodendrocyte precursor cell,208,5.0,1.0,female,,macaque_M1
+nsm_u01_animal_id:B49,GABAergic neuron,533,33.0,100.0,male,0.7518796992481203,macaque_M1
+nsm_u01_animal_id:B49,astrocyte,378,9.0,33.0,male,0.7857142857142857,macaque_M1
+nsm_u01_animal_id:B49,brain vascular cell,259,11.0,5.0,male,,macaque_M1
+nsm_u01_animal_id:B49,glutamatergic neuron,1235,357.0,211.0,male,0.3714788732394366,macaque_M1
+nsm_u01_animal_id:B49,microglial cell,49,0.0,2.0,male,,macaque_M1
+nsm_u01_animal_id:B49,oligodendrocyte,957,19.0,46.0,male,0.7076923076923077,macaque_M1
+nsm_u01_animal_id:B49,oligodendrocyte precursor cell,84,1.0,1.0,male,,macaque_M1
+nsm_u01_animal_id:B50,GABAergic neuron,503,37.0,177.0,male,0.8271028037383178,macaque_M1
+nsm_u01_animal_id:B50,astrocyte,370,9.0,74.0,male,0.891566265060241,macaque_M1
+nsm_u01_animal_id:B50,brain vascular cell,349,14.0,23.0,male,0.6216216216216216,macaque_M1
+nsm_u01_animal_id:B50,ependymal cell,1,2.0,1.0,male,,macaque_M1
+nsm_u01_animal_id:B50,glutamatergic neuron,1245,343.0,330.0,male,0.4903417533432392,macaque_M1
+nsm_u01_animal_id:B50,microglial cell,103,1.0,5.0,male,,macaque_M1
+nsm_u01_animal_id:B50,oligodendrocyte,1219,32.0,99.0,male,0.7557251908396947,macaque_M1
+nsm_u01_animal_id:B50,oligodendrocyte precursor cell,87,0.0,2.0,male,,macaque_M1
+nsm_u01_animal_id:B51,GABAergic neuron,195,12.0,55.0,male,0.8208955223880597,macaque_M1
+nsm_u01_animal_id:B51,astrocyte,187,4.0,31.0,male,0.8857142857142857,macaque_M1
+nsm_u01_animal_id:B51,brain vascular cell,147,3.0,5.0,male,,macaque_M1
+nsm_u01_animal_id:B51,glutamatergic neuron,541,227.0,152.0,male,0.40105540897097625,macaque_M1
+nsm_u01_animal_id:B51,microglial cell,54,0.0,1.0,male,,macaque_M1
+nsm_u01_animal_id:B51,oligodendrocyte,617,11.0,46.0,male,0.8070175438596491,macaque_M1
+nsm_u01_animal_id:B51,oligodendrocyte precursor cell,65,1.0,2.0,male,,macaque_M1
+nsm_u01_animal_id:B52,GABAergic neuron,1268,38.0,355.0,female,0.9033078880407125,macaque_M1
+nsm_u01_animal_id:B52,astrocyte,895,11.0,153.0,female,0.9329268292682927,macaque_M1
+nsm_u01_animal_id:B52,brain vascular cell,743,14.0,34.0,female,0.7083333333333334,macaque_M1
+nsm_u01_animal_id:B52,glutamatergic neuron,2562,507.0,578.0,female,0.5327188940092166,macaque_M1
+nsm_u01_animal_id:B52,microglial cell,270,4.0,14.0,female,,macaque_M1
+nsm_u01_animal_id:B52,oligodendrocyte,2318,24.0,312.0,female,0.9285714285714286,macaque_M1
+nsm_u01_animal_id:B52,oligodendrocyte precursor cell,226,1.0,4.0,female,,macaque_M1
+nsm_u01_animal_id:B53,GABAergic neuron,772,50.0,280.0,female,0.8484848484848485,macaque_M1
+nsm_u01_animal_id:B53,astrocyte,592,23.0,57.0,female,0.7125,macaque_M1
+nsm_u01_animal_id:B53,brain vascular cell,630,12.0,34.0,female,0.7391304347826086,macaque_M1
+nsm_u01_animal_id:B53,glutamatergic neuron,1780,678.0,349.0,female,0.33982473222979553,macaque_M1
+nsm_u01_animal_id:B53,microglial cell,206,1.0,17.0,female,,macaque_M1
+nsm_u01_animal_id:B53,oligodendrocyte,1252,39.0,121.0,female,0.75625,macaque_M1
+nsm_u01_animal_id:B53,oligodendrocyte precursor cell,155,1.0,9.0,female,,macaque_M1
+nsm_u01_animal_id:B54,GABAergic neuron,858,32.0,243.0,male,0.8836363636363637,macaque_M1
+nsm_u01_animal_id:B54,astrocyte,760,27.0,103.0,male,0.7923076923076923,macaque_M1
+nsm_u01_animal_id:B54,brain vascular cell,647,21.0,26.0,male,0.5531914893617021,macaque_M1
+nsm_u01_animal_id:B54,glutamatergic neuron,2067,470.0,384.0,male,0.4496487119437939,macaque_M1
+nsm_u01_animal_id:B54,microglial cell,131,2.0,5.0,male,,macaque_M1
+nsm_u01_animal_id:B54,oligodendrocyte,863,33.0,87.0,male,0.725,macaque_M1
+nsm_u01_animal_id:B54,oligodendrocyte precursor cell,134,5.0,5.0,male,,macaque_M1
+nsm_u01_animal_id:B55,GABAergic neuron,726,50.0,287.0,female,0.8516320474777448,macaque_M1
+nsm_u01_animal_id:B55,astrocyte,770,32.0,111.0,female,0.7762237762237763,macaque_M1
+nsm_u01_animal_id:B55,brain vascular cell,715,35.0,35.0,female,0.5,macaque_M1
+nsm_u01_animal_id:B55,glutamatergic neuron,2081,699.0,486.0,female,0.41012658227848103,macaque_M1
+nsm_u01_animal_id:B55,microglial cell,185,8.0,14.0,female,0.6363636363636364,macaque_M1
+nsm_u01_animal_id:B55,oligodendrocyte,1015,34.0,92.0,female,0.7301587301587301,macaque_M1
+nsm_u01_animal_id:B55,oligodendrocyte precursor cell,152,4.0,5.0,female,,macaque_M1
+H18.30.001,L2/3-6 intratelencephalic projecting glutamatergic neuron,28102,19129.0,16260.0,female,0.4594648054480206,human_M1
+H18.30.001,L5 extratelencephalic projecting glutamatergic cortical neuron,686,546.0,1207.0,female,0.688533941814033,human_M1
+H18.30.001,L6b glutamatergic cortical neuron,1503,876.0,278.0,female,0.24090121317157712,human_M1
+H18.30.001,VIP GABAergic interneuron,2397,474.0,4531.0,female,0.9052947052947053,human_M1
+H18.30.001,astrocyte of the cerebral cortex,514,9.0,88.0,female,0.9072164948453608,human_M1
+H18.30.001,caudal ganglionic eminence derived interneuron,202,44.0,1168.0,female,0.9636963696369637,human_M1
+H18.30.001,cerebral cortex endothelial cell,22,3.0,9.0,female,,human_M1
+H18.30.001,corticothalamic-projecting glutamatergic cortical neuron,2309,992.0,518.0,female,0.343046357615894,human_M1
+H18.30.001,lamp5 GABAergic interneuron,2227,333.0,8094.0,female,0.9604841580633677,human_M1
+H18.30.001,microglial cell,39,2.0,4.0,female,,human_M1
+H18.30.001,near-projecting glutamatergic cortical neuron,1401,383.0,275.0,female,0.41793313069908816,human_M1
+H18.30.001,oligodendrocyte,2257,110.0,929.0,female,0.8941289701636189,human_M1
+H18.30.001,oligodendrocyte precursor cell,203,5.0,26.0,female,0.8387096774193549,human_M1
+H18.30.001,pvalb GABAergic interneuron,3871,839.0,2323.0,female,0.7346616065781151,human_M1
+H18.30.001,pvalb chandelier GABAergic interneuron,111,28.0,34.0,female,0.5483870967741935,human_M1
+H18.30.001,sncg GABAergic interneuron,326,55.0,640.0,female,0.920863309352518,human_M1
+H18.30.001,sst GABAergic interneuron,3655,591.0,600.0,female,0.5037783375314862,human_M1
+H18.30.001,vascular leptomeningeal cell,15,0.0,1.0,female,,human_M1
+H18.30.002,L2/3-6 intratelencephalic projecting glutamatergic neuron,24391,16868.0,16201.0,male,0.48991502615742843,human_M1
+H18.30.002,L5 extratelencephalic projecting glutamatergic cortical neuron,681,596.0,1369.0,male,0.6966921119592875,human_M1
+H18.30.002,L6b glutamatergic cortical neuron,738,372.0,101.0,male,0.2135306553911205,human_M1
+H18.30.002,VIP GABAergic interneuron,2237,551.0,4168.0,male,0.8832379741470651,human_M1
+H18.30.002,astrocyte of the cerebral cortex,221,2.0,27.0,male,0.9310344827586207,human_M1
+H18.30.002,caudal ganglionic eminence derived interneuron,296,45.0,1484.0,male,0.9705689993459777,human_M1
+H18.30.002,cerebral cortex endothelial cell,26,0.0,9.0,male,,human_M1
+H18.30.002,corticothalamic-projecting glutamatergic cortical neuron,1391,466.0,308.0,male,0.3979328165374677,human_M1
+H18.30.002,lamp5 GABAergic interneuron,1656,245.0,5887.0,male,0.9600456621004566,human_M1
+H18.30.002,microglial cell,28,1.0,2.0,male,,human_M1
+H18.30.002,near-projecting glutamatergic cortical neuron,782,266.0,158.0,male,0.37264150943396224,human_M1
+H18.30.002,oligodendrocyte,578,29.0,306.0,male,0.9134328358208955,human_M1
+H18.30.002,oligodendrocyte precursor cell,66,0.0,10.0,male,,human_M1
+H18.30.002,pvalb GABAergic interneuron,2835,742.0,1599.0,male,0.6830414352840667,human_M1
+H18.30.002,pvalb chandelier GABAergic interneuron,188,53.0,45.0,male,0.45918367346938777,human_M1
+H18.30.002,sncg GABAergic interneuron,442,60.0,658.0,male,0.9164345403899722,human_M1
+H18.30.002,sst GABAergic interneuron,2453,420.0,325.0,male,0.436241610738255,human_M1
+H18.30.002,vascular leptomeningeal cell,12,0.0,0.0,male,,human_M1
+H19.30.001,L2/3-6 intratelencephalic projecting glutamatergic neuron,6258,7775.0,4100.0,male,0.3452631578947368,human_M1
+H19.30.001,L5 extratelencephalic projecting glutamatergic cortical neuron,93,158.0,143.0,male,0.4750830564784053,human_M1
+H19.30.001,L6b glutamatergic cortical neuron,308,203.0,63.0,male,0.23684210526315788,human_M1
+H19.30.001,VIP GABAergic interneuron,1034,299.0,1663.0,male,0.8476044852191641,human_M1
+H19.30.001,astrocyte of the cerebral cortex,545,26.0,82.0,male,0.7592592592592593,human_M1
+H19.30.001,caudal ganglionic eminence derived interneuron,103,19.0,368.0,male,0.9509043927648578,human_M1
+H19.30.001,cerebral cortex endothelial cell,9,0.0,0.0,male,,human_M1
+H19.30.001,corticothalamic-projecting glutamatergic cortical neuron,342,232.0,65.0,male,0.21885521885521886,human_M1
+H19.30.001,lamp5 GABAergic interneuron,661,145.0,1846.0,male,0.9271722752385736,human_M1
+H19.30.001,microglial cell,203,11.0,13.0,male,0.5416666666666666,human_M1
+H19.30.001,near-projecting glutamatergic cortical neuron,221,97.0,46.0,male,0.32167832167832167,human_M1
+H19.30.001,oligodendrocyte,790,49.0,156.0,male,0.7609756097560976,human_M1
+H19.30.001,oligodendrocyte precursor cell,149,10.0,9.0,male,,human_M1
+H19.30.001,pvalb GABAergic interneuron,838,285.0,413.0,male,0.5916905444126075,human_M1
+H19.30.001,pvalb chandelier GABAergic interneuron,150,52.0,37.0,male,0.4157303370786517,human_M1
+H19.30.001,sncg GABAergic interneuron,218,47.0,268.0,male,0.8507936507936508,human_M1
+H19.30.001,sst GABAergic interneuron,1139,223.0,166.0,male,0.4267352185089974,human_M1
+H19.30.001,vascular leptomeningeal cell,7,5.0,2.0,male,,human_M1
+H19.30.002,L2/3-6 intratelencephalic projecting glutamatergic neuron,6433,7656.0,3387.0,male,0.3067101331160011,human_M1
+H19.30.002,L5 extratelencephalic projecting glutamatergic cortical neuron,103,169.0,160.0,male,0.48632218844984804,human_M1
+H19.30.002,L6b glutamatergic cortical neuron,155,147.0,20.0,male,0.11976047904191617,human_M1
+H19.30.002,VIP GABAergic interneuron,1088,381.0,2447.0,male,0.8652758132956153,human_M1
+H19.30.002,astrocyte of the cerebral cortex,278,6.0,35.0,male,0.8536585365853658,human_M1
+H19.30.002,caudal ganglionic eminence derived interneuron,139,47.0,725.0,male,0.939119170984456,human_M1
+H19.30.002,cerebral cortex endothelial cell,8,2.0,4.0,male,,human_M1
+H19.30.002,corticothalamic-projecting glutamatergic cortical neuron,357,149.0,32.0,male,0.17679558011049723,human_M1
+H19.30.002,lamp5 GABAergic interneuron,699,176.0,2494.0,male,0.9340823970037453,human_M1
+H19.30.002,microglial cell,165,7.0,4.0,male,,human_M1
+H19.30.002,near-projecting glutamatergic cortical neuron,168,79.0,30.0,male,0.27522935779816515,human_M1
+H19.30.002,oligodendrocyte,133,4.0,30.0,male,0.8823529411764706,human_M1
+H19.30.002,oligodendrocyte precursor cell,118,8.0,10.0,male,,human_M1
+H19.30.002,pvalb GABAergic interneuron,1128,401.0,500.0,male,0.5549389567147613,human_M1
+H19.30.002,pvalb chandelier GABAergic interneuron,199,66.0,43.0,male,0.3944954128440367,human_M1
+H19.30.002,sncg GABAergic interneuron,300,66.0,444.0,male,0.8705882352941177,human_M1
+H19.30.002,sst GABAergic interneuron,1196,210.0,132.0,male,0.38596491228070173,human_M1
+H19.30.002,vascular leptomeningeal cell,9,0.0,0.0,male,,human_M1

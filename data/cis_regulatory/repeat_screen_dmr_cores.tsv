@@ -1,0 +1,64 @@
+assembly	interval_name	role	coord_1b	track	status	relation	repeat_name	repeat_class	overlap_core_bp	overlap_flank_bp	error_msg
+hg38	hg38_dmr_chrX_20212_element1_core	dmr_core	chrX:15,873,557-15,873,922	simpleRepeat	CLEAN	none			0	0	
+hg38	hg38_dmr_chrX_20212_element1_core	dmr_core	chrX:15,873,557-15,873,922	rmsk	HIT	flank_only	AluJr	SINE/Alu	0	132	
+hg38	hg38_dmr_chrX_20229_ODC_445421_human_dmr	dmr_core	chrX:15,886,665-15,887,188	simpleRepeat	HIT	flank_only	TRF_period13_x2.8_TATATATTTATTA	Simple_repeat/TRF	0	36	
+hg38	hg38_dmr_chrX_20229_ODC_445421_human_dmr	dmr_core	chrX:15,886,665-15,887,188	rmsk	HIT	flank_only	(AT)n	Simple_repeat	0	63	
+hg38	hg38_dmr_chrX_20229_ODC_445421_human_dmr	dmr_core	chrX:15,886,665-15,887,188	rmsk	HIT	core_overlap	AluSx	SINE/Alu	155	312	
+hg38	hg38_dmr_chrX_20229_ODC_445421_human_dmr	dmr_core	chrX:15,886,665-15,887,188	rmsk	HIT	core_overlap	A-rich	Low_complexity	52	52	
+hg38	hg38_dmr_chrX_20425_element2_core	dmr_core	chrX:16,024,194-16,024,411	simpleRepeat	CLEAN	none			0	0	
+hg38	hg38_dmr_chrX_20425_element2_core	dmr_core	chrX:16,024,194-16,024,411	rmsk	HIT	flank_only	MLT1E1	LTR/ERVL-MaLR	0	1	
+hg38	hg38_dmr_chrX_20425_element2_core	dmr_core	chrX:16,024,194-16,024,411	rmsk	HIT	flank_only	L3	LINE/CR1	0	88	
+mm10	mm10_dmr202_element1_core	dmr_core	chrX:163,885,623-163,886,230	simpleRepeat	CLEAN	none			0	0	
+mm10	mm10_dmr202_element1_core	dmr_core	chrX:163,885,623-163,886,230	rmsk	HIT	core_overlap	B1_Mus2	SINE/Alu	97	134	
+mm10	mm10_dmr202_ODC_445421_core	dmr_core	chrX:163,880,787-163,881,206	simpleRepeat	HIT	flank_only	TRF_period8_x4.5_TTTGTTTT	Simple_repeat/TRF	0	34	
+mm10	mm10_dmr202_ODC_445421_core	dmr_core	chrX:163,880,787-163,881,206	simpleRepeat	HIT	flank_only	TRF_period15_x2.3_TTTGTTTTTTGTTTT	Simple_repeat/TRF	0	34	
+mm10	mm10_dmr202_ODC_445421_core	dmr_core	chrX:163,880,787-163,881,206	rmsk	HIT	flank_only	(T)n	Simple_repeat	0	33	
+mm10	mm10_dmr202_element2_core	dmr_core	chrX:163,663,631-163,663,881	simpleRepeat	HIT	flank_only	TRF_period2_x20.5_AC	Simple_repeat/TRF	0	32	
+mm10	mm10_dmr202_element2_core	dmr_core	chrX:163,663,631-163,663,881	rmsk	HIT	flank_only	(CA)n	Simple_repeat	0	32	
+hg38	pos_ctrl	control	chrX:16,023,956-16,024,956	simpleRepeat	CLEAN	none			0	0	
+hg38	pos_ctrl	control	chrX:16,023,956-16,024,956	rmsk	HIT	flank_only	MLT1E1	LTR/ERVL-MaLR	0	239	
+hg38	pos_ctrl	control	chrX:16,023,956-16,024,956	rmsk	HIT	core_overlap	L3	LINE/CR1	77	88	
+hg38	pos_ctrl	control	chrX:16,023,956-16,024,956	rmsk	HIT	core_overlap	MER20	DNA/hAT-Charlie	43	51	
+hg38	pos_ctrl	control	chrX:16,023,956-16,024,956	rmsk	HIT	flank_only	AluJr	SINE/Alu	0	239	
+mm10	mm_pos_ctrl	control	chrX:163,885,491-163,886,448	simpleRepeat	CLEAN	none			0	0	
+mm10	mm_pos_ctrl	control	chrX:163,885,491-163,886,448	rmsk	HIT	core_overlap	B1_Mus2	SINE/Alu	134	134	
+mm10	mm_pos_ctrl	control	chrX:163,885,491-163,886,448	rmsk	HIT	flank_only	MIRb	SINE/MIR	0	162	
+mm10	classA_Sox10_E1_An2025	control	chr15:79,192,912-79,193,720	simpleRepeat	HIT	core_overlap	TRF_period2_x24_GA	Simple_repeat/TRF	48	48	
+mm10	classA_Sox10_E1_An2025	control	chr15:79,192,912-79,193,720	rmsk	HIT	core_overlap	(GA)n	Simple_repeat	55	55	
+hg38	classA_Sox10_E1_An2025_lift	control	chr22:38,016,349-38,017,125	simpleRepeat	CLEAN	none			0	0	
+hg38	classA_Sox10_E1_An2025_lift	control	chr22:38,016,349-38,017,125	rmsk	HIT	core_overlap	GA-rich	Low_complexity	76	76	
+hg38	classB_HARE5	control	chr10:35,949,193-35,950,411	simpleRepeat	CLEAN	none			0	0	
+hg38	classB_HARE5	control	chr10:35,949,193-35,950,411	rmsk	HIT	core_overlap	(AC)n	Simple_repeat	36	36	
+hg38	classB_HARE5	control	chr10:35,949,193-35,950,411	rmsk	HIT	flank_only	(GGAG)n	Simple_repeat	0	29	
+mm10	classB_HARE5_mm10	control	chr18:8,871,184-8,872,412	simpleRepeat	HIT	core_overlap	TRF_period2_x15_TC	Simple_repeat/TRF	30	30	
+mm10	classB_HARE5_mm10	control	chr18:8,871,184-8,872,412	simpleRepeat	HIT	core_overlap	TRF_period2_x29.5_GT	Simple_repeat/TRF	59	59	
+mm10	classB_HARE5_mm10	control	chr18:8,871,184-8,872,412	rmsk	HIT	core_overlap	(TC)n	Simple_repeat	30	30	
+mm10	classB_HARE5_mm10	control	chr18:8,871,184-8,872,412	rmsk	HIT	core_overlap	(TG)n	Simple_repeat	63	63	
+hg38	classC_OPC_peak_33302c	control	chr18:49,999,023-49,999,522	simpleRepeat	CLEAN	none			0	0	
+hg38	classC_OPC_peak_33302c	control	chr18:49,999,023-49,999,522	rmsk	HIT	core_overlap	L1MB4	LINE/L1	13	263	
+hg38	classC_OPC_peak_33302c	control	chr18:49,999,023-49,999,522	rmsk	HIT	flank_only	L1ME4a	LINE/L1	0	99	
+hg38	classC_OPC_peak_33302c	control	chr18:49,999,023-49,999,522	rmsk	HIT	flank_only	MER5A	DNA/hAT-Charlie	0	68	
+hg38	classC_dual_OPC_peak_48333b	control	chr3:19,739,477-19,739,976	simpleRepeat	CLEAN	none			0	0	
+hg38	classC_dual_OPC_peak_48333b	control	chr3:19,739,477-19,739,976	rmsk	HIT	core_overlap	MLT1G	LTR/ERVL-MaLR	41	291	
+hg38	classC_dual_OPC_peak_48333b	control	chr3:19,739,477-19,739,976	rmsk	HIT	core_overlap	(AC)n	Simple_repeat	25	25	
+hg38	classD_desert_bg_excl	control	chrX:15,955,165-15,956,165	simpleRepeat	HIT	core_overlap	TRF_period11_x2.3_GAAGACAGAAA	Simple_repeat/TRF	25	25	
+hg38	classD_desert_bg_excl	control	chrX:15,955,165-15,956,165	rmsk	HIT	core_overlap	(AAGA)n	Simple_repeat	25	25	
+hg38	classD_desert_bg_excl	control	chrX:15,955,165-15,956,165	rmsk	HIT	core_overlap	MIR	SINE/MIR	201	201	
+hg38	classD_desert_bg_excl	control	chrX:15,955,165-15,956,165	rmsk	HIT	flank_only	MER58B	DNA/hAT-Charlie	0	68	
+mm10	classD_desert_bg_excl_mm10	control	chrX:163,772,001-163,773,001	simpleRepeat	HIT	core_overlap	TRF_period2_x23.5_CA	Simple_repeat/TRF	47	47	
+mm10	classD_desert_bg_excl_mm10	control	chrX:163,772,001-163,773,001	simpleRepeat	HIT	flank_only	TRF_period4_x15.8_AATA	Simple_repeat/TRF	0	63	
+mm10	classD_desert_bg_excl_mm10	control	chrX:163,772,001-163,773,001	rmsk	HIT	flank_only	MIR	SINE/MIR	0	39	
+mm10	classD_desert_bg_excl_mm10	control	chrX:163,772,001-163,773,001	rmsk	HIT	core_overlap	PB1D10	SINE/Alu	112	112	
+mm10	classD_desert_bg_excl_mm10	control	chrX:163,772,001-163,773,001	rmsk	HIT	core_overlap	RSINE1	SINE/B4	157	157	
+mm10	classD_desert_bg_excl_mm10	control	chrX:163,772,001-163,773,001	rmsk	HIT	core_overlap	(CA)n	Simple_repeat	47	47	
+mm10	classD_desert_bg_excl_mm10	control	chrX:163,772,001-163,773,001	rmsk	HIT	core_overlap	RSINE1	SINE/B4	155	155	
+mm10	classD_desert_bg_excl_mm10	control	chrX:163,772,001-163,773,001	rmsk	HIT	core_overlap	PB1D11	SINE/Alu	60	60	
+mm10	classD_desert_bg_excl_mm10	control	chrX:163,772,001-163,773,001	rmsk	HIT	core_overlap	MTC	LTR/ERVL-MaLR	28	91	
+mm10	classD_desert_bg_excl_mm10	control	chrX:163,772,001-163,773,001	rmsk	HIT	flank_only	B2_Mm1a	SINE/B2	0	55	
+mm10	classD_desert_bg_excl_mm10	control	chrX:163,772,001-163,773,001	rmsk	HIT	flank_only	(TAAA)n	Simple_repeat	0	63	
+mm10	classD_desert_bg_excl_mm10	control	chrX:163,772,001-163,773,001	rmsk	HIT	flank_only	MTC	LTR/ERVL-MaLR	0	58	
+mm10	classC_OPC_peak_33302c_lift	control	chr18:74,619,443-74,619,900	simpleRepeat	CLEAN	none			0	0	
+mm10	classC_OPC_peak_33302c_lift	control	chr18:74,619,443-74,619,900	rmsk	HIT	flank_only	MER5A	DNA/hAT-Charlie	0	69	
+mm10	classC_OPC_peak_33302c_lift	control	chr18:74,619,443-74,619,900	rmsk	HIT	core_overlap	L1MB4	LINE/L1	2	252	
+mm10	classC_dual_OPC_peak_48333b_lift	control	chr17:53,243,583-53,244,016	simpleRepeat	CLEAN	none			0	0	
+mm10	classC_dual_OPC_peak_48333b_lift	control	chr17:53,243,583-53,244,016	rmsk	HIT	core_overlap	MLT1G3	LTR/ERVL-MaLR	18	53	

@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+.ipynb_checkpoints/
+*.h5ad
+*.bam
+*.bam.bai
+*.bigWig
+*.bw
+*.fastq.gz
+.venv/
+venv/

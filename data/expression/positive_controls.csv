@@ -1,0 +1,23 @@
+control,input,expected,observed,pass
+sigma1b_share,"AP1S1=0,AP1S2=0",undefined,undefined,True
+sigma1b_share,"AP1S1=10,AP1S2=0",0.0,0.0,True
+sigma1b_share,"AP1S1=0,AP1S2=10",1.0,1.0,True
+sigma1b_share,"AP1S1=25,AP1S2=75",0.75,0.75,True
+sigma1b_share,"AP1S1=1,AP1S2=1",0.5,0.5,True
+sigma1b_share,"AP1S1=3,AP1S2=1",0.25,0.25,True
+pseudobulk_cpm,"counts=0,lib=1000",0.0,0.0,True
+pseudobulk_cpm,"counts=0,lib=0",undefined,undefined,True
+pseudobulk_cpm,"counts=5,lib=1000000",5.0,5.0,True
+pseudobulk_cpm,"counts=250,lib=500000",500.0,500.0,True
+aggregation_end_to_end,ctrlA,0.75,0.75,True
+aggregation_end_to_end,ctrlB,0.0,0.0,True
+aggregation_end_to_end,ctrlC,1.0,1.0,True
+mannwhitney_U_zero_effect,two identical 8-value groups,32.0,32.0,True
+mannwhitney_p_zero_effect,two identical 8-value groups,1.0,1.0,True
+mannwhitney_U_full_separation,1-8 vs 101-108,0.0,0.0,True
+hodges_lehmann_zero_shift,identical groups,0.0,0.0,True
+hodges_lehmann_known_shift,y = x + 5,-5.0,-5.0,True
+spearman_perfect,y strictly increasing in x,1.0,1.0,True
+spearman_zero_case,y constant (no variance),undefined/nan,,True
+ols_slope_known,y = 0.004*x + 0.5,0.004,0.004,True
+ols_slope_zero_case,y constant,0.0,0.0,True

@@ -1,0 +1,90 @@
+{
+ "C1_planted_0.75": {
+  "expected": [
+   0.75,
+   0.75
+  ],
+  "got": [
+   0.75,
+   0.75
+  ],
+  "pass": true
+ },
+ "C2_zero_case": {
+  "expected": [
+   0.0
+  ],
+  "got": [
+   0.0
+  ],
+  "pass": true
+ },
+ "C3_unit_case": {
+  "expected": [
+   1.0
+  ],
+  "got": [
+   1.0
+  ],
+  "pass": true
+ },
+ "C4_floor": {
+  "tot19_is_nan": true,
+  "tot20_value": 0.5,
+  "pass": true
+ },
+ "C5_marker_completeness_rat_amyg_gated": {
+  "resolved": [
+   "Ap1s1",
+   "Ap1s2",
+   "Aqp4",
+   "Cspg4",
+   "Gja1",
+   "Mag",
+   "Mbp",
+   "Pdgfra",
+   "Plp1",
+   "Rbfox3",
+   "Slc1a2",
+   "Snap25",
+   "Syt1"
+  ],
+  "unresolved": [
+   [
+    "Mog",
+    0
+   ]
+  ],
+  "pass": true
+ },
+ "C6_roundtrip_rat_amyg_gated": {
+  "n_cells_checked": 400,
+  "max_abs_diff": 0.0,
+  "pass": true
+ },
+ "C5_marker_completeness_rat_ade": {
+  "resolved": [
+   "Ap1s1",
+   "Ap1s2",
+   "Aqp4",
+   "Cspg4",
+   "Gja1",
+   "Mag",
+   "Mbp",
+   "Mog",
+   "Pdgfra",
+   "Plp1",
+   "Rbfox3",
+   "Slc1a2",
+   "Snap25",
+   "Syt1"
+  ],
+  "unresolved": [],
+  "pass": true
+ },
+ "C6_roundtrip_rat_ade": {
+  "n_cells_checked": 400,
+  "max_abs_diff": 0.0,
+  "pass": true
+ }
+}

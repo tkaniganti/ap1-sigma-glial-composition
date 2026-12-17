@@ -1,0 +1,24 @@
+{
+  "title": "Divergent glial AP-1 sigma paralog composition across five vertebrates: analysis code and source data",
+  "upload_type": "software",
+  "description": "Analysis scripts, comparative cis-regulatory and methylation tables, X-linked MotEvo background null outputs, and figure source data supporting 'Divergent glial AP-1 sigma paralog composition across five vertebrates'.",
+  "creators": [
+    {
+      "name": "Kaniganti, Tarun",
+      "affiliation": "Columbia University Irving Medical Center",
+      "orcid": "0009-0008-7617-1662"
+    }
+  ],
+  "keywords": [
+    "AP1S2",
+    "AP1S1",
+    "AP-1 adaptor complex",
+    "oligodendrocytes",
+    "comparative transcriptomics",
+    "cis-regulatory evolution",
+    "Pettigrew syndrome"
+  ],
+  "license": "MIT",
+  "access_right": "open",
+  "version": "1.1.9"
+}

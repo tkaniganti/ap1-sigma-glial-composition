@@ -1,0 +1,74 @@
+{
+ "C1_planted_0.75": {
+  "expected": [
+   0.75,
+   0.75
+  ],
+  "got": [
+   0.75,
+   0.75
+  ],
+  "pass": true
+ },
+ "C2_zero_case": {
+  "expected": [
+   0.0
+  ],
+  "got": [
+   0.0
+  ],
+  "pass": true
+ },
+ "C3_unit_case": {
+  "expected": [
+   1.0
+  ],
+  "got": [
+   1.0
+  ],
+  "pass": true
+ },
+ "C4_floor": {
+  "tot19_is_nan": true,
+  "tot20_value": 0.5,
+  "pass": true
+ },
+ "C5_gene_completeness_macaque_M1": {
+  "match_counts": {
+   "AP1S1": 1,
+   "AP1S2": 1
+  },
+  "pass": true
+ },
+ "C6_roundtrip_macaque_M1": {
+  "n_cells_checked": 400,
+  "max_abs_diff": 0.0,
+  "pass": true
+ },
+ "C7_group_completeness_macaque_M1": {
+  "n_expected": 380,
+  "n_found": 380,
+  "n_missing": 0,
+  "missing_examples": [],
+  "pass": true
+ },
+ "C5_gene_completeness_human_M1": {
+  "match_counts": {
+   "AP1S1": 1,
+   "AP1S2": 1
+  },
+  "pass": true
+ },
+ "C6_roundtrip_human_M1": {
+  "n_cells_checked": 400,
+  "max_abs_diff": 0.0,
+  "pass": true
+ },
+ "C7_group_completeness_human_M1": {
+  "n_expected": 72,
+  "n_found": 72,
+  "n_missing": 0,
+  "missing_examples": [],
+  "pass": true
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "note": "Expected control files and the number of individual checks in each, as shipped. verify_controls.py --expect compares against this. A file missing, or a check count below expectation, means a control was lost.",
+ "total_files": 18,
+ "total_checks": 137,
+ "files": {
+  "controls.json": 13,
+  "controls_adipose.json": 8,
+  "controls_amygdala.json": 7,
+  "controls_figure13.json": 5,
+  "controls_m1.json": 10,
+  "controls_macaque_m1.json": 8,
+  "controls_mouse_m2.json": 7,
+  "controls_phenotype_map.json": 8,
+  "controls_rat.json": 10,
+  "controls_rat2.json": 8,
+  "controls_region.json": 7,
+  "controls_stoich.json": 14,
+  "controls_stoich_analyze.json": 3,
+  "controls_stoich_mouse_m2.json": 8,
+  "controls_vip_pvalb.json": 3,
+  "controls_zebrafish.json": 6,
+  "controls_zebrafish_two_copies.json": 6,
+  "controls_zebrahub.json": 6
+ }
+}

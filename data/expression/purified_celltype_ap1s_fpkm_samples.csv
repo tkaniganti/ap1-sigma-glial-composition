@@ -1,0 +1,63 @@
+series,group,sample,AP1S1_FPKM,AP1S2_FPKM,AP1S3_FPKM,share_AP1S2
+GSE73721,"human astrocyte, tumor",59yo tumor periphery astro,0.1,0.5,0.1,0.8333333333333334
+GSE73721,"human astrocyte, tumor",59yo tumor core astro,0.9,8.5,0.5,0.9042553191489361
+GSE73721,"human astrocyte, tumor",64yo tumor core astro,0.1,9.7,0.2,0.9897959183673469
+GSE73721,"human astrocyte, tumor",65yo tumor core astro,0.2,9.6,0.1,0.979591836734694
+GSE73721,"human astrocyte, hippocampus",21yo Hippocampus astro,0.2,1.3,0.6,0.8666666666666667
+GSE73721,"human astrocyte, hippocampus",22yo Hippocampus astro,0.5,0.3,0.6,0.37499999999999994
+GSE73721,"human astrocyte, hippocampus",53yo A Hippocampus astro,0.1,1.1,0.1,0.9166666666666666
+GSE73721,"human astrocyte, hippocampus",53yo B Hippocampus astro,0.3,0.8,0.2,0.7272727272727273
+GSE73721,"human astrocyte, fetal ctx",Fetal ctx 1 astro,0.1,1.1,0.1,0.9166666666666666
+GSE73721,"human astrocyte, fetal ctx",Fetal ctx 2 astro,0.1,4.5,0.1,0.9782608695652175
+GSE73721,"human astrocyte, fetal ctx",Fetal ctx 3 astro,1.6,1.3,0.1,0.44827586206896547
+GSE73721,"human astrocyte, fetal ctx",Fetal ctx 4 astro,0.1,4.0,0.1,0.9756097560975611
+GSE73721,"human astrocyte, fetal ctx",Fetal ctx 5 astro,0.1,1.9,0.1,0.95
+GSE73721,"human astrocyte, fetal ctx",Fetal ctx 6 astro,0.1,3.4,0.1,0.9714285714285714
+GSE73721,"human astrocyte, mature ctx",8yo ctx astro,0.1,0.5,0.3,0.8333333333333334
+GSE73721,"human astrocyte, mature ctx",13yo ctx astro,0.1,0.4,0.1,0.8
+GSE73721,"human astrocyte, mature ctx",16yo ctx astro,0.1,0.6,0.1,0.8571428571428572
+GSE73721,"human astrocyte, mature ctx",21yo ctx astro,0.3,0.6,0.2,0.6666666666666667
+GSE73721,"human astrocyte, mature ctx",22yo ctx astro,0.8,1.0,0.3,0.5555555555555556
+GSE73721,"human astrocyte, mature ctx",35yo ctx astro,0.2,0.9,0.2,0.8181818181818181
+GSE73721,"human astrocyte, mature ctx",47yo ctx astro,1.0,1.2,0.2,0.5454545454545454
+GSE73721,"human astrocyte, mature ctx",51yo ctx astro,0.4,1.7,0.4,0.8095238095238094
+GSE73721,"human astrocyte, mature ctx",53yo ctx astro,0.1,1.3,0.2,0.9285714285714285
+GSE73721,"human astrocyte, mature ctx",60yo ctx astro,0.3,0.7,0.3,0.7
+GSE73721,"human astrocyte, mature ctx",63yo ctx 1 astro,0.4,0.6,0.1,0.6
+GSE73721,"human astrocyte, mature ctx",63yo ctx 2 astro,0.5,1.2,0.1,0.7058823529411765
+GSE73721,human neuron,25yo ctx neuron,1.5,27.0,0.2,0.9473684210526315
+GSE73721,human oligodendrocyte,22yo ctx oligo,0.3,0.7,0.1,0.7
+GSE73721,human oligodendrocyte,63yo ctx A oligo,0.4,1.9,0.1,0.8260869565217391
+GSE73721,human oligodendrocyte,63yo ctx B oligo,0.6,1.7,0.1,0.7391304347826088
+GSE73721,human oligodendrocyte,47yo ctx oligo,0.5,1.8,0.5,0.782608695652174
+GSE73721,human oligodendrocyte,63yo ctx 3 oligo,0.6,1.0,0.1,0.625
+GSE73721,human microglia/myeloid,45yo ctx myeloid,0.1,2.1,0.1,0.9545454545454545
+GSE73721,human microglia/myeloid,51yo ctx myeloid,0.2,1.9,0.1,0.9047619047619047
+GSE73721,human microglia/myeloid,63 yo ctx myeloid,0.2,1.2,0.1,0.8571428571428572
+GSE73721,human endothelial,47 yo ctx endo,0.1,5.7,0.1,0.9827586206896552
+GSE73721,human endothelial,13yo ctx endo,0.2,2.8,0.1,0.9333333333333332
+GSE73721,human whole cortex,45yo whole cortex,0.2,1.8,0.1,0.9
+GSE73721,human whole cortex,63yo whole cortex,0.1,2.0,0.1,0.9523809523809523
+GSE73721,human whole cortex,25yo whole cortex,0.1,2.5,0.2,0.9615384615384615
+GSE73721,human whole cortex,53yo whole cortex,0.1,2.3,0.1,0.9583333333333333
+GSE73721,mouse astrocyte,Mouse 1 month astro,1.8,2.0,0.1,0.5263157894736842
+GSE73721,mouse astrocyte,Mouse 4 month astro,3.4,0.9,0.1,0.20930232558139536
+GSE73721,mouse astrocyte,Mouse 7 month astro,2.5,1.5,0.1,0.375
+GSE73721,mouse astrocyte,Mouse 9 month astro,1.6,0.9,0.1,0.36
+GSE52564,mouse astrocyte,Astrocyte1,12.481229,4.934925,0.1,0.2833533166966714
+GSE52564,mouse astrocyte,Astrocyte2,14.142767,8.00352,0.1,0.3613933116643887
+GSE52564,mouse neuron,Neuron1,43.232163,20.768541,0.572035,0.3245048835712807
+GSE52564,mouse neuron,Neuron2,35.777923,27.489145,0.565376,0.4344937400923969
+GSE52564,mouse OPC,OPC1,32.826965,6.928926,0.1,0.17428677425441175
+GSE52564,mouse OPC,OPC2,60.367468,4.071445,0.1,0.06318301800031915
+GSE52564,mouse newly formed oligodendrocyte,NFO1,45.362636,5.802199,0.1,0.11340208563166479
+GSE52564,mouse newly formed oligodendrocyte,NFO2,61.652346,2.715311,0.1,0.042184400156121876
+GSE52564,mouse myelinating oligodendrocyte,MO1,49.702358,3.532331,0.1,0.06635393324078592
+GSE52564,mouse myelinating oligodendrocyte,MO2,55.602395,4.030451,0.1,0.06758776866024473
+GSE52564,mouse microglia,Microglia1,31.141332,5.770543,0.1,0.1563329687261891
+GSE52564,mouse microglia,Microglia2,40.516469,4.297475,0.1,0.09589593364065435
+GSE52564,mouse endothelial,Endothelial1,39.928615,24.955381,0.948362,0.38461535260559476
+GSE52564,mouse endothelial,Endothelial2,47.510953,23.888968,0.894532,0.3345797539467865
+GSE52564,mouse whole cortex,WC1,50.577034,6.890095,0.166934,0.1198962801847992
+GSE52564,mouse whole cortex,WC2,57.271146,5.945314,0.251337,0.09404693018242401
+GSE52564,mouse whole cortex,WC3,50.497098,6.844957,0.226935,0.11937062597425223

@@ -1,0 +1,70 @@
+{
+ "C1_planted_gap": {
+  "got": [
+   0.51,
+   0.0,
+   -0.5
+  ],
+  "expected": [
+   0.51,
+   0.0,
+   -0.5
+  ],
+  "pass": true
+ },
+ "C2_matches_source_table": {
+  "oligodendrocyte": {
+   "got": 0.5049,
+   "expected": 0.5049,
+   "match": true
+  },
+  "vip gabaergic interneuron": {
+   "got": -0.015,
+   "expected": -0.015,
+   "match": true
+  },
+  "pvalb gabaergic interneuron": {
+   "got": 0.2966,
+   "expected": 0.2966,
+   "match": true
+  },
+  "astrocyte": {
+   "got": 0.3644,
+   "expected": 0.3644,
+   "match": true
+  },
+  "pass": true
+ },
+ "C3_assignments_resolve": {
+  "missing": [],
+  "pass": true
+ },
+ "C4_completeness": {
+  "rows_plotted": 12,
+  "rows_with_both_species": 12,
+  "pass": true
+ },
+ "C5_adipose": {
+  "mouse_adipocyte": {
+   "got": 0.0115,
+   "expected": 0.0115,
+   "match": true
+  },
+  "human_adipocyte": {
+   "got": 0.7143,
+   "expected": 0.7143,
+   "match": true
+  },
+  "mouse_preadipocyte": {
+   "got": 0.4707,
+   "expected": 0.4707,
+   "match": true
+  },
+  "human_preadipocyte": {
+   "got": 0.8077,
+   "expected": 0.8077,
+   "match": true
+  },
+  "pass": true
+ }
+}

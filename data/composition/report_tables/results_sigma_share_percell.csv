@@ -1,0 +1,270 @@
+donor_id,cell_type,n_cells,AP1S1,AP1S2,sex,total,share_AP1S2,species
+Q19.26.010,L2/3-6 intratelencephalic projecting glutamatergic neuron,16341,3921.0,4437.0,female,8358.0,0.5308686288585787,macaque
+Q19.26.010,L5 extratelencephalic projecting glutamatergic cortical neuron,23,10.0,21.0,female,31.0,0.6774193548387096,macaque
+Q19.26.010,L6b glutamatergic cortical neuron,694,238.0,158.0,female,396.0,0.398989898989899,macaque
+Q19.26.010,VIP GABAergic interneuron,2335,231.0,2862.0,female,3093.0,0.9253152279340446,macaque
+Q19.26.010,astrocyte of the cerebral cortex,199,3.0,66.0,female,69.0,0.9565217391304348,macaque
+Q19.26.010,caudal ganglionic eminence derived interneuron,217,25.0,228.0,female,253.0,0.9011857707509882,macaque
+Q19.26.010,cerebral cortex endothelial cell,19,1.0,4.0,female,5.0,,macaque
+Q19.26.010,corticothalamic-projecting glutamatergic cortical neuron,867,215.0,148.0,female,363.0,0.40771349862258954,macaque
+Q19.26.010,lamp5 GABAergic interneuron,1321,111.0,2263.0,female,2374.0,0.9532434709351306,macaque
+Q19.26.010,microglial cell,192,8.0,32.0,female,40.0,0.8,macaque
+Q19.26.010,near-projecting glutamatergic cortical neuron,534,59.0,106.0,female,165.0,0.6424242424242425,macaque
+Q19.26.010,oligodendrocyte,4057,98.0,858.0,female,956.0,0.897489539748954,macaque
+Q19.26.010,oligodendrocyte precursor cell,607,14.0,43.0,female,57.0,0.7543859649122807,macaque
+Q19.26.010,pvalb GABAergic interneuron,1462,143.0,396.0,female,539.0,0.7346938775510204,macaque
+Q19.26.010,pvalb chandelier GABAergic interneuron,265,31.0,28.0,female,59.0,0.4745762711864407,macaque
+Q19.26.010,sncg GABAergic interneuron,400,25.0,258.0,female,283.0,0.911660777385159,macaque
+Q19.26.010,sst GABAergic interneuron,2674,249.0,447.0,female,696.0,0.6422413793103449,macaque
+Q19.26.010,vascular leptomeningeal cell,12,0.0,0.0,female,0.0,,macaque
+Q19.26.011,L2/3-6 intratelencephalic projecting glutamatergic neuron,12477,3585.0,4149.0,female,7734.0,0.5364623739332817,macaque
+Q19.26.011,L5 extratelencephalic projecting glutamatergic cortical neuron,35,7.0,41.0,female,48.0,0.8541666666666666,macaque
+Q19.26.011,L6b glutamatergic cortical neuron,723,242.0,161.0,female,403.0,0.39950372208436724,macaque
+Q19.26.011,VIP GABAergic interneuron,2584,171.0,3156.0,female,3327.0,0.9486023444544635,macaque
+Q19.26.011,astrocyte of the cerebral cortex,599,13.0,209.0,female,222.0,0.9414414414414415,macaque
+Q19.26.011,caudal ganglionic eminence derived interneuron,314,32.0,372.0,female,404.0,0.9207920792079208,macaque
+Q19.26.011,cerebral cortex endothelial cell,38,2.0,5.0,female,7.0,,macaque
+Q19.26.011,corticothalamic-projecting glutamatergic cortical neuron,535,85.0,110.0,female,195.0,0.5641025641025641,macaque
+Q19.26.011,lamp5 GABAergic interneuron,1735,136.0,3064.0,female,3200.0,0.9575,macaque
+Q19.26.011,microglial cell,389,7.0,93.0,female,100.0,0.93,macaque
+Q19.26.011,near-projecting glutamatergic cortical neuron,296,30.0,52.0,female,82.0,0.6341463414634146,macaque
+Q19.26.011,oligodendrocyte,1889,60.0,394.0,female,454.0,0.8678414096916299,macaque
+Q19.26.011,oligodendrocyte precursor cell,1129,39.0,77.0,female,116.0,0.6637931034482759,macaque
+Q19.26.011,pvalb GABAergic interneuron,1399,127.0,397.0,female,524.0,0.7576335877862596,macaque
+Q19.26.011,pvalb chandelier GABAergic interneuron,218,35.0,27.0,female,62.0,0.43548387096774194,macaque
+Q19.26.011,sncg GABAergic interneuron,546,41.0,372.0,female,413.0,0.9007263922518159,macaque
+Q19.26.011,sst GABAergic interneuron,2500,278.0,397.0,female,675.0,0.5881481481481482,macaque
+Q19.26.011,vascular leptomeningeal cell,89,5.0,3.0,female,8.0,,macaque
+Q19.26.015,L2/3-6 intratelencephalic projecting glutamatergic neuron,12239,4573.0,2978.0,female,7551.0,0.39438484968878296,macaque
+Q19.26.015,L5 extratelencephalic projecting glutamatergic cortical neuron,31,15.0,24.0,female,39.0,0.6153846153846154,macaque
+Q19.26.015,L6b glutamatergic cortical neuron,858,551.0,177.0,female,728.0,0.24313186813186813,macaque
+Q19.26.015,VIP GABAergic interneuron,2596,359.0,3066.0,female,3425.0,0.8951824817518248,macaque
+Q19.26.015,astrocyte of the cerebral cortex,40,3.0,17.0,female,20.0,0.85,macaque
+Q19.26.015,caudal ganglionic eminence derived interneuron,258,35.0,220.0,female,255.0,0.8627450980392157,macaque
+Q19.26.015,cerebral cortex endothelial cell,10,2.0,0.0,female,2.0,,macaque
+Q19.26.015,corticothalamic-projecting glutamatergic cortical neuron,707,247.0,123.0,female,370.0,0.3324324324324324,macaque
+Q19.26.015,lamp5 GABAergic interneuron,1737,234.0,2613.0,female,2847.0,0.9178082191780822,macaque
+Q19.26.015,microglial cell,361,5.0,46.0,female,51.0,0.9019607843137255,macaque
+Q19.26.015,near-projecting glutamatergic cortical neuron,610,114.0,134.0,female,248.0,0.5403225806451613,macaque
+Q19.26.015,oligodendrocyte,3499,124.0,733.0,female,857.0,0.8553092182030338,macaque
+Q19.26.015,oligodendrocyte precursor cell,351,15.0,24.0,female,39.0,0.6153846153846154,macaque
+Q19.26.015,pvalb GABAergic interneuron,1830,315.0,409.0,female,724.0,0.5649171270718232,macaque
+Q19.26.015,pvalb chandelier GABAergic interneuron,290,51.0,31.0,female,82.0,0.3780487804878049,macaque
+Q19.26.015,sncg GABAergic interneuron,598,71.0,301.0,female,372.0,0.8091397849462365,macaque
+Q19.26.015,sst GABAergic interneuron,3395,467.0,619.0,female,1086.0,0.5699815837937385,macaque
+Q19.26.015,vascular leptomeningeal cell,12,0.0,1.0,female,1.0,,macaque
+H18.30.001,L2/3-6 intratelencephalic projecting glutamatergic neuron,10371,3766.0,3794.0,female,7560.0,0.5018518518518519,human
+H18.30.001,L5 extratelencephalic projecting glutamatergic cortical neuron,161,88.0,240.0,female,328.0,0.7317073170731707,human
+H18.30.001,L6b glutamatergic cortical neuron,660,349.0,129.0,female,478.0,0.2698744769874477,human
+H18.30.001,VIP GABAergic interneuron,766,96.0,1148.0,female,1244.0,0.9228295819935691,human
+H18.30.001,astrocyte of the cerebral cortex,7,0.0,0.0,female,0.0,,human
+H18.30.001,caudal ganglionic eminence derived interneuron,43,4.0,136.0,female,140.0,0.9714285714285714,human
+H18.30.001,cerebral cortex endothelial cell,31,2.0,9.0,female,11.0,,human
+H18.30.001,corticothalamic-projecting glutamatergic cortical neuron,574,191.0,67.0,female,258.0,0.2596899224806202,human
+H18.30.001,lamp5 GABAergic interneuron,834,57.0,2011.0,female,2068.0,0.9724371373307543,human
+H18.30.001,microglial cell,2,0.0,1.0,female,1.0,,human
+H18.30.001,near-projecting glutamatergic cortical neuron,1034,206.0,161.0,female,367.0,0.43869209809264303,human
+H18.30.001,oligodendrocyte,5,0.0,1.0,female,1.0,,human
+H18.30.001,oligodendrocyte precursor cell,1,1.0,0.0,female,1.0,,human
+H18.30.001,pvalb GABAergic interneuron,2702,280.0,702.0,female,982.0,0.714867617107943,human
+H18.30.001,pvalb chandelier GABAergic interneuron,111,18.0,28.0,female,46.0,0.6086956521739131,human
+H18.30.001,sncg GABAergic interneuron,8,0.0,11.0,female,11.0,,human
+H18.30.001,sst GABAergic interneuron,2421,276.0,308.0,female,584.0,0.5273972602739726,human
+H18.30.001,vascular leptomeningeal cell,27,0.0,1.0,female,1.0,,human
+H18.30.002,L2/3-6 intratelencephalic projecting glutamatergic neuron,18659,25189.0,7649.0,male,32838.0,0.23293136000974482,human
+H18.30.002,L5 extratelencephalic projecting glutamatergic cortical neuron,77,131.0,115.0,male,246.0,0.46747967479674796,human
+H18.30.002,L6b glutamatergic cortical neuron,592,994.0,157.0,male,1151.0,0.1364031277150304,human
+H18.30.002,VIP GABAergic interneuron,1906,1162.0,6248.0,male,7410.0,0.8431848852901485,human
+H18.30.002,astrocyte of the cerebral cortex,696,22.0,148.0,male,170.0,0.8705882352941177,human
+H18.30.002,caudal ganglionic eminence derived interneuron,134,65.0,967.0,male,1032.0,0.937015503875969,human
+H18.30.002,cerebral cortex endothelial cell,16,2.0,2.0,male,4.0,,human
+H18.30.002,corticothalamic-projecting glutamatergic cortical neuron,525,387.0,47.0,male,434.0,0.10829493087557604,human
+H18.30.002,lamp5 GABAergic interneuron,1157,480.0,6120.0,male,6600.0,0.9272727272727272,human
+H18.30.002,microglial cell,178,4.0,7.0,male,11.0,,human
+H18.30.002,near-projecting glutamatergic cortical neuron,731,434.0,161.0,male,595.0,0.27058823529411763,human
+H18.30.002,oligodendrocyte,1013,67.0,297.0,male,364.0,0.8159340659340659,human
+H18.30.002,oligodendrocyte precursor cell,344,31.0,39.0,male,70.0,0.5571428571428572,human
+H18.30.002,pvalb GABAergic interneuron,2393,1085.0,1145.0,male,2230.0,0.5134529147982063,human
+H18.30.002,pvalb chandelier GABAergic interneuron,78,59.0,32.0,male,91.0,0.3516483516483517,human
+H18.30.002,sncg GABAergic interneuron,327,102.0,850.0,male,952.0,0.8928571428571429,human
+H18.30.002,sst GABAergic interneuron,2989,991.0,595.0,male,1586.0,0.3751576292559899,human
+H18.30.002,vascular leptomeningeal cell,31,0.0,2.0,male,2.0,,human
+H19.30.001,L2/3-6 intratelencephalic projecting glutamatergic neuron,26388,24665.0,8521.0,male,33186.0,0.2567649008618092,human
+H19.30.001,L5 extratelencephalic projecting glutamatergic cortical neuron,63,90.0,96.0,male,186.0,0.5161290322580645,human
+H19.30.001,L6b glutamatergic cortical neuron,855,874.0,174.0,male,1048.0,0.16603053435114504,human
+H19.30.001,VIP GABAergic interneuron,4243,1348.0,7142.0,male,8490.0,0.8412249705535925,human
+H19.30.001,astrocyte of the cerebral cortex,1181,57.0,270.0,male,327.0,0.8256880733944955,human
+H19.30.001,caudal ganglionic eminence derived interneuron,337,75.0,1471.0,male,1546.0,0.9514877102199224,human
+H19.30.001,cerebral cortex endothelial cell,80,5.0,30.0,male,35.0,0.8571428571428571,human
+H19.30.001,corticothalamic-projecting glutamatergic cortical neuron,862,530.0,110.0,male,640.0,0.171875,human
+H19.30.001,lamp5 GABAergic interneuron,2077,386.0,6301.0,male,6687.0,0.9422760580230297,human
+H19.30.001,microglial cell,681,13.0,39.0,male,52.0,0.75,human
+H19.30.001,near-projecting glutamatergic cortical neuron,749,315.0,151.0,male,466.0,0.3240343347639485,human
+H19.30.001,oligodendrocyte,4136,142.0,812.0,male,954.0,0.8511530398322851,human
+H19.30.001,oligodendrocyte precursor cell,1215,54.0,113.0,male,167.0,0.6766467065868264,human
+H19.30.001,pvalb GABAergic interneuron,3397,850.0,1262.0,male,2112.0,0.5975378787878788,human
+H19.30.001,pvalb chandelier GABAergic interneuron,289,113.0,88.0,male,201.0,0.43781094527363185,human
+H19.30.001,sncg GABAergic interneuron,977,130.0,1634.0,male,1764.0,0.9263038548752834,human
+H19.30.001,sst GABAergic interneuron,4416,926.0,698.0,male,1624.0,0.42980295566502463,human
+H19.30.001,vascular leptomeningeal cell,155,9.0,8.0,male,17.0,,human
+H19.30.002,L2/3-6 intratelencephalic projecting glutamatergic neuron,17181,21508.0,6382.0,male,27890.0,0.22882753675152384,human
+H19.30.002,L5 extratelencephalic projecting glutamatergic cortical neuron,55,96.0,126.0,male,222.0,0.5675675675675675,human
+H19.30.002,L6b glutamatergic cortical neuron,742,829.0,184.0,male,1013.0,0.18163869693978282,human
+H19.30.002,VIP GABAergic interneuron,2109,1030.0,5864.0,male,6894.0,0.8505947200464172,human
+H19.30.002,astrocyte of the cerebral cortex,880,30.0,169.0,male,199.0,0.8492462311557789,human
+H19.30.002,caudal ganglionic eminence derived interneuron,192,105.0,1486.0,male,1591.0,0.9340037712130735,human
+H19.30.002,cerebral cortex endothelial cell,31,1.0,9.0,male,10.0,,human
+H19.30.002,corticothalamic-projecting glutamatergic cortical neuron,652,406.0,59.0,male,465.0,0.12688172043010754,human
+H19.30.002,lamp5 GABAergic interneuron,1273,365.0,5774.0,male,6139.0,0.9405440625509041,human
+H19.30.002,microglial cell,325,6.0,20.0,male,26.0,0.7692307692307693,human
+H19.30.002,near-projecting glutamatergic cortical neuron,462,279.0,97.0,male,376.0,0.2579787234042553,human
+H19.30.002,oligodendrocyte,2417,117.0,620.0,male,737.0,0.841248303934871,human
+H19.30.002,oligodendrocyte precursor cell,600,55.0,64.0,male,119.0,0.5378151260504201,human
+H19.30.002,pvalb GABAergic interneuron,1838,667.0,853.0,male,1520.0,0.5611842105263158,human
+H19.30.002,pvalb chandelier GABAergic interneuron,176,77.0,50.0,male,127.0,0.3937007874015748,human
+H19.30.002,sncg GABAergic interneuron,389,65.0,977.0,male,1042.0,0.9376199616122841,human
+H19.30.002,sst GABAergic interneuron,2168,530.0,287.0,male,817.0,0.35128518971848227,human
+H19.30.002,vascular leptomeningeal cell,59,5.0,3.0,male,8.0,,human
+H200.1023,L2/3-6 intratelencephalic projecting glutamatergic neuron,3921,2117.0,1272.0,female,3389.0,0.37533195632930066,human
+H200.1023,L5 extratelencephalic projecting glutamatergic cortical neuron,16,18.0,36.0,female,54.0,0.6666666666666666,human
+H200.1023,L6b glutamatergic cortical neuron,175,136.0,44.0,female,180.0,0.24444444444444444,human
+H200.1023,VIP GABAergic interneuron,290,102.0,600.0,female,702.0,0.8547008547008547,human
+H200.1023,caudal ganglionic eminence derived interneuron,4,1.0,28.0,female,29.0,0.9655172413793104,human
+H200.1023,cerebral cortex endothelial cell,4,0.0,4.0,female,4.0,,human
+H200.1023,corticothalamic-projecting glutamatergic cortical neuron,154,70.0,9.0,female,79.0,0.11392405063291139,human
+H200.1023,lamp5 GABAergic interneuron,238,33.0,851.0,female,884.0,0.9626696832579186,human
+H200.1023,microglial cell,1,0.0,1.0,female,1.0,,human
+H200.1023,near-projecting glutamatergic cortical neuron,194,40.0,27.0,female,67.0,0.40298507462686567,human
+H200.1023,oligodendrocyte,7,0.0,1.0,female,1.0,,human
+H200.1023,oligodendrocyte precursor cell,1,0.0,0.0,female,0.0,,human
+H200.1023,pvalb GABAergic interneuron,688,152.0,276.0,female,428.0,0.6448598130841121,human
+H200.1023,pvalb chandelier GABAergic interneuron,42,12.0,11.0,female,23.0,0.4782608695652174,human
+H200.1023,sst GABAergic interneuron,793,165.0,127.0,female,292.0,0.4349315068493151,human
+F003,GABAergic neuron,1075,677.0,1236.0,female,1913.0,0.6461055933089388,mouse
+F003,astrocyte,1637,286.0,327.0,female,613.0,0.533442088091354,mouse
+F003,endothelial cell,392,61.0,204.0,female,265.0,0.769811320754717,mouse
+F003,glutamatergic neuron,5899,6045.0,1323.0,female,7368.0,0.17956026058631921,mouse
+F003,leptomeningeal cell,208,38.0,29.0,female,67.0,0.43283582089552236,mouse
+F003,macrophage,515,59.0,99.0,female,158.0,0.6265822784810127,mouse
+F003,oligodendrocyte,1507,202.0,116.0,female,318.0,0.36477987421383645,mouse
+F003,oligodendrocyte precursor cell,324,63.0,66.0,female,129.0,0.5116279069767442,mouse
+F003,pericyte,141,24.0,19.0,female,43.0,0.4418604651162791,mouse
+F003,smooth muscle cell,2,0.0,2.0,female,2.0,,mouse
+F003,unknown,10,2.0,4.0,female,6.0,,mouse
+F004,GABAergic neuron,759,400.0,837.0,female,1237.0,0.6766370250606305,mouse
+F004,astrocyte,1112,205.0,223.0,female,428.0,0.5210280373831776,mouse
+F004,endothelial cell,237,36.0,106.0,female,142.0,0.7464788732394366,mouse
+F004,glutamatergic neuron,4289,4321.0,790.0,female,5111.0,0.15456857757777342,mouse
+F004,leptomeningeal cell,168,30.0,6.0,female,36.0,0.16666666666666666,mouse
+F004,macrophage,392,33.0,56.0,female,89.0,0.6292134831460674,mouse
+F004,oligodendrocyte,1023,100.0,43.0,female,143.0,0.3006993006993007,mouse
+F004,oligodendrocyte precursor cell,257,44.0,43.0,female,87.0,0.4942528735632184,mouse
+F004,pericyte,73,9.0,4.0,female,13.0,,mouse
+F004,smooth muscle cell,1,0.0,0.0,female,0.0,,mouse
+F004,unknown,1,0.0,0.0,female,0.0,,mouse
+F005,GABAergic neuron,2070,1148.0,2119.0,female,3267.0,0.6486072849709213,mouse
+F005,astrocyte,1987,298.0,439.0,female,737.0,0.5956580732700135,mouse
+F005,endothelial cell,343,58.0,156.0,female,214.0,0.7289719626168224,mouse
+F005,glutamatergic neuron,12310,13668.0,3058.0,female,16726.0,0.18282912830324047,mouse
+F005,leptomeningeal cell,214,46.0,12.0,female,58.0,0.20689655172413793,mouse
+F005,macrophage,793,86.0,103.0,female,189.0,0.544973544973545,mouse
+F005,oligodendrocyte,904,104.0,76.0,female,180.0,0.4222222222222222,mouse
+F005,oligodendrocyte precursor cell,474,90.0,100.0,female,190.0,0.5263157894736842,mouse
+F005,pericyte,210,19.0,24.0,female,43.0,0.5581395348837209,mouse
+F005,smooth muscle cell,3,1.0,0.0,female,1.0,,mouse
+F006,GABAergic neuron,1410,787.0,990.0,female,1777.0,0.5571187394485088,mouse
+F006,astrocyte,1307,148.0,188.0,female,336.0,0.5595238095238095,mouse
+F006,endothelial cell,131,12.0,41.0,female,53.0,0.7735849056603774,mouse
+F006,glutamatergic neuron,8940,8778.0,1277.0,female,10055.0,0.1270014917951268,mouse
+F006,leptomeningeal cell,37,5.0,5.0,female,10.0,,mouse
+F006,macrophage,631,70.0,101.0,female,171.0,0.5906432748538012,mouse
+F006,oligodendrocyte,2860,291.0,142.0,female,433.0,0.3279445727482679,mouse
+F006,oligodendrocyte precursor cell,428,92.0,72.0,female,164.0,0.43902439024390244,mouse
+F006,pericyte,107,16.0,14.0,female,30.0,0.4666666666666667,mouse
+F006,unknown,16,4.0,6.0,female,10.0,,mouse
+F007,GABAergic neuron,1300,713.0,1028.0,female,1741.0,0.5904652498564044,mouse
+F007,astrocyte,1393,242.0,269.0,female,511.0,0.5264187866927593,mouse
+F007,endothelial cell,192,23.0,59.0,female,82.0,0.7195121951219512,mouse
+F007,glutamatergic neuron,6510,7295.0,1125.0,female,8420.0,0.1336104513064133,mouse
+F007,leptomeningeal cell,232,45.0,17.0,female,62.0,0.27419354838709675,mouse
+F007,macrophage,688,92.0,85.0,female,177.0,0.480225988700565,mouse
+F007,oligodendrocyte,1251,134.0,57.0,female,191.0,0.29842931937172773,mouse
+F007,oligodendrocyte precursor cell,367,69.0,59.0,female,128.0,0.4609375,mouse
+F007,pericyte,102,8.0,8.0,female,16.0,,mouse
+F007,unknown,4,0.0,1.0,female,1.0,,mouse
+F008,GABAergic neuron,2166,1306.0,2102.0,female,3408.0,0.6167840375586855,mouse
+F008,astrocyte,2368,440.0,435.0,female,875.0,0.49714285714285716,mouse
+F008,endothelial cell,316,52.0,122.0,female,174.0,0.7011494252873564,mouse
+F008,glutamatergic neuron,11289,13110.0,2295.0,female,15405.0,0.14897760467380722,mouse
+F008,leptomeningeal cell,504,70.0,19.0,female,89.0,0.21348314606741572,mouse
+F008,macrophage,1181,105.0,178.0,female,283.0,0.6289752650176679,mouse
+F008,oligodendrocyte,2555,300.0,133.0,female,433.0,0.3071593533487298,mouse
+F008,oligodendrocyte precursor cell,673,116.0,102.0,female,218.0,0.46788990825688076,mouse
+F008,pericyte,166,16.0,10.0,female,26.0,0.38461538461538464,mouse
+F008,smooth muscle cell,1,0.0,0.0,female,0.0,,mouse
+F008,unknown,7,2.0,1.0,female,3.0,,mouse
+M002,GABAergic neuron,1029,801.0,1361.0,male,2162.0,0.6295097132284921,mouse
+M002,astrocyte,1298,281.0,291.0,male,572.0,0.5087412587412588,mouse
+M002,endothelial cell,203,47.0,103.0,male,150.0,0.6866666666666666,mouse
+M002,glutamatergic neuron,4279,7167.0,1199.0,male,8366.0,0.14331819268467608,mouse
+M002,leptomeningeal cell,273,53.0,12.0,male,65.0,0.18461538461538463,mouse
+M002,macrophage,743,100.0,145.0,male,245.0,0.5918367346938775,mouse
+M002,oligodendrocyte,1365,213.0,110.0,male,323.0,0.34055727554179566,mouse
+M002,oligodendrocyte precursor cell,352,90.0,77.0,male,167.0,0.46107784431137727,mouse
+M002,pericyte,102,19.0,7.0,male,26.0,0.2692307692307692,mouse
+M002,smooth muscle cell,1,0.0,0.0,male,0.0,,mouse
+M002,unknown,1,0.0,0.0,male,0.0,,mouse
+M003,GABAergic neuron,1266,688.0,1171.0,male,1859.0,0.6299085529854761,mouse
+M003,astrocyte,1703,325.0,336.0,male,661.0,0.5083207261724659,mouse
+M003,endothelial cell,383,54.0,146.0,male,200.0,0.73,mouse
+M003,glutamatergic neuron,6003,6516.0,1102.0,male,7618.0,0.14465739039117878,mouse
+M003,leptomeningeal cell,177,34.0,8.0,male,42.0,0.19047619047619047,mouse
+M003,macrophage,846,76.0,109.0,male,185.0,0.5891891891891892,mouse
+M003,oligodendrocyte,1846,197.0,137.0,male,334.0,0.4101796407185629,mouse
+M003,oligodendrocyte precursor cell,460,84.0,79.0,male,163.0,0.48466257668711654,mouse
+M003,pericyte,129,14.0,5.0,male,19.0,,mouse
+M003,smooth muscle cell,1,0.0,0.0,male,0.0,,mouse
+M003,unknown,7,2.0,0.0,male,2.0,,mouse
+M004,GABAergic neuron,970,546.0,821.0,male,1367.0,0.6005852231163131,mouse
+M004,astrocyte,1049,189.0,166.0,male,355.0,0.4676056338028169,mouse
+M004,endothelial cell,164,33.0,68.0,male,101.0,0.6732673267326733,mouse
+M004,glutamatergic neuron,5801,6068.0,1385.0,male,7453.0,0.1858312089091641,mouse
+M004,leptomeningeal cell,33,4.0,4.0,male,8.0,,mouse
+M004,macrophage,487,64.0,68.0,male,132.0,0.5151515151515151,mouse
+M004,oligodendrocyte,1913,261.0,158.0,male,419.0,0.37708830548926014,mouse
+M004,oligodendrocyte precursor cell,289,52.0,51.0,male,103.0,0.49514563106796117,mouse
+M004,pericyte,101,19.0,9.0,male,28.0,0.32142857142857145,mouse
+M004,smooth muscle cell,1,0.0,0.0,male,0.0,,mouse
+M004,unknown,20,7.0,4.0,male,11.0,,mouse
+M006,GABAergic neuron,292,202.0,323.0,male,525.0,0.6152380952380953,mouse
+M006,astrocyte,351,67.0,75.0,male,142.0,0.528169014084507,mouse
+M006,endothelial cell,77,15.0,30.0,male,45.0,0.6666666666666666,mouse
+M006,glutamatergic neuron,1516,1970.0,276.0,male,2246.0,0.12288512911843277,mouse
+M006,leptomeningeal cell,43,9.0,3.0,male,12.0,,mouse
+M006,macrophage,174,23.0,34.0,male,57.0,0.5964912280701754,mouse
+M006,oligodendrocyte,351,50.0,25.0,male,75.0,0.3333333333333333,mouse
+M006,oligodendrocyte precursor cell,79,15.0,14.0,male,29.0,0.4827586206896552,mouse
+M006,pericyte,27,4.0,1.0,male,5.0,,mouse
+M006,smooth muscle cell,2,0.0,0.0,male,0.0,,mouse
+M007,GABAergic neuron,1263,808.0,1352.0,male,2160.0,0.6259259259259259,mouse
+M007,astrocyte,1475,342.0,299.0,male,641.0,0.4664586583463339,mouse
+M007,endothelial cell,299,65.0,151.0,male,216.0,0.6990740740740741,mouse
+M007,glutamatergic neuron,6968,7999.0,1487.0,male,9486.0,0.1567573265865486,mouse
+M007,leptomeningeal cell,167,50.0,9.0,male,59.0,0.15254237288135594,mouse
+M007,macrophage,635,87.0,148.0,male,235.0,0.6297872340425532,mouse
+M007,oligodendrocyte,2156,306.0,173.0,male,479.0,0.36116910229645094,mouse
+M007,oligodendrocyte precursor cell,420,94.0,75.0,male,169.0,0.4437869822485207,mouse
+M007,pericyte,141,22.0,17.0,male,39.0,0.4358974358974359,mouse
+M007,smooth muscle cell,2,0.0,1.0,male,1.0,,mouse
+M007,unknown,19,3.0,7.0,male,10.0,,mouse
+M008,GABAergic neuron,2324,1442.0,2268.0,male,3710.0,0.6113207547169811,mouse
+M008,astrocyte,2121,395.0,293.0,male,688.0,0.4258720930232558,mouse
+M008,endothelial cell,382,71.0,167.0,male,238.0,0.7016806722689075,mouse
+M008,glutamatergic neuron,11919,12915.0,2474.0,male,15389.0,0.1607641822080707,mouse
+M008,leptomeningeal cell,287,50.0,6.0,male,56.0,0.10714285714285714,mouse
+M008,macrophage,1043,132.0,201.0,male,333.0,0.6036036036036037,mouse
+M008,oligodendrocyte,2646,332.0,130.0,male,462.0,0.2813852813852814,mouse
+M008,oligodendrocyte precursor cell,621,101.0,80.0,male,181.0,0.4419889502762431,mouse
+M008,pericyte,151,17.0,17.0,male,34.0,0.5,mouse
+M008,smooth muscle cell,1,0.0,1.0,male,1.0,,mouse
+M008,unknown,29,5.0,4.0,male,9.0,,mouse

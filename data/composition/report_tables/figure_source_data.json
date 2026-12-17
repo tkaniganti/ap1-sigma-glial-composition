@@ -1,0 +1,2812 @@
+{
+ "1": [
+  {
+   "figure": "1A",
+   "species": "human",
+   "value": 0.8159340659340659
+  },
+  {
+   "figure": "1A",
+   "species": "human",
+   "value": 0.8511530398322851
+  },
+  {
+   "figure": "1A",
+   "species": "human",
+   "value": 0.841248303934871
+  },
+  {
+   "figure": "1A",
+   "species": "human",
+   "value": 0.8891941391941391
+  },
+  {
+   "figure": "1A",
+   "species": "human",
+   "value": 0.9187675070028012
+  },
+  {
+   "figure": "1A",
+   "species": "human",
+   "value": 0.76
+  },
+  {
+   "figure": "1A",
+   "species": "human",
+   "value": 0.8082191780821918
+  },
+  {
+   "figure": "1A",
+   "species": "human",
+   "value": 0.8636685552407932
+  },
+  {
+   "figure": "1A",
+   "species": "human",
+   "value": 0.841796875
+  },
+  {
+   "figure": "1A",
+   "species": "human",
+   "value": 0.8473748473748474
+  },
+  {
+   "figure": "1A",
+   "species": "human",
+   "value": 0.9545570589737044
+  },
+  {
+   "figure": "1A",
+   "species": "human",
+   "value": 0.8348993288590604
+  },
+  {
+   "figure": "1A",
+   "species": "human",
+   "value": 0.8292220113851992
+  },
+  {
+   "figure": "1A",
+   "species": "macaque",
+   "value": 0.897489539748954
+  },
+  {
+   "figure": "1A",
+   "species": "macaque",
+   "value": 0.8678414096916299
+  },
+  {
+   "figure": "1A",
+   "species": "macaque",
+   "value": 0.8553092182030338
+  },
+  {
+   "figure": "1A",
+   "species": "zebrafish",
+   "value": 0.8571428571428571
+  },
+  {
+   "figure": "1A",
+   "species": "zebrafish",
+   "value": 0.8181818181818182
+  },
+  {
+   "figure": "1A",
+   "species": "zebrafish",
+   "value": 0.7592592592592593
+  },
+  {
+   "figure": "1A",
+   "species": "zebrafish",
+   "value": 0.7931034482758621
+  },
+  {
+   "figure": "1A",
+   "species": "mouse",
+   "value": 0.3647798742138364
+  },
+  {
+   "figure": "1A",
+   "species": "mouse",
+   "value": 0.3006993006993007
+  },
+  {
+   "figure": "1A",
+   "species": "mouse",
+   "value": 0.4222222222222222
+  },
+  {
+   "figure": "1A",
+   "species": "mouse",
+   "value": 0.3279445727482679
+  },
+  {
+   "figure": "1A",
+   "species": "mouse",
+   "value": 0.2984293193717277
+  },
+  {
+   "figure": "1A",
+   "species": "mouse",
+   "value": 0.3071593533487298
+  },
+  {
+   "figure": "1A",
+   "species": "mouse",
+   "value": 0.3405572755417956
+  },
+  {
+   "figure": "1A",
+   "species": "mouse",
+   "value": 0.4101796407185629
+  },
+  {
+   "figure": "1A",
+   "species": "mouse",
+   "value": 0.3770883054892601
+  },
+  {
+   "figure": "1A",
+   "species": "mouse",
+   "value": 0.3333333333333333
+  },
+  {
+   "figure": "1A",
+   "species": "mouse",
+   "value": 0.3611691022964509
+  },
+  {
+   "figure": "1A",
+   "species": "mouse",
+   "value": 0.2813852813852814
+  },
+  {
+   "figure": "1A",
+   "species": "mouse",
+   "value": 0.3532608695652174
+  },
+  {
+   "figure": "1A",
+   "species": "mouse",
+   "value": 0.3219696969696969
+  },
+  {
+   "figure": "1A",
+   "species": "rat",
+   "value": 0.2631578947368421
+  },
+  {
+   "figure": "1A",
+   "species": "rat",
+   "value": 0.2730496453900709
+  },
+  {
+   "figure": "1A",
+   "species": "rat",
+   "value": 0.2605042016806723
+  },
+  {
+   "figure": "1A",
+   "species": "rat",
+   "value": 0.2681992337164751
+  },
+  {
+   "figure": "1A",
+   "species": "rat",
+   "value": 0.1917808219178082
+  },
+  {
+   "figure": "1A",
+   "species": "rat",
+   "value": 0.2925531914893617
+  },
+  {
+   "figure": "1A",
+   "species": "rat",
+   "value": 0.2839506172839506
+  },
+  {
+   "figure": "1A",
+   "species": "rat",
+   "value": 0.2020905923344947
+  },
+  {
+   "figure": "1A",
+   "species": "rat",
+   "value": 0.2359550561797752
+  },
+  {
+   "figure": "1A",
+   "species": "rat",
+   "value": 0.3118811881188119
+  },
+  {
+   "figure": "1A",
+   "species": "rat",
+   "value": 0.1972789115646258
+  },
+  {
+   "figure": "1A",
+   "species": "rat",
+   "value": 0.289532293986637
+  },
+  {
+   "figure": "1A",
+   "species": "rat",
+   "value": 0.2653061224489796
+  },
+  {
+   "figure": "1A",
+   "species": "rat",
+   "value": 0.302158273381295
+  },
+  {
+   "figure": "1A",
+   "species": "rat",
+   "value": 0.2806324110671936
+  },
+  {
+   "figure": "1A",
+   "species": "rat",
+   "value": 0.2727272727272727
+  },
+  {
+   "figure": "1A",
+   "species": "rat",
+   "value": 0.3355048859934853
+  },
+  {
+   "figure": "1A",
+   "species": "rat",
+   "value": 0.2857142857142857
+  },
+  {
+   "figure": "1A",
+   "species": "rat",
+   "value": 0.3418803418803419
+  },
+  {
+   "figure": "1A",
+   "species": "rat",
+   "value": 0.1692307692307692
+  },
+  {
+   "figure": "1A",
+   "species": "rat",
+   "value": 0.2441860465116279
+  },
+  {
+   "figure": "1A",
+   "species": "rat",
+   "value": 0.2691292875989446
+  },
+  {
+   "figure": "1A",
+   "species": "rat",
+   "value": 0.1463414634146341
+  },
+  {
+   "figure": "1A",
+   "species": "rat",
+   "value": 0.24
+  },
+  {
+   "figure": "1A",
+   "species": "rat",
+   "value": 0.3117647058823529
+  },
+  {
+   "figure": "1A",
+   "species": "rat",
+   "value": 0.2236842105263158
+  },
+  {
+   "figure": "1A",
+   "species": "rat",
+   "value": 0.3356164383561644
+  },
+  {
+   "figure": "1A",
+   "species": "rat",
+   "value": 0.2537313432835821
+  },
+  {
+   "figure": "1A",
+   "species": "rat",
+   "value": 0.375
+  },
+  {
+   "figure": "1A",
+   "species": "rat",
+   "value": 0.2413793103448276
+  },
+  {
+   "figure": "1A",
+   "species": "rat",
+   "value": 0.2
+  },
+  {
+   "figure": "1A",
+   "species": "rat",
+   "value": 0.3473684210526316
+  },
+  {
+   "figure": "1A",
+   "species": "rat",
+   "value": 0.16
+  },
+  {
+   "figure": "1A",
+   "species": "rat",
+   "value": 0.2972972972972973
+  },
+  {
+   "figure": "1A",
+   "species": "rat",
+   "value": 0.1935483870967742
+  },
+  {
+   "figure": "1A",
+   "species": "rat",
+   "value": 0.268041237113402
+  },
+  {
+   "figure": "1B",
+   "species": "human",
+   "cell_class": "OPC",
+   "value": 0.5571428571428572
+  },
+  {
+   "figure": "1B",
+   "species": "human",
+   "cell_class": "OPC",
+   "value": 0.6766467065868264
+  },
+  {
+   "figure": "1B",
+   "species": "human",
+   "cell_class": "OPC",
+   "value": 0.5378151260504201
+  },
+  {
+   "figure": "1B",
+   "species": "human",
+   "cell_class": "OPC",
+   "value": 0.8292682926829268
+  },
+  {
+   "figure": "1B",
+   "species": "human",
+   "cell_class": "OPC",
+   "value": 0.9
+  },
+  {
+   "figure": "1B",
+   "species": "human",
+   "cell_class": "OPC",
+   "value": 0.6190476190476191
+  },
+  {
+   "figure": "1B",
+   "species": "human",
+   "cell_class": "OPC",
+   "value": 0.6439024390243903
+  },
+  {
+   "figure": "1B",
+   "species": "human",
+   "cell_class": "OPC",
+   "value": 0.66
+  },
+  {
+   "figure": "1B",
+   "species": "human",
+   "cell_class": "OPC",
+   "value": 0.5327868852459017
+  },
+  {
+   "figure": "1B",
+   "species": "human",
+   "cell_class": "OPC",
+   "value": 0.7537557152188112
+  },
+  {
+   "figure": "1B",
+   "species": "human",
+   "cell_class": "OPC",
+   "value": 0.6091954022988506
+  },
+  {
+   "figure": "1B",
+   "species": "human",
+   "cell_class": "OPC",
+   "value": 0.6274509803921569
+  },
+  {
+   "figure": "1B",
+   "species": "macaque",
+   "cell_class": "OPC",
+   "value": 0.7543859649122807
+  },
+  {
+   "figure": "1B",
+   "species": "macaque",
+   "cell_class": "OPC",
+   "value": 0.6637931034482759
+  },
+  {
+   "figure": "1B",
+   "species": "macaque",
+   "cell_class": "OPC",
+   "value": 0.6153846153846154
+  },
+  {
+   "figure": "1B",
+   "species": "mouse",
+   "cell_class": "OPC",
+   "value": 0.5116279069767442
+  },
+  {
+   "figure": "1B",
+   "species": "mouse",
+   "cell_class": "OPC",
+   "value": 0.4942528735632184
+  },
+  {
+   "figure": "1B",
+   "species": "mouse",
+   "cell_class": "OPC",
+   "value": 0.5263157894736842
+  },
+  {
+   "figure": "1B",
+   "species": "mouse",
+   "cell_class": "OPC",
+   "value": 0.4390243902439024
+  },
+  {
+   "figure": "1B",
+   "species": "mouse",
+   "cell_class": "OPC",
+   "value": 0.4609375
+  },
+  {
+   "figure": "1B",
+   "species": "mouse",
+   "cell_class": "OPC",
+   "value": 0.4678899082568807
+  },
+  {
+   "figure": "1B",
+   "species": "mouse",
+   "cell_class": "OPC",
+   "value": 0.4610778443113772
+  },
+  {
+   "figure": "1B",
+   "species": "mouse",
+   "cell_class": "OPC",
+   "value": 0.4846625766871165
+  },
+  {
+   "figure": "1B",
+   "species": "mouse",
+   "cell_class": "OPC",
+   "value": 0.4951456310679611
+  },
+  {
+   "figure": "1B",
+   "species": "mouse",
+   "cell_class": "OPC",
+   "value": 0.4827586206896552
+  },
+  {
+   "figure": "1B",
+   "species": "mouse",
+   "cell_class": "OPC",
+   "value": 0.4437869822485207
+  },
+  {
+   "figure": "1B",
+   "species": "mouse",
+   "cell_class": "OPC",
+   "value": 0.4419889502762431
+  },
+  {
+   "figure": "1B",
+   "species": "mouse",
+   "cell_class": "OPC",
+   "value": 0.4387351778656126
+  },
+  {
+   "figure": "1B",
+   "species": "mouse",
+   "cell_class": "OPC",
+   "value": 0.528
+  },
+  {
+   "figure": "1B",
+   "species": "rat",
+   "cell_class": "OPC",
+   "value": 0.2095238095238095
+  },
+  {
+   "figure": "1B",
+   "species": "rat",
+   "cell_class": "OPC",
+   "value": 0.2138364779874214
+  },
+  {
+   "figure": "1B",
+   "species": "rat",
+   "cell_class": "OPC",
+   "value": 0.2394366197183098
+  },
+  {
+   "figure": "1B",
+   "species": "rat",
+   "cell_class": "OPC",
+   "value": 0.2444444444444444
+  },
+  {
+   "figure": "1B",
+   "species": "rat",
+   "cell_class": "OPC",
+   "value": 0.2307692307692307
+  },
+  {
+   "figure": "1B",
+   "species": "rat",
+   "cell_class": "OPC",
+   "value": 0.2236842105263158
+  },
+  {
+   "figure": "1B",
+   "species": "rat",
+   "cell_class": "OPC",
+   "value": 0.219298245614035
+  },
+  {
+   "figure": "1B",
+   "species": "rat",
+   "cell_class": "OPC",
+   "value": 0.1824324324324324
+  },
+  {
+   "figure": "1B",
+   "species": "rat",
+   "cell_class": "OPC",
+   "value": 0.237410071942446
+  },
+  {
+   "figure": "1B",
+   "species": "rat",
+   "cell_class": "OPC",
+   "value": 0.247191011235955
+  },
+  {
+   "figure": "1B",
+   "species": "rat",
+   "cell_class": "OPC",
+   "value": 0.216867469879518
+  },
+  {
+   "figure": "1B",
+   "species": "rat",
+   "cell_class": "OPC",
+   "value": 0.2307692307692307
+  },
+  {
+   "figure": "1B",
+   "species": "rat",
+   "cell_class": "OPC",
+   "value": 0.2684563758389262
+  },
+  {
+   "figure": "1B",
+   "species": "rat",
+   "cell_class": "OPC",
+   "value": 0.3076923076923077
+  },
+  {
+   "figure": "1B",
+   "species": "rat",
+   "cell_class": "OPC",
+   "value": 0.2887323943661972
+  },
+  {
+   "figure": "1B",
+   "species": "rat",
+   "cell_class": "OPC",
+   "value": 0.2272727272727272
+  },
+  {
+   "figure": "1B",
+   "species": "rat",
+   "cell_class": "OPC",
+   "value": 0.25
+  },
+  {
+   "figure": "1B",
+   "species": "rat",
+   "cell_class": "OPC",
+   "value": 0.1578947368421052
+  },
+  {
+   "figure": "1B",
+   "species": "rat",
+   "cell_class": "OPC",
+   "value": 0.2738095238095238
+  },
+  {
+   "figure": "1B",
+   "species": "human",
+   "cell_class": "astrocyte",
+   "value": 0.8705882352941177
+  },
+  {
+   "figure": "1B",
+   "species": "human",
+   "cell_class": "astrocyte",
+   "value": 0.8256880733944955
+  },
+  {
+   "figure": "1B",
+   "species": "human",
+   "cell_class": "astrocyte",
+   "value": 0.8492462311557789
+  },
+  {
+   "figure": "1B",
+   "species": "human",
+   "cell_class": "astrocyte",
+   "value": 0.8558558558558559
+  },
+  {
+   "figure": "1B",
+   "species": "human",
+   "cell_class": "astrocyte",
+   "value": 0.9444444444444444
+  },
+  {
+   "figure": "1B",
+   "species": "human",
+   "cell_class": "astrocyte",
+   "value": 0.73
+  },
+  {
+   "figure": "1B",
+   "species": "human",
+   "cell_class": "astrocyte",
+   "value": 0.8611111111111112
+  },
+  {
+   "figure": "1B",
+   "species": "human",
+   "cell_class": "astrocyte",
+   "value": 0.8846830985915493
+  },
+  {
+   "figure": "1B",
+   "species": "human",
+   "cell_class": "astrocyte",
+   "value": 0.8088235294117647
+  },
+  {
+   "figure": "1B",
+   "species": "human",
+   "cell_class": "astrocyte",
+   "value": 0.8539823008849557
+  },
+  {
+   "figure": "1B",
+   "species": "human",
+   "cell_class": "astrocyte",
+   "value": 0.9677992449478126
+  },
+  {
+   "figure": "1B",
+   "species": "human",
+   "cell_class": "astrocyte",
+   "value": 0.9333333333333332
+  },
+  {
+   "figure": "1B",
+   "species": "human",
+   "cell_class": "astrocyte",
+   "value": 0.9154929577464788
+  },
+  {
+   "figure": "1B",
+   "species": "macaque",
+   "cell_class": "astrocyte",
+   "value": 0.9565217391304348
+  },
+  {
+   "figure": "1B",
+   "species": "macaque",
+   "cell_class": "astrocyte",
+   "value": 0.9414414414414416
+  },
+  {
+   "figure": "1B",
+   "species": "macaque",
+   "cell_class": "astrocyte",
+   "value": 0.85
+  },
+  {
+   "figure": "1B",
+   "species": "zebrafish",
+   "cell_class": "astrocyte",
+   "value": 0.839622641509434
+  },
+  {
+   "figure": "1B",
+   "species": "zebrafish",
+   "cell_class": "astrocyte",
+   "value": 0.8668639053254438
+  },
+  {
+   "figure": "1B",
+   "species": "zebrafish",
+   "cell_class": "astrocyte",
+   "value": 0.9523809523809524
+  },
+  {
+   "figure": "1B",
+   "species": "zebrafish",
+   "cell_class": "astrocyte",
+   "value": 0.8433734939759037
+  },
+  {
+   "figure": "1B",
+   "species": "zebrafish",
+   "cell_class": "astrocyte",
+   "value": 0.8269230769230769
+  },
+  {
+   "figure": "1B",
+   "species": "zebrafish",
+   "cell_class": "astrocyte",
+   "value": 0.6818181818181818
+  },
+  {
+   "figure": "1B",
+   "species": "zebrafish",
+   "cell_class": "astrocyte",
+   "value": 0.9347826086956522
+  },
+  {
+   "figure": "1B",
+   "species": "zebrafish",
+   "cell_class": "astrocyte",
+   "value": 0.8611111111111112
+  },
+  {
+   "figure": "1B",
+   "species": "zebrafish",
+   "cell_class": "astrocyte",
+   "value": 0.7706422018348624
+  },
+  {
+   "figure": "1B",
+   "species": "zebrafish",
+   "cell_class": "astrocyte",
+   "value": 0.8171428571428572
+  },
+  {
+   "figure": "1B",
+   "species": "zebrafish",
+   "cell_class": "astrocyte",
+   "value": 0.7730769230769231
+  },
+  {
+   "figure": "1B",
+   "species": "zebrafish",
+   "cell_class": "astrocyte",
+   "value": 0.8146341463414634
+  },
+  {
+   "figure": "1B",
+   "species": "zebrafish",
+   "cell_class": "astrocyte",
+   "value": 0.875
+  },
+  {
+   "figure": "1B",
+   "species": "zebrafish",
+   "cell_class": "astrocyte",
+   "value": 0.6363636363636364
+  },
+  {
+   "figure": "1B",
+   "species": "mouse",
+   "cell_class": "astrocyte",
+   "value": 0.533442088091354
+  },
+  {
+   "figure": "1B",
+   "species": "mouse",
+   "cell_class": "astrocyte",
+   "value": 0.5210280373831776
+  },
+  {
+   "figure": "1B",
+   "species": "mouse",
+   "cell_class": "astrocyte",
+   "value": 0.5956580732700135
+  },
+  {
+   "figure": "1B",
+   "species": "mouse",
+   "cell_class": "astrocyte",
+   "value": 0.5595238095238095
+  },
+  {
+   "figure": "1B",
+   "species": "mouse",
+   "cell_class": "astrocyte",
+   "value": 0.5264187866927593
+  },
+  {
+   "figure": "1B",
+   "species": "mouse",
+   "cell_class": "astrocyte",
+   "value": 0.4971428571428571
+  },
+  {
+   "figure": "1B",
+   "species": "mouse",
+   "cell_class": "astrocyte",
+   "value": 0.5087412587412588
+  },
+  {
+   "figure": "1B",
+   "species": "mouse",
+   "cell_class": "astrocyte",
+   "value": 0.5083207261724659
+  },
+  {
+   "figure": "1B",
+   "species": "mouse",
+   "cell_class": "astrocyte",
+   "value": 0.4676056338028169
+  },
+  {
+   "figure": "1B",
+   "species": "mouse",
+   "cell_class": "astrocyte",
+   "value": 0.528169014084507
+  },
+  {
+   "figure": "1B",
+   "species": "mouse",
+   "cell_class": "astrocyte",
+   "value": 0.4664586583463339
+  },
+  {
+   "figure": "1B",
+   "species": "mouse",
+   "cell_class": "astrocyte",
+   "value": 0.4258720930232558
+  },
+  {
+   "figure": "1B",
+   "species": "mouse",
+   "cell_class": "astrocyte",
+   "value": 0.3972310969116081
+  },
+  {
+   "figure": "1B",
+   "species": "mouse",
+   "cell_class": "astrocyte",
+   "value": 0.4335664335664335
+  },
+  {
+   "figure": "1B",
+   "species": "rat",
+   "cell_class": "astrocyte",
+   "value": 0.1495327102803738
+  },
+  {
+   "figure": "1B",
+   "species": "rat",
+   "cell_class": "astrocyte",
+   "value": 0.135
+  },
+  {
+   "figure": "1B",
+   "species": "rat",
+   "cell_class": "astrocyte",
+   "value": 0.1967213114754098
+  },
+  {
+   "figure": "1B",
+   "species": "rat",
+   "cell_class": "astrocyte",
+   "value": 0.1967213114754098
+  },
+  {
+   "figure": "1B",
+   "species": "rat",
+   "cell_class": "astrocyte",
+   "value": 0.1818181818181818
+  },
+  {
+   "figure": "1B",
+   "species": "rat",
+   "cell_class": "astrocyte",
+   "value": 0.2317073170731707
+  },
+  {
+   "figure": "1B",
+   "species": "rat",
+   "cell_class": "astrocyte",
+   "value": 0.1726190476190476
+  },
+  {
+   "figure": "1B",
+   "species": "rat",
+   "cell_class": "astrocyte",
+   "value": 0.157556270096463
+  },
+  {
+   "figure": "1B",
+   "species": "rat",
+   "cell_class": "astrocyte",
+   "value": 0.16015625
+  },
+  {
+   "figure": "1B",
+   "species": "rat",
+   "cell_class": "astrocyte",
+   "value": 0.25625
+  },
+  {
+   "figure": "1B",
+   "species": "rat",
+   "cell_class": "astrocyte",
+   "value": 0.1138211382113821
+  },
+  {
+   "figure": "1B",
+   "species": "rat",
+   "cell_class": "astrocyte",
+   "value": 0.2026726057906459
+  },
+  {
+   "figure": "1B",
+   "species": "rat",
+   "cell_class": "astrocyte",
+   "value": 0.2049180327868852
+  },
+  {
+   "figure": "1B",
+   "species": "rat",
+   "cell_class": "astrocyte",
+   "value": 0.1959459459459459
+  },
+  {
+   "figure": "1B",
+   "species": "rat",
+   "cell_class": "astrocyte",
+   "value": 0.1728395061728395
+  },
+  {
+   "figure": "1B",
+   "species": "rat",
+   "cell_class": "astrocyte",
+   "value": 0.1802575107296137
+  },
+  {
+   "figure": "1B",
+   "species": "rat",
+   "cell_class": "astrocyte",
+   "value": 0.1987951807228915
+  },
+  {
+   "figure": "1B",
+   "species": "rat",
+   "cell_class": "astrocyte",
+   "value": 0.1046511627906976
+  },
+  {
+   "figure": "1B",
+   "species": "rat",
+   "cell_class": "astrocyte",
+   "value": 0.2681992337164751
+  },
+  {
+   "figure": "1B",
+   "species": "rat",
+   "cell_class": "astrocyte",
+   "value": 0.2
+  },
+  {
+   "figure": "1B",
+   "species": "rat",
+   "cell_class": "astrocyte",
+   "value": 0.1282051282051282
+  },
+  {
+   "figure": "1B",
+   "species": "rat",
+   "cell_class": "astrocyte",
+   "value": 0.037037037037037
+  },
+  {
+   "figure": "1B",
+   "species": "rat",
+   "cell_class": "astrocyte",
+   "value": 0.2121212121212121
+  },
+  {
+   "figure": "1B",
+   "species": "rat",
+   "cell_class": "astrocyte",
+   "value": 0.1304347826086956
+  },
+  {
+   "figure": "1B",
+   "species": "rat",
+   "cell_class": "astrocyte",
+   "value": 0.131578947368421
+  },
+  {
+   "figure": "1B",
+   "species": "rat",
+   "cell_class": "astrocyte",
+   "value": 0.238095238095238
+  },
+  {
+   "figure": "1B",
+   "species": "rat",
+   "cell_class": "astrocyte",
+   "value": 0.1525423728813559
+  },
+  {
+   "figure": "1B",
+   "species": "rat",
+   "cell_class": "astrocyte",
+   "value": 0.2075471698113207
+  },
+  {
+   "figure": "1B",
+   "species": "rat",
+   "cell_class": "astrocyte",
+   "value": 0.2
+  },
+  {
+   "figure": "1B",
+   "species": "rat",
+   "cell_class": "astrocyte",
+   "value": 0.3142857142857143
+  },
+  {
+   "figure": "1B",
+   "species": "rat",
+   "cell_class": "astrocyte",
+   "value": 0.0666666666666666
+  },
+  {
+   "figure": "1B",
+   "species": "rat",
+   "cell_class": "astrocyte",
+   "value": 0.1944444444444444
+  },
+  {
+   "figure": "1B",
+   "species": "rat",
+   "cell_class": "astrocyte",
+   "value": 0.1904761904761904
+  },
+  {
+   "figure": "1B",
+   "species": "rat",
+   "cell_class": "astrocyte",
+   "value": 0.2352941176470588
+  },
+  {
+   "figure": "1B",
+   "species": "human",
+   "cell_class": "oligodendrocyte",
+   "value": 0.8159340659340659
+  },
+  {
+   "figure": "1B",
+   "species": "human",
+   "cell_class": "oligodendrocyte",
+   "value": 0.8511530398322851
+  },
+  {
+   "figure": "1B",
+   "species": "human",
+   "cell_class": "oligodendrocyte",
+   "value": 0.841248303934871
+  },
+  {
+   "figure": "1B",
+   "species": "human",
+   "cell_class": "oligodendrocyte",
+   "value": 0.8891941391941391
+  },
+  {
+   "figure": "1B",
+   "species": "human",
+   "cell_class": "oligodendrocyte",
+   "value": 0.9187675070028012
+  },
+  {
+   "figure": "1B",
+   "species": "human",
+   "cell_class": "oligodendrocyte",
+   "value": 0.76
+  },
+  {
+   "figure": "1B",
+   "species": "human",
+   "cell_class": "oligodendrocyte",
+   "value": 0.8082191780821918
+  },
+  {
+   "figure": "1B",
+   "species": "human",
+   "cell_class": "oligodendrocyte",
+   "value": 0.8636685552407932
+  },
+  {
+   "figure": "1B",
+   "species": "human",
+   "cell_class": "oligodendrocyte",
+   "value": 0.841796875
+  },
+  {
+   "figure": "1B",
+   "species": "human",
+   "cell_class": "oligodendrocyte",
+   "value": 0.8473748473748474
+  },
+  {
+   "figure": "1B",
+   "species": "human",
+   "cell_class": "oligodendrocyte",
+   "value": 0.9545570589737044
+  },
+  {
+   "figure": "1B",
+   "species": "human",
+   "cell_class": "oligodendrocyte",
+   "value": 0.8348993288590604
+  },
+  {
+   "figure": "1B",
+   "species": "human",
+   "cell_class": "oligodendrocyte",
+   "value": 0.8292220113851992
+  },
+  {
+   "figure": "1B",
+   "species": "macaque",
+   "cell_class": "oligodendrocyte",
+   "value": 0.897489539748954
+  },
+  {
+   "figure": "1B",
+   "species": "macaque",
+   "cell_class": "oligodendrocyte",
+   "value": 0.8678414096916299
+  },
+  {
+   "figure": "1B",
+   "species": "macaque",
+   "cell_class": "oligodendrocyte",
+   "value": 0.8553092182030338
+  },
+  {
+   "figure": "1B",
+   "species": "zebrafish",
+   "cell_class": "oligodendrocyte",
+   "value": 0.8571428571428571
+  },
+  {
+   "figure": "1B",
+   "species": "zebrafish",
+   "cell_class": "oligodendrocyte",
+   "value": 0.8181818181818182
+  },
+  {
+   "figure": "1B",
+   "species": "zebrafish",
+   "cell_class": "oligodendrocyte",
+   "value": 0.7592592592592593
+  },
+  {
+   "figure": "1B",
+   "species": "zebrafish",
+   "cell_class": "oligodendrocyte",
+   "value": 0.7931034482758621
+  },
+  {
+   "figure": "1B",
+   "species": "mouse",
+   "cell_class": "oligodendrocyte",
+   "value": 0.3647798742138364
+  },
+  {
+   "figure": "1B",
+   "species": "mouse",
+   "cell_class": "oligodendrocyte",
+   "value": 0.3006993006993007
+  },
+  {
+   "figure": "1B",
+   "species": "mouse",
+   "cell_class": "oligodendrocyte",
+   "value": 0.4222222222222222
+  },
+  {
+   "figure": "1B",
+   "species": "mouse",
+   "cell_class": "oligodendrocyte",
+   "value": 0.3279445727482679
+  },
+  {
+   "figure": "1B",
+   "species": "mouse",
+   "cell_class": "oligodendrocyte",
+   "value": 0.2984293193717277
+  },
+  {
+   "figure": "1B",
+   "species": "mouse",
+   "cell_class": "oligodendrocyte",
+   "value": 0.3071593533487298
+  },
+  {
+   "figure": "1B",
+   "species": "mouse",
+   "cell_class": "oligodendrocyte",
+   "value": 0.3405572755417956
+  },
+  {
+   "figure": "1B",
+   "species": "mouse",
+   "cell_class": "oligodendrocyte",
+   "value": 0.4101796407185629
+  },
+  {
+   "figure": "1B",
+   "species": "mouse",
+   "cell_class": "oligodendrocyte",
+   "value": 0.3770883054892601
+  },
+  {
+   "figure": "1B",
+   "species": "mouse",
+   "cell_class": "oligodendrocyte",
+   "value": 0.3333333333333333
+  },
+  {
+   "figure": "1B",
+   "species": "mouse",
+   "cell_class": "oligodendrocyte",
+   "value": 0.3611691022964509
+  },
+  {
+   "figure": "1B",
+   "species": "mouse",
+   "cell_class": "oligodendrocyte",
+   "value": 0.2813852813852814
+  },
+  {
+   "figure": "1B",
+   "species": "mouse",
+   "cell_class": "oligodendrocyte",
+   "value": 0.3532608695652174
+  },
+  {
+   "figure": "1B",
+   "species": "mouse",
+   "cell_class": "oligodendrocyte",
+   "value": 0.3219696969696969
+  },
+  {
+   "figure": "1B",
+   "species": "rat",
+   "cell_class": "oligodendrocyte",
+   "value": 0.2631578947368421
+  },
+  {
+   "figure": "1B",
+   "species": "rat",
+   "cell_class": "oligodendrocyte",
+   "value": 0.2730496453900709
+  },
+  {
+   "figure": "1B",
+   "species": "rat",
+   "cell_class": "oligodendrocyte",
+   "value": 0.2605042016806723
+  },
+  {
+   "figure": "1B",
+   "species": "rat",
+   "cell_class": "oligodendrocyte",
+   "value": 0.2681992337164751
+  },
+  {
+   "figure": "1B",
+   "species": "rat",
+   "cell_class": "oligodendrocyte",
+   "value": 0.1917808219178082
+  },
+  {
+   "figure": "1B",
+   "species": "rat",
+   "cell_class": "oligodendrocyte",
+   "value": 0.2925531914893617
+  },
+  {
+   "figure": "1B",
+   "species": "rat",
+   "cell_class": "oligodendrocyte",
+   "value": 0.2839506172839506
+  },
+  {
+   "figure": "1B",
+   "species": "rat",
+   "cell_class": "oligodendrocyte",
+   "value": 0.2020905923344947
+  },
+  {
+   "figure": "1B",
+   "species": "rat",
+   "cell_class": "oligodendrocyte",
+   "value": 0.2359550561797752
+  },
+  {
+   "figure": "1B",
+   "species": "rat",
+   "cell_class": "oligodendrocyte",
+   "value": 0.3118811881188119
+  },
+  {
+   "figure": "1B",
+   "species": "rat",
+   "cell_class": "oligodendrocyte",
+   "value": 0.1972789115646258
+  },
+  {
+   "figure": "1B",
+   "species": "rat",
+   "cell_class": "oligodendrocyte",
+   "value": 0.289532293986637
+  },
+  {
+   "figure": "1B",
+   "species": "rat",
+   "cell_class": "oligodendrocyte",
+   "value": 0.2653061224489796
+  },
+  {
+   "figure": "1B",
+   "species": "rat",
+   "cell_class": "oligodendrocyte",
+   "value": 0.302158273381295
+  },
+  {
+   "figure": "1B",
+   "species": "rat",
+   "cell_class": "oligodendrocyte",
+   "value": 0.2806324110671936
+  },
+  {
+   "figure": "1B",
+   "species": "rat",
+   "cell_class": "oligodendrocyte",
+   "value": 0.2727272727272727
+  },
+  {
+   "figure": "1B",
+   "species": "rat",
+   "cell_class": "oligodendrocyte",
+   "value": 0.3355048859934853
+  },
+  {
+   "figure": "1B",
+   "species": "rat",
+   "cell_class": "oligodendrocyte",
+   "value": 0.2857142857142857
+  },
+  {
+   "figure": "1B",
+   "species": "rat",
+   "cell_class": "oligodendrocyte",
+   "value": 0.3418803418803419
+  },
+  {
+   "figure": "1B",
+   "species": "rat",
+   "cell_class": "oligodendrocyte",
+   "value": 0.1692307692307692
+  },
+  {
+   "figure": "1B",
+   "species": "rat",
+   "cell_class": "oligodendrocyte",
+   "value": 0.2441860465116279
+  },
+  {
+   "figure": "1B",
+   "species": "rat",
+   "cell_class": "oligodendrocyte",
+   "value": 0.2691292875989446
+  },
+  {
+   "figure": "1B",
+   "species": "rat",
+   "cell_class": "oligodendrocyte",
+   "value": 0.1463414634146341
+  },
+  {
+   "figure": "1B",
+   "species": "rat",
+   "cell_class": "oligodendrocyte",
+   "value": 0.24
+  },
+  {
+   "figure": "1B",
+   "species": "rat",
+   "cell_class": "oligodendrocyte",
+   "value": 0.3117647058823529
+  },
+  {
+   "figure": "1B",
+   "species": "rat",
+   "cell_class": "oligodendrocyte",
+   "value": 0.2236842105263158
+  },
+  {
+   "figure": "1B",
+   "species": "rat",
+   "cell_class": "oligodendrocyte",
+   "value": 0.3356164383561644
+  },
+  {
+   "figure": "1B",
+   "species": "rat",
+   "cell_class": "oligodendrocyte",
+   "value": 0.2537313432835821
+  },
+  {
+   "figure": "1B",
+   "species": "rat",
+   "cell_class": "oligodendrocyte",
+   "value": 0.375
+  },
+  {
+   "figure": "1B",
+   "species": "rat",
+   "cell_class": "oligodendrocyte",
+   "value": 0.2413793103448276
+  },
+  {
+   "figure": "1B",
+   "species": "rat",
+   "cell_class": "oligodendrocyte",
+   "value": 0.2
+  },
+  {
+   "figure": "1B",
+   "species": "rat",
+   "cell_class": "oligodendrocyte",
+   "value": 0.3473684210526316
+  },
+  {
+   "figure": "1B",
+   "species": "rat",
+   "cell_class": "oligodendrocyte",
+   "value": 0.16
+  },
+  {
+   "figure": "1B",
+   "species": "rat",
+   "cell_class": "oligodendrocyte",
+   "value": 0.2972972972972973
+  },
+  {
+   "figure": "1B",
+   "species": "rat",
+   "cell_class": "oligodendrocyte",
+   "value": 0.1935483870967742
+  },
+  {
+   "figure": "1B",
+   "species": "rat",
+   "cell_class": "oligodendrocyte",
+   "value": 0.268041237113402
+  }
+ ],
+ "2": [
+  {
+   "figure": "2",
+   "species": "human",
+   "dataset": "Siletti",
+   "region": "temporal cortex",
+   "unit": "H18.30.002",
+   "OPC": 0.6439024390243903,
+   "oligodendrocyte": 0.8636685552407932,
+   "difference": 0.21976611621640296
+  },
+  {
+   "figure": "2",
+   "species": "human",
+   "dataset": "Siletti",
+   "region": "temporal cortex",
+   "unit": "H19.30.001",
+   "OPC": 0.66,
+   "oligodendrocyte": 0.841796875,
+   "difference": 0.18179687499999997
+  },
+  {
+   "figure": "2",
+   "species": "human",
+   "dataset": "Siletti",
+   "region": "temporal cortex",
+   "unit": "H19.30.002",
+   "OPC": 0.5327868852459017,
+   "oligodendrocyte": 0.8473748473748474,
+   "difference": 0.3145879621289457
+  },
+  {
+   "figure": "2",
+   "species": "macaque",
+   "dataset": "Jorstad MTG",
+   "region": "temporal cortex",
+   "unit": "Q19.26.010",
+   "OPC": 0.7543859649122807,
+   "oligodendrocyte": 0.897489539748954,
+   "difference": 0.14310357483667324
+  },
+  {
+   "figure": "2",
+   "species": "macaque",
+   "dataset": "Jorstad MTG",
+   "region": "temporal cortex",
+   "unit": "Q19.26.011",
+   "OPC": 0.6637931034482759,
+   "oligodendrocyte": 0.8678414096916299,
+   "difference": 0.20404830624335402
+  },
+  {
+   "figure": "2",
+   "species": "macaque",
+   "dataset": "Jorstad MTG",
+   "region": "temporal cortex",
+   "unit": "Q19.26.015",
+   "OPC": 0.6153846153846154,
+   "oligodendrocyte": 0.8553092182030338,
+   "difference": 0.23992460281841843
+  },
+  {
+   "figure": "2",
+   "species": "human",
+   "dataset": "Siletti",
+   "region": "primary motor cortex",
+   "unit": "H18.30.001",
+   "OPC": 0.8292682926829268,
+   "oligodendrocyte": 0.8891941391941391,
+   "difference": 0.059925846511212355
+  },
+  {
+   "figure": "2",
+   "species": "human",
+   "dataset": "Siletti",
+   "region": "primary motor cortex",
+   "unit": "H18.30.002",
+   "OPC": 0.9,
+   "oligodendrocyte": 0.9187675070028012,
+   "difference": 0.018767507002801165
+  },
+  {
+   "figure": "2",
+   "species": "human",
+   "dataset": "Siletti",
+   "region": "primary motor cortex",
+   "unit": "H19.30.002",
+   "OPC": 0.6190476190476191,
+   "oligodendrocyte": 0.8082191780821918,
+   "difference": 0.18917155903457272
+  },
+  {
+   "figure": "2",
+   "species": "mouse",
+   "dataset": "BICCN M1",
+   "region": "primary motor cortex",
+   "unit": "F003",
+   "OPC": 0.5116279069767442,
+   "oligodendrocyte": 0.3647798742138364,
+   "difference": -0.1468480327629078
+  },
+  {
+   "figure": "2",
+   "species": "mouse",
+   "dataset": "BICCN M1",
+   "region": "primary motor cortex",
+   "unit": "F004",
+   "OPC": 0.4942528735632184,
+   "oligodendrocyte": 0.3006993006993007,
+   "difference": -0.19355357286391772
+  },
+  {
+   "figure": "2",
+   "species": "mouse",
+   "dataset": "BICCN M1",
+   "region": "primary motor cortex",
+   "unit": "F005",
+   "OPC": 0.5263157894736842,
+   "oligodendrocyte": 0.4222222222222222,
+   "difference": -0.10409356725146196
+  },
+  {
+   "figure": "2",
+   "species": "mouse",
+   "dataset": "BICCN M1",
+   "region": "primary motor cortex",
+   "unit": "F006",
+   "OPC": 0.4390243902439024,
+   "oligodendrocyte": 0.3279445727482679,
+   "difference": -0.1110798174956345
+  },
+  {
+   "figure": "2",
+   "species": "mouse",
+   "dataset": "BICCN M1",
+   "region": "primary motor cortex",
+   "unit": "F007",
+   "OPC": 0.4609375,
+   "oligodendrocyte": 0.2984293193717277,
+   "difference": -0.16250818062827233
+  },
+  {
+   "figure": "2",
+   "species": "mouse",
+   "dataset": "BICCN M1",
+   "region": "primary motor cortex",
+   "unit": "F008",
+   "OPC": 0.4678899082568807,
+   "oligodendrocyte": 0.3071593533487298,
+   "difference": -0.1607305549081509
+  },
+  {
+   "figure": "2",
+   "species": "mouse",
+   "dataset": "BICCN M1",
+   "region": "primary motor cortex",
+   "unit": "M002",
+   "OPC": 0.4610778443113772,
+   "oligodendrocyte": 0.3405572755417956,
+   "difference": -0.12052056876958162
+  },
+  {
+   "figure": "2",
+   "species": "mouse",
+   "dataset": "BICCN M1",
+   "region": "primary motor cortex",
+   "unit": "M003",
+   "OPC": 0.4846625766871165,
+   "oligodendrocyte": 0.4101796407185629,
+   "difference": -0.0744829359685536
+  },
+  {
+   "figure": "2",
+   "species": "mouse",
+   "dataset": "BICCN M1",
+   "region": "primary motor cortex",
+   "unit": "M004",
+   "OPC": 0.4951456310679611,
+   "oligodendrocyte": 0.3770883054892601,
+   "difference": -0.11805732557870102
+  },
+  {
+   "figure": "2",
+   "species": "mouse",
+   "dataset": "BICCN M1",
+   "region": "primary motor cortex",
+   "unit": "M006",
+   "OPC": 0.4827586206896552,
+   "oligodendrocyte": 0.3333333333333333,
+   "difference": -0.14942528735632188
+  },
+  {
+   "figure": "2",
+   "species": "mouse",
+   "dataset": "BICCN M1",
+   "region": "primary motor cortex",
+   "unit": "M007",
+   "OPC": 0.4437869822485207,
+   "oligodendrocyte": 0.3611691022964509,
+   "difference": -0.08261787995206982
+  },
+  {
+   "figure": "2",
+   "species": "mouse",
+   "dataset": "BICCN M1",
+   "region": "primary motor cortex",
+   "unit": "M008",
+   "OPC": 0.4419889502762431,
+   "oligodendrocyte": 0.2813852813852814,
+   "difference": -0.16060366889096167
+  },
+  {
+   "figure": "2",
+   "species": "human",
+   "dataset": "Siletti",
+   "region": "amygdala",
+   "unit": "H18.30.002",
+   "OPC": 0.7537557152188112,
+   "oligodendrocyte": 0.9545570589737044,
+   "difference": 0.2008013437548931
+  },
+  {
+   "figure": "2",
+   "species": "human",
+   "dataset": "Siletti",
+   "region": "amygdala",
+   "unit": "H19.30.001",
+   "OPC": 0.6091954022988506,
+   "oligodendrocyte": 0.8348993288590604,
+   "difference": 0.22570392656020977
+  },
+  {
+   "figure": "2",
+   "species": "human",
+   "dataset": "Siletti",
+   "region": "amygdala",
+   "unit": "H19.30.002",
+   "OPC": 0.6274509803921569,
+   "oligodendrocyte": 0.8292220113851992,
+   "difference": 0.2017710309930424
+  },
+  {
+   "figure": "2",
+   "species": "rat",
+   "dataset": "Outbred rat amygdala",
+   "region": "amygdala",
+   "unit": "933000120138414",
+   "OPC": 0.2095238095238095,
+   "oligodendrocyte": 0.2631578947368421,
+   "difference": 0.05363408521303259
+  },
+  {
+   "figure": "2",
+   "species": "rat",
+   "dataset": "Outbred rat amygdala",
+   "region": "amygdala",
+   "unit": "933000120138586",
+   "OPC": 0.2138364779874214,
+   "oligodendrocyte": 0.2730496453900709,
+   "difference": 0.059213167402649536
+  },
+  {
+   "figure": "2",
+   "species": "rat",
+   "dataset": "Outbred rat amygdala",
+   "region": "amygdala",
+   "unit": "933000120138592",
+   "OPC": 0.2394366197183098,
+   "oligodendrocyte": 0.2605042016806723,
+   "difference": 0.021067581962362497
+  },
+  {
+   "figure": "2",
+   "species": "rat",
+   "dataset": "Outbred rat amygdala",
+   "region": "amygdala",
+   "unit": "933000120138609",
+   "OPC": 0.2444444444444444,
+   "oligodendrocyte": 0.2681992337164751,
+   "difference": 0.023754789272030674
+  },
+  {
+   "figure": "2",
+   "species": "rat",
+   "dataset": "Outbred rat amygdala",
+   "region": "amygdala",
+   "unit": "933000120138730",
+   "OPC": 0.2307692307692307,
+   "oligodendrocyte": 0.1917808219178082,
+   "difference": -0.03898840885142249
+  },
+  {
+   "figure": "2",
+   "species": "rat",
+   "dataset": "Outbred rat amygdala",
+   "region": "amygdala",
+   "unit": "933000320045674",
+   "OPC": 0.2236842105263158,
+   "oligodendrocyte": 0.2925531914893617,
+   "difference": 0.06886898096304592
+  },
+  {
+   "figure": "2",
+   "species": "rat",
+   "dataset": "Outbred rat amygdala",
+   "region": "amygdala",
+   "unit": "933000320046077",
+   "OPC": 0.219298245614035,
+   "oligodendrocyte": 0.2839506172839506,
+   "difference": 0.06465237166991561
+  },
+  {
+   "figure": "2",
+   "species": "rat",
+   "dataset": "Outbred rat amygdala",
+   "region": "amygdala",
+   "unit": "933000320046084",
+   "OPC": 0.1824324324324324,
+   "oligodendrocyte": 0.2020905923344947,
+   "difference": 0.019658159902062294
+  },
+  {
+   "figure": "2",
+   "species": "rat",
+   "dataset": "Outbred rat amygdala",
+   "region": "amygdala",
+   "unit": "933000320046549",
+   "OPC": 0.237410071942446,
+   "oligodendrocyte": 0.2359550561797752,
+   "difference": -0.0014550157626708193
+  },
+  {
+   "figure": "2",
+   "species": "rat",
+   "dataset": "Outbred rat amygdala",
+   "region": "amygdala",
+   "unit": "933000320046609",
+   "OPC": 0.247191011235955,
+   "oligodendrocyte": 0.3118811881188119,
+   "difference": 0.06469017688285689
+  },
+  {
+   "figure": "2",
+   "species": "rat",
+   "dataset": "Outbred rat amygdala",
+   "region": "amygdala",
+   "unit": "933000320046621",
+   "OPC": 0.216867469879518,
+   "oligodendrocyte": 0.1972789115646258,
+   "difference": -0.0195885583148922
+  },
+  {
+   "figure": "2",
+   "species": "rat",
+   "dataset": "Outbred rat amygdala",
+   "region": "amygdala",
+   "unit": "933000320046625",
+   "OPC": 0.2307692307692307,
+   "oligodendrocyte": 0.289532293986637,
+   "difference": 0.05876306321740629
+  },
+  {
+   "figure": "2",
+   "species": "rat",
+   "dataset": "Outbred rat amygdala",
+   "region": "amygdala",
+   "unit": "933000320047001",
+   "OPC": 0.2684563758389262,
+   "oligodendrocyte": 0.2653061224489796,
+   "difference": -0.003150253389946567
+  },
+  {
+   "figure": "2",
+   "species": "rat",
+   "dataset": "Outbred rat amygdala",
+   "region": "amygdala",
+   "unit": "933000320047104",
+   "OPC": 0.3076923076923077,
+   "oligodendrocyte": 0.302158273381295,
+   "difference": -0.005534034311012737
+  },
+  {
+   "figure": "2",
+   "species": "rat",
+   "dataset": "Outbred rat amygdala",
+   "region": "amygdala",
+   "unit": "933000320047132",
+   "OPC": 0.2887323943661972,
+   "oligodendrocyte": 0.2806324110671936,
+   "difference": -0.008099983299003577
+  },
+  {
+   "figure": "2",
+   "species": "rat",
+   "dataset": "Outbred rat amygdala",
+   "region": "amygdala",
+   "unit": "933000320047225",
+   "OPC": 0.2272727272727272,
+   "oligodendrocyte": 0.2727272727272727,
+   "difference": 0.0454545454545455
+  },
+  {
+   "figure": "2",
+   "species": "rat",
+   "dataset": "Outbred rat amygdala",
+   "region": "amygdala",
+   "unit": "933000320047328",
+   "OPC": 0.25,
+   "oligodendrocyte": 0.3355048859934853,
+   "difference": 0.08550488599348532
+  },
+  {
+   "figure": "2",
+   "species": "rat",
+   "dataset": "Outbred rat amygdala",
+   "region": "amygdala",
+   "unit": "933000320186801",
+   "OPC": 0.1578947368421052,
+   "oligodendrocyte": 0.2857142857142857,
+   "difference": 0.1278195488721805
+  },
+  {
+   "figure": "2",
+   "species": "rat",
+   "dataset": "Outbred rat amygdala",
+   "region": "amygdala",
+   "unit": "933000320186802",
+   "OPC": 0.2738095238095238,
+   "oligodendrocyte": 0.3418803418803419,
+   "difference": 0.0680708180708181
+  }
+ ],
+ "3": [
+  {
+   "figure": "3",
+   "cell_class": "OPC",
+   "species": "human",
+   "value": 0.7537557152188112
+  },
+  {
+   "figure": "3",
+   "cell_class": "OPC",
+   "species": "human",
+   "value": 0.6091954022988506
+  },
+  {
+   "figure": "3",
+   "cell_class": "OPC",
+   "species": "human",
+   "value": 0.6274509803921569
+  },
+  {
+   "figure": "3",
+   "cell_class": "OPC",
+   "species": "rat",
+   "value": 0.2095238095238095
+  },
+  {
+   "figure": "3",
+   "cell_class": "OPC",
+   "species": "rat",
+   "value": 0.2138364779874214
+  },
+  {
+   "figure": "3",
+   "cell_class": "OPC",
+   "species": "rat",
+   "value": 0.2394366197183098
+  },
+  {
+   "figure": "3",
+   "cell_class": "OPC",
+   "species": "rat",
+   "value": 0.2444444444444444
+  },
+  {
+   "figure": "3",
+   "cell_class": "OPC",
+   "species": "rat",
+   "value": 0.2307692307692307
+  },
+  {
+   "figure": "3",
+   "cell_class": "OPC",
+   "species": "rat",
+   "value": 0.2236842105263158
+  },
+  {
+   "figure": "3",
+   "cell_class": "OPC",
+   "species": "rat",
+   "value": 0.219298245614035
+  },
+  {
+   "figure": "3",
+   "cell_class": "OPC",
+   "species": "rat",
+   "value": 0.1824324324324324
+  },
+  {
+   "figure": "3",
+   "cell_class": "OPC",
+   "species": "rat",
+   "value": 0.237410071942446
+  },
+  {
+   "figure": "3",
+   "cell_class": "OPC",
+   "species": "rat",
+   "value": 0.247191011235955
+  },
+  {
+   "figure": "3",
+   "cell_class": "OPC",
+   "species": "rat",
+   "value": 0.216867469879518
+  },
+  {
+   "figure": "3",
+   "cell_class": "OPC",
+   "species": "rat",
+   "value": 0.2307692307692307
+  },
+  {
+   "figure": "3",
+   "cell_class": "OPC",
+   "species": "rat",
+   "value": 0.2684563758389262
+  },
+  {
+   "figure": "3",
+   "cell_class": "OPC",
+   "species": "rat",
+   "value": 0.3076923076923077
+  },
+  {
+   "figure": "3",
+   "cell_class": "OPC",
+   "species": "rat",
+   "value": 0.2887323943661972
+  },
+  {
+   "figure": "3",
+   "cell_class": "OPC",
+   "species": "rat",
+   "value": 0.2272727272727272
+  },
+  {
+   "figure": "3",
+   "cell_class": "OPC",
+   "species": "rat",
+   "value": 0.25
+  },
+  {
+   "figure": "3",
+   "cell_class": "OPC",
+   "species": "rat",
+   "value": 0.1578947368421052
+  },
+  {
+   "figure": "3",
+   "cell_class": "OPC",
+   "species": "rat",
+   "value": 0.2738095238095238
+  },
+  {
+   "figure": "3",
+   "cell_class": "astrocyte",
+   "species": "human",
+   "value": 0.9677992449478126
+  },
+  {
+   "figure": "3",
+   "cell_class": "astrocyte",
+   "species": "human",
+   "value": 0.9333333333333332
+  },
+  {
+   "figure": "3",
+   "cell_class": "astrocyte",
+   "species": "human",
+   "value": 0.9154929577464788
+  },
+  {
+   "figure": "3",
+   "cell_class": "astrocyte",
+   "species": "rat",
+   "value": 0.1495327102803738
+  },
+  {
+   "figure": "3",
+   "cell_class": "astrocyte",
+   "species": "rat",
+   "value": 0.135
+  },
+  {
+   "figure": "3",
+   "cell_class": "astrocyte",
+   "species": "rat",
+   "value": 0.1967213114754098
+  },
+  {
+   "figure": "3",
+   "cell_class": "astrocyte",
+   "species": "rat",
+   "value": 0.1967213114754098
+  },
+  {
+   "figure": "3",
+   "cell_class": "astrocyte",
+   "species": "rat",
+   "value": 0.1818181818181818
+  },
+  {
+   "figure": "3",
+   "cell_class": "astrocyte",
+   "species": "rat",
+   "value": 0.2317073170731707
+  },
+  {
+   "figure": "3",
+   "cell_class": "astrocyte",
+   "species": "rat",
+   "value": 0.1726190476190476
+  },
+  {
+   "figure": "3",
+   "cell_class": "astrocyte",
+   "species": "rat",
+   "value": 0.157556270096463
+  },
+  {
+   "figure": "3",
+   "cell_class": "astrocyte",
+   "species": "rat",
+   "value": 0.16015625
+  },
+  {
+   "figure": "3",
+   "cell_class": "astrocyte",
+   "species": "rat",
+   "value": 0.25625
+  },
+  {
+   "figure": "3",
+   "cell_class": "astrocyte",
+   "species": "rat",
+   "value": 0.1138211382113821
+  },
+  {
+   "figure": "3",
+   "cell_class": "astrocyte",
+   "species": "rat",
+   "value": 0.2026726057906459
+  },
+  {
+   "figure": "3",
+   "cell_class": "astrocyte",
+   "species": "rat",
+   "value": 0.2049180327868852
+  },
+  {
+   "figure": "3",
+   "cell_class": "astrocyte",
+   "species": "rat",
+   "value": 0.1959459459459459
+  },
+  {
+   "figure": "3",
+   "cell_class": "astrocyte",
+   "species": "rat",
+   "value": 0.1728395061728395
+  },
+  {
+   "figure": "3",
+   "cell_class": "astrocyte",
+   "species": "rat",
+   "value": 0.1802575107296137
+  },
+  {
+   "figure": "3",
+   "cell_class": "astrocyte",
+   "species": "rat",
+   "value": 0.1987951807228915
+  },
+  {
+   "figure": "3",
+   "cell_class": "astrocyte",
+   "species": "rat",
+   "value": 0.1046511627906976
+  },
+  {
+   "figure": "3",
+   "cell_class": "astrocyte",
+   "species": "rat",
+   "value": 0.2681992337164751
+  },
+  {
+   "figure": "3",
+   "cell_class": "oligodendrocyte",
+   "species": "human",
+   "value": 0.9545570589737044
+  },
+  {
+   "figure": "3",
+   "cell_class": "oligodendrocyte",
+   "species": "human",
+   "value": 0.8348993288590604
+  },
+  {
+   "figure": "3",
+   "cell_class": "oligodendrocyte",
+   "species": "human",
+   "value": 0.8292220113851992
+  },
+  {
+   "figure": "3",
+   "cell_class": "oligodendrocyte",
+   "species": "rat",
+   "value": 0.2631578947368421
+  },
+  {
+   "figure": "3",
+   "cell_class": "oligodendrocyte",
+   "species": "rat",
+   "value": 0.2730496453900709
+  },
+  {
+   "figure": "3",
+   "cell_class": "oligodendrocyte",
+   "species": "rat",
+   "value": 0.2605042016806723
+  },
+  {
+   "figure": "3",
+   "cell_class": "oligodendrocyte",
+   "species": "rat",
+   "value": 0.2681992337164751
+  },
+  {
+   "figure": "3",
+   "cell_class": "oligodendrocyte",
+   "species": "rat",
+   "value": 0.1917808219178082
+  },
+  {
+   "figure": "3",
+   "cell_class": "oligodendrocyte",
+   "species": "rat",
+   "value": 0.2925531914893617
+  },
+  {
+   "figure": "3",
+   "cell_class": "oligodendrocyte",
+   "species": "rat",
+   "value": 0.2839506172839506
+  },
+  {
+   "figure": "3",
+   "cell_class": "oligodendrocyte",
+   "species": "rat",
+   "value": 0.2020905923344947
+  },
+  {
+   "figure": "3",
+   "cell_class": "oligodendrocyte",
+   "species": "rat",
+   "value": 0.2359550561797752
+  },
+  {
+   "figure": "3",
+   "cell_class": "oligodendrocyte",
+   "species": "rat",
+   "value": 0.3118811881188119
+  },
+  {
+   "figure": "3",
+   "cell_class": "oligodendrocyte",
+   "species": "rat",
+   "value": 0.1972789115646258
+  },
+  {
+   "figure": "3",
+   "cell_class": "oligodendrocyte",
+   "species": "rat",
+   "value": 0.289532293986637
+  },
+  {
+   "figure": "3",
+   "cell_class": "oligodendrocyte",
+   "species": "rat",
+   "value": 0.2653061224489796
+  },
+  {
+   "figure": "3",
+   "cell_class": "oligodendrocyte",
+   "species": "rat",
+   "value": 0.302158273381295
+  },
+  {
+   "figure": "3",
+   "cell_class": "oligodendrocyte",
+   "species": "rat",
+   "value": 0.2806324110671936
+  },
+  {
+   "figure": "3",
+   "cell_class": "oligodendrocyte",
+   "species": "rat",
+   "value": 0.2727272727272727
+  },
+  {
+   "figure": "3",
+   "cell_class": "oligodendrocyte",
+   "species": "rat",
+   "value": 0.3355048859934853
+  },
+  {
+   "figure": "3",
+   "cell_class": "oligodendrocyte",
+   "species": "rat",
+   "value": 0.2857142857142857
+  },
+  {
+   "figure": "3",
+   "cell_class": "oligodendrocyte",
+   "species": "rat",
+   "value": 0.3418803418803419
+  }
+ ],
+ "4": [
+  {
+   "figure": "4",
+   "species": "human",
+   "lineage": "CGE",
+   "subclass": "VIP GABAergic interneuron",
+   "median": 0.8505947200464172
+  },
+  {
+   "figure": "4",
+   "species": "human",
+   "lineage": "CGE",
+   "subclass": "caudal ganglionic eminence derived interneuron",
+   "median": 0.9514877102199224
+  },
+  {
+   "figure": "4",
+   "species": "human",
+   "lineage": "CGE",
+   "subclass": "lamp5 GABAergic interneuron",
+   "median": 0.9422760580230296
+  },
+  {
+   "figure": "4",
+   "species": "human",
+   "lineage": "CGE",
+   "subclass": "sncg GABAergic interneuron",
+   "median": 0.9263038548752834
+  },
+  {
+   "figure": "4",
+   "species": "human",
+   "lineage": "MGE",
+   "subclass": "pvalb GABAergic interneuron",
+   "median": 0.5975378787878788
+  },
+  {
+   "figure": "4",
+   "species": "human",
+   "lineage": "MGE",
+   "subclass": "pvalb chandelier GABAergic interneuron",
+   "median": 0.4378109452736318
+  },
+  {
+   "figure": "4",
+   "species": "human",
+   "lineage": "MGE",
+   "subclass": "sst GABAergic interneuron",
+   "median": 0.4298029556650246
+  },
+  {
+   "figure": "4",
+   "species": "macaque",
+   "lineage": "CGE",
+   "subclass": "VIP GABAergic interneuron",
+   "median": 0.9253152279340446
+  },
+  {
+   "figure": "4",
+   "species": "macaque",
+   "lineage": "CGE",
+   "subclass": "caudal ganglionic eminence derived interneuron",
+   "median": 0.9011857707509882
+  },
+  {
+   "figure": "4",
+   "species": "macaque",
+   "lineage": "CGE",
+   "subclass": "lamp5 GABAergic interneuron",
+   "median": 0.9532434709351306
+  },
+  {
+   "figure": "4",
+   "species": "macaque",
+   "lineage": "CGE",
+   "subclass": "sncg GABAergic interneuron",
+   "median": 0.900726392251816
+  },
+  {
+   "figure": "4",
+   "species": "macaque",
+   "lineage": "MGE",
+   "subclass": "pvalb GABAergic interneuron",
+   "median": 0.7346938775510204
+  },
+  {
+   "figure": "4",
+   "species": "macaque",
+   "lineage": "MGE",
+   "subclass": "pvalb chandelier GABAergic interneuron",
+   "median": 0.4354838709677419
+  },
+  {
+   "figure": "4",
+   "species": "macaque",
+   "lineage": "MGE",
+   "subclass": "sst GABAergic interneuron",
+   "median": 0.5881481481481482
+  },
+  {
+   "figure": "4",
+   "species": "mouse",
+   "lineage": "CGE",
+   "subclass": "VIP GABAergic interneuron",
+   "median": 0.8655530248858991
+  },
+  {
+   "figure": "4",
+   "species": "mouse",
+   "lineage": "CGE",
+   "subclass": "lamp5 GABAergic interneuron",
+   "median": 0.5953020134228189
+  },
+  {
+   "figure": "4",
+   "species": "mouse",
+   "lineage": "CGE",
+   "subclass": "sncg GABAergic interneuron",
+   "median": 0.5446148483792261
+  },
+  {
+   "figure": "4",
+   "species": "mouse",
+   "lineage": "MGE",
+   "subclass": "pvalb GABAergic interneuron",
+   "median": 0.30094932014833126
+  },
+  {
+   "figure": "4",
+   "species": "mouse",
+   "lineage": "MGE",
+   "subclass": "sst GABAergic interneuron",
+   "median": 0.3515081524219905
+  }
+ ],
+ "5": [
+  {
+   "figure": "5",
+   "species": "human",
+   "cell_type": "corticothalamic-projecting glutamatergic cortical neuron",
+   "n_units": 5,
+   "median": 0.1268817204301075
+  },
+  {
+   "figure": "5",
+   "species": "human",
+   "cell_type": "L6b glutamatergic cortical neuron",
+   "n_units": 5,
+   "median": 0.1816386969397828
+  },
+  {
+   "figure": "5",
+   "species": "human",
+   "cell_type": "L2/3-6 intratelencephalic projecting glutamatergic neuron",
+   "n_units": 5,
+   "median": 0.2567649008618092
+  },
+  {
+   "figure": "5",
+   "species": "human",
+   "cell_type": "near-projecting glutamatergic cortical neuron",
+   "n_units": 5,
+   "median": 0.3240343347639485
+  },
+  {
+   "figure": "5",
+   "species": "human",
+   "cell_type": "sst GABAergic interneuron",
+   "n_units": 5,
+   "median": 0.4298029556650246
+  },
+  {
+   "figure": "5",
+   "species": "human",
+   "cell_type": "pvalb chandelier GABAergic interneuron",
+   "n_units": 5,
+   "median": 0.4378109452736318
+  },
+  {
+   "figure": "5",
+   "species": "human",
+   "cell_type": "oligodendrocyte",
+   "n_units": 3,
+   "median": 0.841248303934871
+  },
+  {
+   "figure": "5",
+   "species": "human",
+   "cell_type": "astrocyte of the cerebral cortex",
+   "n_units": 3,
+   "median": 0.8492462311557789
+  },
+  {
+   "figure": "5",
+   "species": "human",
+   "cell_type": "VIP GABAergic interneuron",
+   "n_units": 5,
+   "median": 0.8505947200464172
+  },
+  {
+   "figure": "5",
+   "species": "human",
+   "cell_type": "sncg GABAergic interneuron",
+   "n_units": 3,
+   "median": 0.9263038548752834
+  },
+  {
+   "figure": "5",
+   "species": "human",
+   "cell_type": "lamp5 GABAergic interneuron",
+   "n_units": 5,
+   "median": 0.9422760580230296
+  },
+  {
+   "figure": "5",
+   "species": "human",
+   "cell_type": "caudal ganglionic eminence derived interneuron",
+   "n_units": 5,
+   "median": 0.9514877102199224
+  },
+  {
+   "figure": "5",
+   "species": "macaque",
+   "cell_type": "L6b glutamatergic cortical neuron",
+   "n_units": 3,
+   "median": 0.398989898989899
+  },
+  {
+   "figure": "5",
+   "species": "macaque",
+   "cell_type": "corticothalamic-projecting glutamatergic cortical neuron",
+   "n_units": 3,
+   "median": 0.4077134986225895
+  },
+  {
+   "figure": "5",
+   "species": "macaque",
+   "cell_type": "pvalb chandelier GABAergic interneuron",
+   "n_units": 3,
+   "median": 0.4354838709677419
+  },
+  {
+   "figure": "5",
+   "species": "macaque",
+   "cell_type": "L2/3-6 intratelencephalic projecting glutamatergic neuron",
+   "n_units": 3,
+   "median": 0.5308686288585787
+  },
+  {
+   "figure": "5",
+   "species": "macaque",
+   "cell_type": "sst GABAergic interneuron",
+   "n_units": 3,
+   "median": 0.5881481481481482
+  },
+  {
+   "figure": "5",
+   "species": "macaque",
+   "cell_type": "near-projecting glutamatergic cortical neuron",
+   "n_units": 3,
+   "median": 0.6341463414634146
+  },
+  {
+   "figure": "5",
+   "species": "macaque",
+   "cell_type": "sncg GABAergic interneuron",
+   "n_units": 3,
+   "median": 0.900726392251816
+  },
+  {
+   "figure": "5",
+   "species": "macaque",
+   "cell_type": "caudal ganglionic eminence derived interneuron",
+   "n_units": 3,
+   "median": 0.9011857707509882
+  },
+  {
+   "figure": "5",
+   "species": "macaque",
+   "cell_type": "microglial cell",
+   "n_units": 3,
+   "median": 0.9019607843137256
+  },
+  {
+   "figure": "5",
+   "species": "macaque",
+   "cell_type": "VIP GABAergic interneuron",
+   "n_units": 3,
+   "median": 0.9253152279340446
+  },
+  {
+   "figure": "5",
+   "species": "macaque",
+   "cell_type": "astrocyte of the cerebral cortex",
+   "n_units": 3,
+   "median": 0.9414414414414416
+  },
+  {
+   "figure": "5",
+   "species": "macaque",
+   "cell_type": "lamp5 GABAergic interneuron",
+   "n_units": 3,
+   "median": 0.9532434709351306
+  },
+  {
+   "figure": "5",
+   "species": "mouse",
+   "cell_type": "glutamatergic neuron",
+   "n_units": 12,
+   "median": 0.1517730911257903
+  },
+  {
+   "figure": "5",
+   "species": "mouse",
+   "cell_type": "leptomeningeal cell",
+   "n_units": 9,
+   "median": 0.1904761904761904
+  },
+  {
+   "figure": "5",
+   "species": "mouse",
+   "cell_type": "oligodendrocyte",
+   "n_units": 12,
+   "median": 0.33694530443756443
+  },
+  {
+   "figure": "5",
+   "species": "mouse",
+   "cell_type": "pericyte",
+   "n_units": 8,
+   "median": 0.4388789505068575
+  },
+  {
+   "figure": "5",
+   "species": "mouse",
+   "cell_type": "oligodendrocyte precursor cell",
+   "n_units": 12,
+   "median": 0.4753242644732679
+  },
+  {
+   "figure": "5",
+   "species": "mouse",
+   "cell_type": "astrocyte",
+   "n_units": 12,
+   "median": 0.5148846480622182
+  },
+  {
+   "figure": "5",
+   "species": "mouse",
+   "cell_type": "macrophage",
+   "n_units": 12,
+   "median": 0.5941639813820265
+  },
+  {
+   "figure": "5",
+   "species": "mouse",
+   "cell_type": "GABAergic neuron",
+   "n_units": 12,
+   "median": 0.6213549817423056
+  },
+  {
+   "figure": "5",
+   "species": "mouse",
+   "cell_type": "endothelial cell",
+   "n_units": 12,
+   "median": 0.7105964336954294
+  },
+  {
+   "figure": "5",
+   "species": "zebrafish",
+   "cell_type": "kidney cell",
+   "n_units": 4,
+   "median": 0.00910283113476815
+  },
+  {
+   "figure": "5",
+   "species": "zebrafish",
+   "cell_type": "integument ionocyte",
+   "n_units": 3,
+   "median": 0.037037037037037
+  },
+  {
+   "figure": "5",
+   "species": "zebrafish",
+   "cell_type": "ionocyte",
+   "n_units": 3,
+   "median": 0.0434782608695652
+  },
+  {
+   "figure": "5",
+   "species": "zebrafish",
+   "cell_type": "peridermal cell",
+   "n_units": 23,
+   "median": 0.0553935860058309
+  },
+  {
+   "figure": "5",
+   "species": "zebrafish",
+   "cell_type": "hatching gland cell",
+   "n_units": 8,
+   "median": 0.08541221192682345
+  },
+  {
+   "figure": "5",
+   "species": "zebrafish",
+   "cell_type": "epidermal cell",
+   "n_units": 24,
+   "median": 0.1605774493705528
+  },
+  {
+   "figure": "5",
+   "species": "zebrafish",
+   "cell_type": "immature Schwann cell",
+   "n_units": 3,
+   "median": 0.8252427184466019
+  },
+  {
+   "figure": "5",
+   "species": "zebrafish",
+   "cell_type": "radial glial cell",
+   "n_units": 14,
+   "median": 0.8332728592162555
+  },
+  {
+   "figure": "5",
+   "species": "zebrafish",
+   "cell_type": "mesenchymal cell",
+   "n_units": 8,
+   "median": 0.8454769736842105
+  },
+  {
+   "figure": "5",
+   "species": "zebrafish",
+   "cell_type": "retinal cone cell",
+   "n_units": 3,
+   "median": 0.881578947368421
+  },
+  {
+   "figure": "5",
+   "species": "zebrafish",
+   "cell_type": "amacrine cell",
+   "n_units": 4,
+   "median": 0.9006410256410255
+  },
+  {
+   "figure": "5",
+   "species": "zebrafish",
+   "cell_type": "retinal ganglion cell",
+   "n_units": 3,
+   "median": 0.925925925925926
+  }
+ ]
+}

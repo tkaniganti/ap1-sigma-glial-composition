@@ -1,0 +1,3 @@
+reference_variant,n_units,ref_median,ref_q25,ref_q75,sea_ad_aged_median_position,mannwhitney_p,sea_ad_aged_median,source_file
+full (count-filtered),2046,0.9172932330827068,0.88437083376064,0.936686575147085,inside,,0.8948751642575559,census_nonseaad_nuclear_reference.csv + seaad_odc_per_donor_results.csv
+depth-matched + count-filtered,610,0.9224696837600064,0.898174697365298,0.9395880964672911,below,0.00015369284352460713,0.8948751642575559,census_nonseaad_nuclear_reference.csv + seaad_odc_per_donor_results.csv

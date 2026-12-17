@@ -1,0 +1,97 @@
+{
+ "controls": {
+  "C1_lineage_map_completeness": {
+   "n_gabaergic_labels": 8,
+   "unaccounted": [],
+   "pass": true
+  },
+  "C2_planted_fold": {
+   "expected": 2.0,
+   "got": 2.0,
+   "zero_case_expected": 0.0,
+   "zero_case_got": 0.0,
+   "pass": true
+  },
+  "C3_two_sided_floor": {
+   "4v3": {
+    "scipy": 0.05714285714285714,
+    "formula": 0.05714285714285714,
+    "match": true
+   },
+   "3v2": {
+    "scipy": 0.2,
+    "formula": 0.2,
+    "match": true
+   },
+   "pass": true
+  }
+ },
+ "stats": {
+  "AP1S1_per_AP1B1_human": {
+   "n_CGE_subclasses": 4,
+   "n_MGE_subclasses": 3,
+   "median_CGE": 0.4311802371935419,
+   "median_MGE": 0.3759642712139667,
+   "fold_CGE_over_MGE": 1.1468649289499933,
+   "U": 6.0,
+   "two_sided_p": 1.0,
+   "min_possible_p": 0.05714285714285714,
+   "complete_separation": false
+  },
+  "AP1S1_per_AP1B1_macaque": {
+   "n_CGE_subclasses": 4,
+   "n_MGE_subclasses": 3,
+   "median_CGE": 0.1641719077568134,
+   "median_MGE": 0.216006216006216,
+   "fold_CGE_over_MGE": 0.7600332564137369,
+   "U": 4.0,
+   "two_sided_p": 0.6285714285714286,
+   "min_possible_p": 0.05714285714285714,
+   "complete_separation": false
+  },
+  "AP1S1_per_AP1B1_mouse": {
+   "n_CGE_subclasses": 3,
+   "n_MGE_subclasses": 2,
+   "median_CGE": 0.6807308970099668,
+   "median_MGE": 0.5837889657750462,
+   "fold_CGE_over_MGE": 1.1660564637535058,
+   "U": 5.0,
+   "two_sided_p": 0.4,
+   "min_possible_p": 0.2,
+   "complete_separation": false
+  },
+  "AP1S2_per_AP1B1_human": {
+   "n_CGE_subclasses": 4,
+   "n_MGE_subclasses": 3,
+   "median_CGE": 5.402487300753197,
+   "median_MGE": 0.4184350132625994,
+   "fold_CGE_over_MGE": 12.911174088012396,
+   "U": 12.0,
+   "two_sided_p": 0.05714285714285714,
+   "min_possible_p": 0.05714285714285714,
+   "complete_separation": true
+  },
+  "AP1S2_per_AP1B1_macaque": {
+   "n_CGE_subclasses": 4,
+   "n_MGE_subclasses": 3,
+   "median_CGE": 1.7808256844696424,
+   "median_MGE": 0.2559449311639549,
+   "fold_CGE_over_MGE": 6.957847050812932,
+   "U": 12.0,
+   "two_sided_p": 0.05714285714285714,
+   "min_possible_p": 0.05714285714285714,
+   "complete_separation": true
+  },
+  "AP1S2_per_AP1B1_mouse": {
+   "n_CGE_subclasses": 3,
+   "n_MGE_subclasses": 2,
+   "median_CGE": 0.9070979436922901,
+   "median_MGE": 0.2881039727496499,
+   "fold_CGE_over_MGE": 3.1485089741560754,
+   "U": 6.0,
+   "two_sided_p": 0.2,
+   "min_possible_p": 0.2,
+   "complete_separation": true
+  }
+ }
+}

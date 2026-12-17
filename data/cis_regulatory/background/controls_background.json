@@ -1,0 +1,42 @@
+{
+ "C1_disjoint": {
+  "got": 0.3,
+  "expected": 0.3,
+  "pass": true
+ },
+ "C2_overlap_is_union_not_sum": {
+  "got": 0.15,
+  "expected": 0.15,
+  "pass": true
+ },
+ "C3_zero_case": {
+  "got": 0.0,
+  "expected": 0.0,
+  "pass": true
+ },
+ "C4_full": {
+  "got": 1.0,
+  "expected": 1.0,
+  "pass": true
+ },
+ "C4_cannot_exceed_one": {
+  "got": 1.0,
+  "expected": 1.0,
+  "pass": true
+ },
+ "C5_outside_window": {
+  "got": 0.0,
+  "expected": 0.0,
+  "pass": true
+ },
+ "C6_adjacent": {
+  "got": 0.2,
+  "expected": 0.2,
+  "pass": true
+ },
+ "C7_reversed_input": {
+  "got": 0.1,
+  "expected": 0.1,
+  "pass": true
+ }
+}
