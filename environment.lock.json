@@ -13,5 +13,19 @@
     "matplotlib": "3.10.1",
     "Pillow": "11.1.0"
   },
-  "figure_reproducibility_note": "Re-running scripts/figures/build_nature_figures.py reproduces all plotted values, statistics, and layout, but PNG/PDF byte hashes in MANIFEST.sha256 are tied to the exact matplotlib, FreeType, and system font stack (glyph rasterization and FancyBboxPatch annotation-box padding vary slightly across builds)."
+  "figure_reproducibility_note": "Re-running scripts/figures/build_nature_figures.py reproduces all plotted values, statistics, and layout, but PNG/PDF byte hashes in MANIFEST.sha256 are tied to the exact matplotlib, FreeType, and system font stack (glyph rasterization and FancyBboxPatch annotation-box padding vary slightly across builds).",
+  "v1_1_11_rebuild": {
+    "note": "Figures 1 to 3, the MA0596 figure, the workbook and the individual-level tables in v1.1.11 were regenerated under this stack, not the stack pinned above.",
+    "python_version": "3.13.18",
+    "platform": "Linux-6.18.44-fc-v3140-x86_64-with-glibc2.39",
+    "freetype_version": "2.14.3",
+    "packages": {
+      "numpy": "2.5.3",
+      "pandas": "3.0.5",
+      "scipy": "1.18.1",
+      "openpyxl": "3.1.5",
+      "matplotlib": "3.11.2",
+      "Pillow": "13.0.0"
+    }
+  }
 }

@@ -13,3 +13,7 @@ cellxgene-census==1.18.0
 # numpy 2.5.3, pandas 2.3.3, scipy 1.18.1, tiledbsoma 2.3.0, anndata 0.13.4,
 # not the versions pinned above, which are v1.1.4's figure-build versions.
 # Its printed values were identical under both, so the result is not version-fragile.
+
+# v1.1.11 figures, workbook and individual-level tables were regenerated under
+# Python 3.13.18, numpy 2.5.3, pandas 3.0.5, scipy 1.18.1, matplotlib 3.11.2,
+# not the versions pinned above. See environment.lock.json.

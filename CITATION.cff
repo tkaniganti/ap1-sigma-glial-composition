@@ -1,8 +1,8 @@
 cff-version: 1.2.0
 message: "If you use this code or derived source data, please cite this repository and the associated manuscript."
-title: "Divergent glial AP-1 sigma paralog composition across five vertebrates: analysis code and source data"
-version: 1.1.9
-date-released: 2026-12-17
+title: "Divergent AP-1 sigma subunit composition in primate and rodent oligodendrocytes: analysis code and source data"
+version: 1.1.15
+date-released: 2026-12-30
 authors:
   - family-names: Kaniganti
     given-names: Tarun
