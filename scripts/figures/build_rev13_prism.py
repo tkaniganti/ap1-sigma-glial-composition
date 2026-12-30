@@ -1,3 +1,4 @@
+import argparse
 import os
 import numpy as np
 import pandas as pd
@@ -8,10 +9,31 @@ import matplotlib.patches as mpatches
 from matplotlib.patches import FancyBboxPatch
 from docx import Document
 
-mid_dir = "/working_dir/c_5fa24c581afc1e00/artifacts/file_generation/ttl=63d/intermediate"
-rev12_path = "/working_dir/c_5fa24c581afc1e00/artifacts/file_generation/ttl=63d/output/Divergent_glial_AP1_sigma_Glia_style_rev12.docx"
-rev13_path = "/working_dir/c_5fa24c581afc1e00/artifacts/file_generation/ttl=63d/output/Divergent_glial_AP1_sigma_Glia_style_rev13.docx"
-xbg_csv = "/working_dir/c_5fa24c581afc1e00/user_uploaded_files/ttl=63d/user_uploaded/xbg_per_region_rates.csv"
+_ap = argparse.ArgumentParser(
+    description="Rebuild Figures 2 and 3 in the rev13 style, and optionally insert them "
+                "into the manuscript. The manuscript .docx is not distributed in this deposit.")
+_ap.add_argument("--rev12", default=None,
+                 help="rev12 manuscript .docx to update; omit to build the figures only")
+_ap.add_argument("--rev13", default=None,
+                 help="where to write the updated manuscript (default: --rev12 with rev13 in its name)")
+_ap.add_argument("--out-dir", default=None,
+                 help="where to write the figures; defaults to figures/ in this bundle")
+_ap.add_argument("--xbg-csv", default=None,
+                 help="per-region background rates CSV; defaults to the copy in this bundle")
+_args, _ = _ap.parse_known_args()
+
+_REPO = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+mid_dir = os.path.abspath(_args.out_dir) if _args.out_dir else os.path.join(_REPO, "figures")
+rev12_path = os.path.abspath(_args.rev12) if _args.rev12 else None
+if _args.rev13:
+    rev13_path = os.path.abspath(_args.rev13)
+elif rev12_path:
+    rev13_path = rev12_path.replace("rev12", "rev13")
+else:
+    rev13_path = None
+xbg_csv = (os.path.abspath(_args.xbg_csv) if _args.xbg_csv
+           else os.path.join(_REPO, "data", "cis_regulatory", "xbg_per_region_rates.csv"))
+os.makedirs(mid_dir, exist_ok=True)
 
 plt.rcParams.update({
     "font.family": "sans-serif",
@@ -272,6 +294,12 @@ print("Saved:", fig3_out)
 # =============================================================================
 # 3. Update rev12 -> rev13 (swap Figure 2 & Figure 3 images + narrow P56 & P83)
 # =============================================================================
+if rev12_path is None:
+    print("Figures written to", mid_dir)
+    print("No --rev12 given, so the manuscript step was skipped. The manuscript .docx "
+          "is not part of this deposit; pass --rev12 to run the insertion step.")
+    raise SystemExit(0)
+
 doc = Document(rev12_path)
 
 def replace_in_para(p, old_s, new_s):

@@ -1,7 +1,7 @@
 {
-  "title": "Divergent glial AP-1 sigma paralog composition across five vertebrates: analysis code and source data",
+  "title": "Divergent AP-1 sigma subunit composition in primate and rodent oligodendrocytes (v1.1.15)",
   "upload_type": "software",
-  "description": "Analysis scripts, comparative cis-regulatory and methylation tables, X-linked MotEvo background null outputs, and figure source data supporting 'Divergent glial AP-1 sigma paralog composition across five vertebrates'.",
+  "description": "Analysis scripts, comparative cis-regulatory and methylation tables, X-linked MotEvo background null outputs, figure source data, and an automated claim verifier that recomputes every reported statistic from the archived donor-level tables and asserts agreement with the manuscript at the precision printed, supporting 'Divergent AP-1 sigma subunit composition in primate and rodent oligodendrocytes'.",
   "creators": [
     {
       "name": "Kaniganti, Tarun",
@@ -20,5 +20,5 @@
   ],
   "license": "MIT",
   "access_right": "open",
-  "version": "1.1.9"
+  "version": "1.1.15"
 }

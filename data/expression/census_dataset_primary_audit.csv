@@ -1,0 +1,6 @@
+analysis_set,query_class,primary_filter_rule,audit_note
+Point 5 Human Breadth (134 datasets),multi_dataset_breadth,cell-level is_primary_data == True,"129/134 datasets 100% primary; 5/134 mixed (3c364ffe, 74014ef8, 5829c7ba, a2c833f7, cff99df2; 864,574 ODCs); cell-level filter isolates primary donors cleanly (1,982 units)."
+"Point 5 Mouse Breadth (6 datasets: 35081d47, 1229ecc2, 12990215, e0ed3c55, 3bbb6cf9, dbb4e1ed)",multi_dataset_breadth,cell-level is_primary_data == True,6/6 datasets 100% primary (42 units passing >=100 nuclei floor).
+Point 8 Human M1 (5bdc423a-59e6-457d-aa01-debd2c9c564f),targeted_single_dataset,"direct query (is_primary_data == False on 3,758/3,758 ODCs)",Pure 10x 3' v3 constituent dataset queried directly by dataset_id.
+Point 8 & Point 4 Mouse M1 Broad (a9affc92-54c9-4e64-a359-16be62f5a9f2),targeted_single_dataset,"direct query (is_primary_data == False on 20,377/20,377 ODCs)",Pure 10x 3' v3 nuclear constituent of Yao 2021 queried directly by dataset_id.
+"SEA-AD MTG/DLPFC (2bdd3a2c, b165f033)",targeted_single_dataset,"direct query (is_primary_data == False on 7,876/7,876 and 494,966/494,966 ODCs)",SEA-AD 10x 3' v3 queried directly by dataset_id.

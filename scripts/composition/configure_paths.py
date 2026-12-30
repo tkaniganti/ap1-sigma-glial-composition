@@ -15,8 +15,10 @@ Usage:
 --check reports what would change and writes nothing. Without it, each modified
 file is backed up alongside as <name>.py.orig before being rewritten.
 
-After running this, no path under /home/claude/ should remain anywhere in
-scripts/; the script verifies that itself and exits non-zero if any survives.
+After running this, no absolute path from a development machine should remain
+anywhere in scripts/ -- neither /home/claude/ nor the /working_dir/ paths that
+some figure scripts were originally written against. The script verifies that
+itself and exits non-zero if any survives.
 """
 import argparse
 import os
@@ -140,18 +142,22 @@ def main():
     if a.check:
         return 0
 
-    # Completeness: nothing under /home/claude/ may survive anywhere in scripts/
+    # Completeness: no absolute path from a development machine may survive
+    # anywhere in scripts/. Checking only /home/claude/ would pass a file whose
+    # paths point at /working_dir/, so both prefixes are scanned.
     left = []
     for relp, absp in files:
         src = open(absp).read()
-        for m in re.finditer(r'/home/claude/[A-Za-z0-9_./-]*', src):
-            left.append((relp, m.group(0)))
+        for pat in (r'/home/claude/[A-Za-z0-9_./-]*',
+                    r'/working_dir/[A-Za-z0-9_./=-]*'):
+            for m in re.finditer(pat, src):
+                left.append((relp, m.group(0)))
     if left:
         print('\nFAIL: paths still pointing at the original machine:')
         for relp, s in left:
             print('  %-43s %s' % (relp, s))
         return 1
-    print('no /home/claude/ paths remain across scripts/')
+    print('no development-machine paths remain across scripts/')
     return 0
 
 

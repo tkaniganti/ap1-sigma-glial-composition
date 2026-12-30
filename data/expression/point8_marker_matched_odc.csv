@@ -1,0 +1,16 @@
+cohort,dataset_id,assay,marker_gate,n_donors_ge100,pooled_sigma1b_floor_consistent,median_sigma1b,min_sigma1b,max_sigma1b,status
+Human M1,5bdc423a-59e6-457d-aa01-debd2c9c564f,10x 3' v3,All ODC,4,0.881,0.8882,0.761,0.9134,evaluable
+Human M1,5bdc423a-59e6-457d-aa01-debd2c9c564f,10x 3' v3,OPALIN+,3,0.8759,0.8893,0.7404,0.9101,evaluable
+Human M1,5bdc423a-59e6-457d-aa01-debd2c9c564f,10x 3' v3,KLK6+,3,0.8936,0.9005,0.8101,0.925,evaluable
+Human M1,5bdc423a-59e6-457d-aa01-debd2c9c564f,10x 3' v3,OPALIN+ or KLK6+,3,0.8811,0.8935,0.7551,0.9163,evaluable
+Human M1,5bdc423a-59e6-457d-aa01-debd2c9c564f,10x 3' v3,MOG+,4,0.8857,0.8854,0.7836,0.9139,evaluable
+Mouse M1,a9affc92-54c9-4e64-a359-16be62f5a9f2,10x 3' v3,All ODC,12,0.343,0.3369,0.2814,0.4222,evaluable
+Mouse M1,a9affc92-54c9-4e64-a359-16be62f5a9f2,10x 3' v3,OPALIN+,12,0.3416,0.3408,0.2677,0.4389,evaluable
+Mouse M1,a9affc92-54c9-4e64-a359-16be62f5a9f2,10x 3' v3,KLK6+,8,0.3438,0.3156,0.0556,0.4681,evaluable
+Mouse M1,a9affc92-54c9-4e64-a359-16be62f5a9f2,10x 3' v3,OPALIN+ or KLK6+,12,0.3436,0.3482,0.2711,0.4431,evaluable
+Mouse M1,a9affc92-54c9-4e64-a359-16be62f5a9f2,10x 3' v3,MOG+,12,0.3404,0.3394,0.2717,0.4146,evaluable
+Mouse M2,1229ecc2-b067-4664-91da-0251aec31574,10x 3' v3,All ODC,10,0.3097,0.3244,0.2159,0.4172,evaluable
+Mouse M2,1229ecc2-b067-4664-91da-0251aec31574,10x 3' v3,OPALIN+,10,0.2992,0.3106,0.2063,0.5,evaluable
+Mouse M2,1229ecc2-b067-4664-91da-0251aec31574,10x 3' v3,KLK6+,1,,,,,not_evaluable_n1_at_100_floor
+Mouse M2,1229ecc2-b067-4664-91da-0251aec31574,10x 3' v3,OPALIN+ or KLK6+,10,0.3057,0.308,0.2263,0.5185,evaluable
+Mouse M2,1229ecc2-b067-4664-91da-0251aec31574,10x 3' v3,MOG+,10,0.3181,0.3423,0.2178,0.437,evaluable

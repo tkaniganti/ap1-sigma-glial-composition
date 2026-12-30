@@ -17,5 +17,5 @@ keywords:
   - paralog composition
   - comparative genomics
   - Pettigrew syndrome
-# doi: "10.5281/zenodo.XXXXXXX"  # Fill after Zenodo release minting
+doi: "10.5281/zenodo.25349424"
 repository-code: "https://github.com/tkaniganti/ap1-sigma-glial-composition"

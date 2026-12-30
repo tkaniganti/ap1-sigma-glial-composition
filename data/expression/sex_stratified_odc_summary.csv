@@ -1,0 +1,7 @@
+cohort,sex,n_donors,median_sigma1b,min_sigma1b,max_sigma1b,test_summary
+Human SEA-AD aged (n=82),Female,50,0.9102,,,"F vs M: diff +0.0114, MWU p = 0.3299"
+Human SEA-AD aged (n=82),Male,32,0.8988,,,"Male-only Human (n=32) vs Mouse M1 (n=6): U = 192.0, exact p = 7.24e-7"
+Macaque M1 (n=53),Female,28,0.8512,0.66,0.965,"F vs M: U = 411.0, p = 0.2811"
+Macaque M1 (n=53),Male,25,0.8451,0.708,0.935,"F vs M: U = 411.0, p = 0.2811"
+Mouse BICCN M1 (n=12),Female,6,0.3176,0.298,0.422,"F vs M: diff -0.0333, p = 0.5887"
+Mouse BICCN M1 (n=12),Male,6,0.3509,0.281,0.41,"Male-only Human (n=32) vs Mouse M1 (n=6): U = 192.0, exact p = 7.24e-7"

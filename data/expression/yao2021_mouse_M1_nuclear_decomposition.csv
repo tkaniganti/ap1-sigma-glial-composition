@@ -1,0 +1,5 @@
+constituent,dataset_id,assay,suspension_type,n_donors,n_nuclei,Ap1s1_raw_sum,Ap1s2_raw_sum,pooled_sigma1b_share,donor_median_sigma1b,notes
+10X_nuclei_v3_Broad,a9affc92-54c9-4e64-a359-16be62f5a9f2,10x 3' v3,nucleus,12,20377,2490,1300,0.34300791556728233,0.3369,"Primary pure 10x 3' v3 nuclear cohort matching stoich_ratios.csv exactly (Ap1s1=2490, Ap1s2=1300)."
+10X_nuclei_v3_AIBS,50d79de5-8f57-46c0-a6a0-016f51a07c55,10x 3' v3,nucleus,1,143,11,2,0.15384615384615385,0.15384615384615385,Single AIBS donor 427311; pure 10x 3' v3 nuclear.
+SMARTer_nuclei_MOp,1304e107-e427-4361-a6e0-1d484d6219e9,Smart-seq v4 (non-UMI full-length),nucleus,4,99,822,5836,0.8765395013517573,,"Full-length non-UMI Smart-seq v4 (5 nonzero Ap1s1, 14 nonzero Ap1s2); 2.94x transcript length (2005 vs 683 bp) inflates raw read sums."
+Combined_35081d47_mixed_chemistry,35081d47-99bf-4507-9541-735428df9a9f,Mixed (10x 3' v3 + Smart-seq v4),nucleus,17,20619,3323,7138,0.6823439441735971,,Exact sum of the three constituents above; Smart-seq v4 accounts for 81.8% of raw Ap1s2 counts from 0.48% of nuclei.

@@ -1,3 +1,4 @@
+import argparse
 import json
 import math
 import os
@@ -9,17 +10,36 @@ import matplotlib.pyplot as plt
 import matplotlib.patches as mpatches
 from matplotlib.gridspec import GridSpec
 
-UA = "Mozilla/5.0 (compatible; Google-Agent; +https://developers.google.com/crawling/docs/crawlers-fetchers/google-agent)"
-out_dir = "artifacts/file_generation/ttl=63d/output"
+UA = "make_ma0596_figure/1.0"
+_ap = argparse.ArgumentParser()
+_ap.add_argument("--out-dir", default=None,
+                 help="where to write the figure; defaults to figures/ in this bundle")
+_ap.add_argument("--offline", action="store_true",
+                 help="use the copy of MA0596.1 embedded below and make no JASPAR request")
+_args, _ = _ap.parse_known_args()
+_REPO = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+out_dir = os.path.abspath(_args.out_dir) if _args.out_dir else os.path.join(_REPO, "figures")
 os.makedirs(out_dir, exist_ok=True)
 
-# 1. Fetch JASPAR CORE MA0596.1 live
-url = "https://jaspar.elixir.no/api/v1/matrix/MA0596.1/?format=json"
-req = urllib.request.Request(url, headers={"User-Agent": UA})
-with urllib.request.urlopen(req, timeout=15) as resp:
-    data = json.loads(resp.read().decode("utf-8"))
-
-pfm = data["pfm"]
+# 1. JASPAR CORE MA0596.1: fetched live, or with --offline taken from the copy below,
+#    which is the matrix embedded in scripts/cis_regulatory/score_sre1_motifs.py
+#    (JASPAR CORE release 11, SREBF2, 47 sites)
+PFM_EMBEDDED = {
+    "A": [24, 0, 0, 10, 2, 2, 0, 0, 47, 2],
+    "C": [9, 0, 3, 0, 10, 9, 0, 0, 0, 16],
+    "G": [14, 0, 44, 37, 27, 36, 0, 47, 0, 2],
+    "T": [0, 47, 0, 0, 8, 0, 47, 0, 0, 27],
+}
+if _args.offline:
+    pfm = PFM_EMBEDDED
+else:
+    url = "https://jaspar.elixir.no/api/v1/matrix/MA0596.1/?format=json"
+    req = urllib.request.Request(url, headers={"User-Agent": UA})
+    with urllib.request.urlopen(req, timeout=15) as resp:
+        data = json.loads(resp.read().decode("utf-8"))
+    pfm = data["pfm"]
+    assert all([int(round(v)) for v in pfm[b]] == PFM_EMBEDDED[b] for b in "ACGT"), \
+        "the live JASPAR MA0596.1 matrix differs from the embedded copy"
 L = len(pfm["A"])
 N_sites = int(round(sum(pfm[b][0] for b in "ACGT")))
 comp = {"A": "T", "T": "A", "C": "G", "G": "C"}
@@ -38,10 +58,14 @@ def score_seq(seq):
 
 invariant_pos = [i + 1 for i in range(L) if sum(1 for b in "ACGT" if fwd_counts[b][i] > 0) == 1]
 
-# 2. GC-matched Element 2 background (42.8% GC, chrX:16,023,956-16,024,956; 100,000 random 750-bp windows, both strands, seed = 42)
-bg_med = 6.45
-bg_p95 = 12.28
-bg_p99 = 14.43
+# 2. Composition-matched Element 2 background (42.8% GC, chrX:16,023,956-16,024,956), read from the
+#    table written by scripts/cis_regulatory/score_sre1_motifs.py --null-summary-out.  From v1.1.11
+#    the reported null draws windows of the element's own length (1,001 bp); earlier releases drew 750 bp.
+import csv
+with open(os.path.join(_REPO, "data", "cis_regulatory", "sre1_ma0596_null_summary.csv")) as _fh:
+    _null = [r for r in csv.DictReader(_fh) if r["reported"] == "1"][0]
+bg_med, bg_p95, bg_p99 = float(_null["median"]), float(_null["p95"]), float(_null["p99"])
+bg_win, bg_n, bg_seed = int(_null["window_bp"]), int(_null["n_draws"]), int(_null["seed"])
 
 # 3. Six sequences (ordered top to bottom by score)
 rows = [
@@ -262,7 +286,7 @@ ax_bar.text(
     9.65, 0.08, callout_text,
     ha="left", va="bottom", fontsize=7.5, color="#1E293B",
     linespacing=1.38,
-    bbox=dict(boxstyle="round,pad=0.45", facecolor="#FFFBEB", edgecolor="#D97706", linewidth=0.9),
+    bbox=dict(facecolor="white", alpha=0.85, edgecolor="none", pad=2.5),
     zorder=5
 )
 
@@ -297,7 +321,7 @@ fig.text(
 footer = (
     f"Scoring: JASPAR CORE MA0596.1 (SREBF2, N = {N_sites} sites; +0.25/base pseudocount; uniform 0.25 background). "
     f"Asterisks (*) mark invariant MA0596.1 positions (2, 3, 4, 9).\n"
-    f"Background null: 100,000 random 750-bp windows matched to Element 2 base composition (42.8% GC, chrX:16,023,956-16,024,956), both strands, seed = 42 "
+    f"Background null: {bg_n:,} random {bg_win:,}-bp windows (the element's length) matched to Element 2 base composition (42.8% GC, chrX:16,023,956-16,024,956), both strands, seed = {bg_seed} "
     f"(median = {bg_med:.2f}, 95th = {bg_p95:.2f}, 99th = {bg_p99:.2f} bits).\n"
     "Red cells mark substitutions breaking the 5'-PyCAPy-3' direct-repeat half-site consensus (Vallett et al., 1996).\n"
     "Human LDLR mutagenized in Smith et al. (1990); mouse Cyp51 binding-validated in Rozman et al. (1999); Element 2 has zero canonical CACGTG E-boxes (Athanikar & Osborne, 1998)."
@@ -309,4 +333,5 @@ pdf_path = os.path.abspath(os.path.join(out_dir, "AP1S2_MA0596_SRE1_halfsite_ana
 fig.savefig(png_path, dpi=300, facecolor="white")
 fig.savefig(pdf_path, facecolor="white")
 plt.close(fig)
-print("Regenerated Panel 3D with GC-matched background (6.45 / 12.28 / 14.43, n=100,000, seed=42):", png_path)
+print(f"Regenerated Panel 3D with composition-matched background ({bg_med:.2f} / {bg_p95:.2f} / {bg_p99:.2f}, "
+      f"{bg_win} bp windows, n={bg_n:,}, seed={bg_seed}):", png_path)

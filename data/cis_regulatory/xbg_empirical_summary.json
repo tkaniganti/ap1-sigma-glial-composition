@@ -56,7 +56,7 @@
           "n_primate_ret_rodent_lost": 1,
           "rate_per_kb": 0.999,
           "percentile_le": 47.81,
-          "empirical_p_ge": 0.5219
+          "empirical_p_ge": 0.6125
         }
       }
     },
@@ -174,7 +174,7 @@
           "n_primate_ret_rodent_lost": 1,
           "rate_per_kb": 0.999,
           "percentile_le": 64.47,
-          "empirical_p_ge": 0.3553
+          "empirical_p_ge": 0.7368
         }
       }
     }

@@ -313,7 +313,7 @@ def summarize_against_fg(bg_rows):
                     1 for d in rs
                     if d["hg38"] >= thr and d["rheMac10"] >= thr and d["mm10"] <= 0.10 and d["rn7"] <= 0.10
                 )
-                rate = n_lost / (rlen / 1000.0)
+                rate = round(n_lost / (rlen / 1000.0), 4)
                 bg_rates = [r[f"pr_rl_per_kb_{tag}"] for r in sub]
                 pct = 100.0 * sum(1 for x in bg_rates if x <= rate) / len(bg_rates)
                 gt_pct = 100.0 * sum(1 for x in bg_rates if x >= rate) / len(bg_rates)

@@ -1,6 +1,12 @@
 #!/usr/bin/env python3
 """Build Nature-style Figures 1, 2, and 3 (modeled on Nature s41586-026-11356-z)
-from verified source data in ap1_sigma_glial_composition_v1.1.2.
+from the tables in this bundle.
+
+From v1.1.11 the statistics printed on Figures 1a, 1b, 2b and 3d are read from
+tables, not typed: data/composition/report_tables/donor_level_*.csv and
+individual_level_paired_*.csv (written by scripts/composition/donor_level_stats.py)
+and data/cis_regulatory/sre1_ma0596_null_summary.csv (written by
+scripts/cis_regulatory/score_sre1_motifs.py --null-summary-out).
 """
 import argparse
 import os
@@ -35,31 +41,43 @@ os.makedirs(OUT, exist_ok=True)
 
 plt.rcParams.update({
     "font.family": "sans-serif",
-    "font.sans-serif": ["Liberation Sans", "Helvetica", "Arial", "DejaVu Sans"],
-    "axes.edgecolor": "#222222",
-    "axes.linewidth": 0.75,
-    "xtick.color": "#222222",
-    "ytick.color": "#222222",
-    "text.color": "#1A1A1A",
+    "font.sans-serif": ["Arial", "Liberation Sans", "Helvetica", "DejaVu Sans"],
+    "figure.facecolor": "#FFFFFF",
+    "axes.facecolor": "#FFFFFF",
+    "axes.edgecolor": "#D7D7D7",
+    "axes.linewidth": 0.6,
+    "axes.grid": True,
+    "axes.axisbelow": True,
+    "grid.color": "#F1F1F1",
+    "grid.linewidth": 0.5,
+    "xtick.color": "#81818A",
+    "ytick.color": "#81818A",
+    "xtick.labelcolor": "#37373E",
+    "ytick.labelcolor": "#37373E",
+    "xtick.major.width": 0.6,
+    "ytick.major.width": 0.6,
+    "text.color": "#111114",
+    "axes.labelcolor": "#111114",
     "pdf.fonttype": 42,
     "ps.fonttype": 42,
 })
 
-# Nature s41586-026-11356-z muted palette
-CORAL = "#DF5A4F"
-CORAL_LIGHT = "#F4B4AE"
-CORAL_FILL = "#F8CCC8"
-BLUE = "#4E84B4"
-BLUE_LIGHT = "#A6C8E2"
-BLUE_FILL = "#CCE0F0"
-GREEN = "#2E8B57"
-GREEN_LIGHT = "#9BD0B0"
-GREEN_FILL = "#C9E8D5"
-AMBER = "#E08E36"
-AMBER_FILL = "#F8DFC0"
-SLATE = "#6B7280"
-GREY_LIGHT = "#D1D5DB"
-DARK = "#1F2937"
+# SigCurve-derived palette: tokens read from the app stylesheet, tints composited over white.
+# Hue family carries the biology: cool = high sigma1B state, warm = rodent low state.
+CORAL = "#AE1939"          # --error  : mouse / rodent
+CORAL_LIGHT = "#E5B5C0"
+CORAL_FILL = "#EFD1D7"
+BLUE = "#1D4ED8"           # --accent : human / macaque
+BLUE_LIGHT = "#B7C6F3"
+BLUE_FILL = "#D2DCF7"
+GREEN = "#0F766E"          # --fit    : zebrafish outgroup
+GREEN_LIGHT = "#B2D3D1"
+GREEN_FILL = "#CFE4E2"
+AMBER = "#884408"          # --amber  : rat / secondary series
+AMBER_FILL = "#E7DACE"
+SLATE = "#62626B"          # --mute
+GREY_LIGHT = "#D5D5DC"
+DARK = "#111114"           # --ink
 
 # Classic WebLogo / Nature DNA base colors
 BASE_COL = {
@@ -71,22 +89,22 @@ BASE_COL = {
 
 
 def style_nature_ax(ax, grid_y=False):
+    # SigCurve chrome: hairline frame and a continuous hairline y-grid on every panel.
     ax.spines["top"].set_visible(False)
     ax.spines["right"].set_visible(False)
-    ax.spines["left"].set_linewidth(0.75)
-    ax.spines["bottom"].set_linewidth(0.75)
-    ax.spines["left"].set_color("#222222")
-    ax.spines["bottom"].set_color("#222222")
-    ax.tick_params(direction="out", width=0.75, length=3.2, labelsize=7.5)
-    if grid_y:
-        ax.yaxis.grid(True, linestyle=":", linewidth=0.5, color="#E2E8F0", zorder=0)
-        ax.set_axisbelow(True)
-    else:
-        ax.grid(False)
+    ax.spines["left"].set_linewidth(0.6)
+    ax.spines["bottom"].set_linewidth(0.6)
+    ax.spines["left"].set_color("#D7D7D7")
+    ax.spines["bottom"].set_color("#D7D7D7")
+    ax.tick_params(direction="out", width=0.6, length=3.0, labelsize=7.5,
+                   color="#81818A", labelcolor="#37373E")
+    ax.yaxis.grid(True, linestyle="-", linewidth=0.5, color="#F1F1F1", zorder=0)
+    ax.xaxis.grid(False)
+    ax.set_axisbelow(True)
 
 
 def add_panel_label(fig, x, y, letter):
-    fig.text(x, y, letter, fontsize=11.5, fontweight="bold", ha="left", va="top", color="#111111")
+    fig.text(x, y, letter, fontsize=11.5, fontweight="bold", ha="left", va="top", color="#111114")
 
 
 def draw_boxplot_strip(ax, groups, positions, fill_cols, edge_cols, seed=42, box_w=0.44):
@@ -153,20 +171,56 @@ def draw_sequence_logo(ax, pfm_fwd):
 # =============================================================================
 # FIGURE 1 — Nature style (a, b, c)
 # =============================================================================
-ms = pd.read_csv(os.path.join(STAGE, "data/composition/report_tables/master_shares.csv"))
+import json as _json
+
+RT = os.path.join(STAGE, "data/composition/report_tables")
+ms = pd.read_csv(os.path.join(RT, "master_shares.csv"))
 odc = ms[ms["class"].str.lower() == "oligodendrocyte"]
 
-sp_order = ["human", "macaque", "zebrafish", "mouse", "rat"]
-sp_labels = ["Human\n(n = 13)", "Macaque\n(n = 3)", "Zebrafish\n(n = 4)", "Mouse\n(n = 14)", "Rat\n(n = 36)"]
-f1a_groups = [odc[odc["species"] == s]["share_AP1S2"].values for s in sp_order]
-assert [len(g) for g in f1a_groups] == [13, 3, 4, 14, 36]
+# One value per individual.  A row of master_shares.csv is a unit: one donor in one
+# dataset and one region.  Human donors recur across datasets and regions, so the 13
+# human oligodendrocyte units are 4 donors; every other species has one unit per
+# individual.  Boxes, filled points and tests use individuals; the human units are
+# drawn behind them as open circles.
+dls = _json.load(open(os.path.join(RT, "donor_level_stats.json"), encoding="utf-8"))
+f1a_ind = pd.read_csv(os.path.join(RT, "donor_level_F1a_values.csv"))
+f1a_pw = pd.read_csv(os.path.join(RT, "donor_level_F1a_pairwise.csv"))
+pair_ind = pd.read_csv(os.path.join(RT, "individual_level_paired_opc_oligo.csv"))
+pair_sum = pd.read_csv(os.path.join(RT, "individual_level_paired_summary.csv")).set_index("paired_set")
+by_class = pd.read_csv(os.path.join(RT, "donor_level_by_class.csv")).set_index("cell_class")
+UNIT_GREY = "#81818A"
 
-xl_f2 = pd.read_excel(os.path.join(STAGE, "source_data/figure_source_data_and_statistics.xlsx"),
-                      sheet_name="Fig2", skiprows=2)
-primate_diff = xl_f2[xl_f2["species"].isin(["human", "macaque"])]["difference"].dropna().astype(float).values
-mouse_diff = xl_f2[xl_f2["species"] == "mouse"]["difference"].dropna().astype(float).values
-rat_diff = xl_f2[xl_f2["species"] == "rat"]["difference"].dropna().astype(float).values
-assert len(primate_diff) == 12 and len(mouse_diff) == 12 and len(rat_diff) == 19
+
+def fmt_p(p):
+    """Compact scientific notation with three significant figures: 6.54e-4."""
+    m, e = f"{float(p):.2e}".split("e")
+    return f"{m}e{int(e)}"
+
+
+sp_order = ["human", "macaque", "mouse", "rat"]
+f1a_groups = [f1a_ind[f1a_ind["species"] == s]["share_AP1S2"].values for s in sp_order]
+f1a_units = [odc[odc["species"] == s]["share_AP1S2"].values for s in sp_order]
+assert [len(g) for g in f1a_groups] == [4, 3, 14, 36]
+assert [len(g) for g in f1a_units] == [13, 3, 14, 36]
+sp_labels = [f"Human\n(n = {len(f1a_groups[0])} donors;\n{len(f1a_units[0])} units)", "Macaque\n(n = 3)",
+             "Mouse\n(n = 14)", "Rat\n(n = 36)"]
+
+
+def _ind_diffs(name):
+    return pair_ind[pair_ind["paired_set"] == name]["difference"].astype(float).values
+
+
+primate_diff = _ind_diffs("primate_all")
+mouse_diff = _ind_diffs("mouse_BICCN_M1")
+rat_diff = _ind_diffs("rat_amygdala")
+assert (len(primate_diff), len(mouse_diff), len(rat_diff)) == (7, 12, 19)
+_key = ["species", "dataset", "region", "unit"]
+_od = ms[ms["cell_type"] == "oligodendrocyte"][_key + ["share_AP1S2"]]
+_op = ms[ms["cell_type"] == "oligodendrocyte precursor cell"][_key + ["share_AP1S2"]]
+_pu = _od.merge(_op, on=_key, suffixes=("_oligo", "_opc")).dropna()
+_pu = _pu[_pu["species"].isin(["human", "macaque"])]
+primate_unit_diff = (_pu["share_AP1S2_oligo"] - _pu["share_AP1S2_opc"]).values
+assert len(primate_unit_diff) == int(pair_sum.loc["primate_all", "n_units"]) == 15
 
 sea = pd.read_csv(os.path.join(STAGE, "data/expression/seaad_odc_per_donor_results.csv"))
 sea = sea[~sea["young_allen"].astype(bool)].copy()
@@ -182,32 +236,41 @@ ax1c = fig1.add_axes([0.735, 0.17, 0.24, 0.70])
 
 # Panel a
 draw_boxplot_strip(
-    ax1a, f1a_groups, np.arange(5),
-    [BLUE_FILL, BLUE_FILL, GREEN_FILL, CORAL_FILL, CORAL_FILL],
-    [BLUE, BLUE, GREEN, CORAL, CORAL],
+    ax1a, f1a_groups, np.arange(4),
+    [BLUE_FILL, BLUE_FILL, CORAL_FILL, CORAL_FILL],
+    [BLUE, BLUE, CORAL, CORAL],
     seed=11, box_w=0.48
 )
-ax1a.plot([2.5, 2.5], [0.0, 1.02], color="#9CA3AF", linestyle="--", linewidth=0.8, zorder=1)
-for i, (g, col) in enumerate(zip(f1a_groups, [BLUE, BLUE, GREEN, CORAL, CORAL])):
+ax1a.plot([1.5, 1.5], [0.0, 1.02], color="#81818A", linestyle="--", linewidth=0.8, zorder=1)
+# The 13 human donor-by-region units, behind the four donor values
+_rng_u = np.random.default_rng(7)
+ax1a.scatter(_rng_u.uniform(-0.21, 0.21, size=len(f1a_units[0])), f1a_units[0], s=9,
+             facecolor="none", edgecolor=UNIT_GREY, linewidth=0.55, zorder=4.5)
+ax1a.text(0.0, 0.70, "open circles:\n13 donor-by-\nregion units", ha="center", va="top",
+          fontsize=6.2, color=UNIT_GREY, linespacing=1.15)
+for i, (g, u, col) in enumerate(zip(f1a_groups, f1a_units, [BLUE, BLUE, CORAL, CORAL])):
     med = float(np.median(g))
-    y_lbl = max(g) + 0.032 if i != 2 else min(g) - 0.065
-    ax1a.text(i, y_lbl, f"{med:.2f}", ha="center", va="bottom" if i != 2 else "top",
+    y_lbl = max(max(g), max(u)) + 0.032
+    ax1a.text(i, y_lbl, f"{med:.2f}", ha="center", va="bottom",
               fontsize=7.6, fontweight="bold", color=col)
-# Significance bracket Human vs Mouse — clean clearance above 0.84 and divider line
-ax1a.plot([0, 0, 3, 3], [1.08, 1.11, 1.11, 1.08], color="#222222", linewidth=0.75)
-ax1a.text(1.5, 1.13, "KW H = 51.75, P = 1.55e-10\nHuman vs. mouse q = 5.63e-5",
-          ha="center", va="bottom", fontsize=6.8, color="#222222")
-ax1a.text(1.0, 0.04, "Ancestral high\n(primate + fish)", ha="center", va="bottom",
+# Significance bracket Human vs Mouse, clear of the human values and the divider line
+_kw = dls["F1a_kruskal_individual_level"]
+_hm = f1a_pw[(f1a_pw["a"] == "human") & (f1a_pw["b"] == "mouse")].iloc[0]
+ax1a.plot([0, 0, 2, 2], [1.08, 1.11, 1.11, 1.08], color="#62626B", linewidth=0.75)
+ax1a.text(1.0, 1.13, f"Human vs. mouse exact P = {fmt_p(_hm['exact_p'])}\n"
+                     f"(complete separation, U = 56, saturated)",
+          ha="center", va="bottom", fontsize=6.8, color="#62626B")
+ax1a.text(0.5, 0.04, "Primates\n(high σ1B)", ha="center", va="bottom",
           fontsize=6.9, style="italic", color=BLUE)
-ax1a.text(3.5, 0.04, "Derived\nrodent loss", ha="center", va="bottom",
+ax1a.text(2.5, 0.04, "Rodents\n(low σ1B)", ha="center", va="bottom",
           fontsize=6.9, style="italic", color=CORAL)
-ax1a.set_xticks(range(5))
+ax1a.set_xticks(range(4))
 ax1a.set_xticklabels(sp_labels, fontsize=7.2)
-ax1a.set_xlim(-0.55, 4.55)
+ax1a.set_xlim(-0.55, 3.55)
 ax1a.set_ylim(0.0, 1.32)
 ax1a.set_yticks([0.0, 0.2, 0.4, 0.6, 0.8, 1.0])
 ax1a.set_ylabel("AP1S2 / (AP1S1 + AP1S2) share", fontsize=8.0)
-ax1a.set_title("Five-species mature ODCs", loc="left", fontsize=8.8, fontweight="bold", pad=8)
+ax1a.set_title("Four-species mammalian ODCs", loc="left", fontsize=8.8, fontweight="bold", pad=8)
 style_nature_ax(ax1a)
 add_panel_label(fig1, 0.012, 0.96, "a")
 
@@ -218,21 +281,35 @@ draw_boxplot_strip(
     [BLUE, CORAL, AMBER],
     seed=22, box_w=0.46
 )
-ax1b.axhline(0.0, color="#555555", linestyle="--", linewidth=0.85, zorder=1)
-for i, (g, col, above) in enumerate(zip([primate_diff, mouse_diff, rat_diff],
-                                        [BLUE, CORAL, AMBER], [True, False, True])):
+ax1b.axhline(0.0, color="#62626B", linestyle="--", linewidth=0.85, zorder=1)
+# The 15 primate donor-by-region units, behind the seven individuals
+_rng_b = np.random.default_rng(8)
+ax1b.scatter(_rng_b.uniform(-0.21, 0.21, size=len(primate_unit_diff)), primate_unit_diff, s=9,
+             facecolor="none", edgecolor=UNIT_GREY, linewidth=0.55, zorder=4.5)
+ax1b.text(0.0, -0.025, "open circles:\n15 donor-by-\nregion units", ha="center", va="top",
+          fontsize=6.2, color=UNIT_GREY, linespacing=1.15)
+for i, (g, u, col, above) in enumerate(zip([primate_diff, mouse_diff, rat_diff],
+                                           [primate_unit_diff, mouse_diff, rat_diff],
+                                           [BLUE, CORAL, AMBER], [True, False, True])):
     med = float(np.median(g))
-    y_lbl = max(g) + 0.025 if above else min(g) - 0.03
+    y_lbl = max(max(g), max(u)) + 0.025 if above else min(g) - 0.03
     ax1b.text(i, y_lbl, f"{med:+.2f}", ha="center", va="bottom" if above else "top",
               fontsize=7.6, fontweight="bold", color=col)
-ax1b.text(1.95, 0.37, "Mouse M1 sign reversal\nP = 4.88e-4", ha="right", va="top",
-          fontsize=6.8, color="#222222",
-          bbox=dict(boxstyle="round,pad=0.28", facecolor="#F8FAFC", edgecolor="#CBD5E1", linewidth=0.6))
+_pp, _mp, _rp = pair_sum.loc["primate_all"], pair_sum.loc["mouse_BICCN_M1"], pair_sum.loc["rat_amygdala"]
+ax1b.text(2.47, 0.405, "Exact Wilcoxon P\n"
+                       f"Primate {fmt_p(_pp['wilcoxon_exact_p'])}\n"
+                       f"Mouse M1 {fmt_p(_mp['wilcoxon_exact_p'])}\n"
+                       f"Rat {fmt_p(_rp['wilcoxon_exact_p'])}", ha="right", va="top",
+          fontsize=6.6, color="#62626B", linespacing=1.25,
+          bbox=dict(boxstyle="round,pad=0.28", facecolor="none", edgecolor="none"))
 ax1b.set_xticks(range(3))
-ax1b.set_xticklabels(["Primate\n(12/12 +)", "Mouse M1\n(12/12 -)", "Rat amyg.\n(13/19 +)"], fontsize=7.2)
+ax1b.set_xticklabels([
+    f"Primate\n({int(_pp['individuals_up'])}/{int(_pp['n_individuals'])} +;\n{int(_pp['n_units'])} units)",
+    f"Mouse M1\n({int(_mp['n_individuals']) - int(_mp['individuals_up'])}/{int(_mp['n_individuals'])} -)",
+    f"Rat amyg.\n({int(_rp['individuals_up'])}/{int(_rp['n_individuals'])} +)"], fontsize=7.2)
 ax1b.set_xlim(-0.55, 2.55)
 ax1b.set_ylim(-0.30, 0.42)
-ax1b.set_ylabel("Within-donor \u0394 share (ODC - OPC)", fontsize=8.0)
+ax1b.set_ylabel("Within-individual \u0394 share (ODC - OPC)", fontsize=8.0)
 ax1b.set_title("Paired OPC to ODC shift", loc="left", fontsize=8.8, fontweight="bold", pad=8)
 style_nature_ax(ax1b)
 add_panel_label(fig1, 0.392, 0.96, "b")
@@ -241,21 +318,25 @@ add_panel_label(fig1, 0.392, 0.96, "b")
 draw_boxplot_strip(
     ax1c, [sea_norm_80, sea_norm_all, sea_dem], np.arange(3),
     [BLUE_FILL, BLUE_FILL, AMBER_FILL],
-    [BLUE, "#3A6B94", AMBER],
+    [BLUE, "#3B5FC0", AMBER],
     seed=33, box_w=0.46
 )
-for i, (g, col) in enumerate(zip([sea_norm_80, sea_norm_all, sea_dem], [BLUE, "#3A6B94", AMBER])):
+for i, (g, col) in enumerate(zip([sea_norm_80, sea_norm_all, sea_dem], [BLUE, "#3B5FC0", AMBER])):
     med = float(np.median(g))
     ax1c.text(i, max(g) + 0.022, f"{med:.3f}", ha="center", va="bottom",
               fontsize=7.5, fontweight="bold", color=col)
-ax1c.plot([1, 1, 2, 2], [1.03, 1.055, 1.055, 1.03], color="#222222", linewidth=0.75)
+ax1c.plot([1, 1, 2, 2], [1.03, 1.055, 1.055, 1.03], color="#62626B", linewidth=0.75)
 ax1c.text(1.5, 1.068, "U = 776, P = 0.556 (depth P = 0.620)", ha="center", va="bottom",
-          fontsize=6.7, color="#222222")
+          fontsize=6.7, color="#62626B")
 ax1c.axhline(0.337, color=CORAL, linestyle="--", linewidth=0.9, zorder=1)
 ax1c.text(2.45, 0.358, "Mouse M1 nuclear (0.337)", ha="right", va="bottom",
           fontsize=6.8, fontweight="bold", color=CORAL)
 ax1c.set_xticks(range(3))
-ax1c.set_xticklabels(["Norm. 80+\n(n = 39)", "Normal\n(n = 42)", "Dementia\n(n = 40)"], fontsize=7.2)
+# The 39 normal donors aged 80 or over are a subset of the 42 normal donors
+assert set(sea[(sea["disease"].str.lower() == "normal") & (sea["aged80plus"].astype(bool))].index) <= \
+    set(sea[sea["disease"].str.lower() == "normal"].index)
+ax1c.set_xticklabels([f"Normal 80+\n({len(sea_norm_80)} of the {len(sea_norm_all)})",
+                      f"Normal, all\n(n = {len(sea_norm_all)})", f"Dementia\n(n = {len(sea_dem)})"], fontsize=7.2)
 ax1c.set_xlim(-0.55, 2.55)
 ax1c.set_ylim(0.26, 1.16)
 ax1c.set_yticks([0.3, 0.5, 0.7, 0.9, 1.0])
@@ -281,7 +362,7 @@ fig2a_data = {
     "vs. AP1M1": [1.296648686439004, 1.300836438546178, 1.666708860828542],
 }
 refs = list(fig2a_data.keys())
-cols_2a = [BLUE, GREEN, "#5FA89A"]
+cols_2a = [BLUE, GREEN, "#0F766E"]
 jitters = [-0.08, 0.08, 0.0]
 
 for i, (lbl, col) in enumerate(zip(refs, cols_2a)):
@@ -289,11 +370,11 @@ for i, (lbl, col) in enumerate(zip(refs, cols_2a)):
     med = float(np.median(vals))
     ax2a.bar(i, med, width=0.52, color=col, alpha=0.88, edgecolor="none", zorder=2)
     # Range whisker (Nature panel i-k style)
-    ax2a.plot([i, i], [vals.min(), vals.max()], color="#222222", linewidth=0.9, zorder=3)
+    ax2a.plot([i, i], [vals.min(), vals.max()], color="#62626B", linewidth=0.9, zorder=3)
     xs = [i + j for j in jitters]
-    ax2a.scatter(xs, vals, s=22, facecolor="white", edgecolor="#222222", linewidths=0.85, zorder=4)
+    ax2a.scatter(xs, vals, s=22, facecolor="white", edgecolor="#62626B", linewidths=0.85, zorder=4)
     ax2a.text(i, vals.max() + 0.10, f"+{med:.2f}", ha="center", va="bottom",
-              fontsize=7.8, fontweight="bold", color="#222222")
+              fontsize=7.8, fontweight="bold", color="#62626B")
 
 ax2a.set_xticks(range(3))
 ax2a.set_xticklabels(refs, fontsize=7.6)
@@ -305,35 +386,32 @@ ax2a.set_title("Reference-subunit bias", loc="left", fontsize=8.8, fontweight="b
 style_nature_ax(ax2a)
 add_panel_label(fig2, 0.014, 0.96, "a")
 
-classes = [
-    "Astrocyte (13 vs. 48)",
-    "Oligodendrocyte (13 vs. 50)",
-    "Microglia (8 vs. 20)",
-    "OPC (12 vs. 33)",
-    "PVALB interneuron (5 vs. 5)",
-    "SST interneuron (5 vs. 21)",
-]
-gaps = [0.66, 0.56, 0.53, 0.36, 0.33, 0.26]
-aucs = [
-    "AUC 1.00, q = 2.5e-7",
-    "AUC 1.00, q = 2.5e-7",
-    "AUC 1.00, q = 1.5e-4",
-    "AUC 1.00, q = 1.6e-6",
-    "AUC 1.00, q = 1.6e-2",
-    "AUC 0.99, q = 1.5e-4",
-]
-cols_2b = [GREEN, BLUE, GREEN, GREEN, "#9AA5B1", "#9AA5B1"]
+# Human donors against rodent animals: one value per human donor, exact Mann-Whitney,
+# Benjamini-Hochberg across the 12 classes tested (donor_level_by_class.csv)
+_cls = [("astrocyte", "Astrocyte", GREEN), ("oligodendrocyte", "Oligodendrocyte", BLUE),
+        ("microglial cell", "Microglia", GREEN), ("OPC", "OPC", GREEN),
+        ("pvalb GABAergic interneuron", "PVALB interneuron", "#A1A1AC"),
+        ("sst GABAergic interneuron", "SST interneuron", "#A1A1AC")]
+assert len(by_class) == int(dls["F2b_n_classes_tested"]) == 12
+classes, gaps, aucs, cols_2b = [], [], [], []
+for _k, _name, _col in _cls:
+    _r = by_class.loc[_k]
+    classes.append(f"{_name} ({int(_r['human_donors'])} vs. {int(_r['rodent_individuals'])})")
+    gaps.append(float(_r["gap"]))
+    aucs.append(f"AUC {_r['AUC']:.2f}, q = {fmt_p(_r['bh_q_12'])}")
+    cols_2b.append(_col)
+assert gaps == sorted(gaps, reverse=True), "Figure 2b classes are no longer in order of gap"
 y_b = np.arange(len(classes))[::-1]
 
 ax2b.barh(y_b, gaps, height=0.56, color=cols_2b, alpha=0.88, edgecolor="none", zorder=2)
 for yi, g, a in zip(y_b, gaps, aucs):
-    ax2b.text(g + 0.014, yi, f"+{g:.2f}  ({a})", va="center", ha="left", fontsize=7.3, color="#1A1A1A")
+    ax2b.text(g + 0.014, yi, f"+{g:.2f}  ({a})", va="center", ha="left", fontsize=7.3, color="#111114")
 
 ax2b.set_yticks(y_b)
 ax2b.set_yticklabels(classes, fontsize=7.5)
 ax2b.set_xlim(0, 1.05)
 ax2b.set_xticks([0.0, 0.2, 0.4, 0.6, 0.8])
-ax2b.set_xlabel("Human minus rodent median AP1S2 share (master_shares.csv)", fontsize=8.0)
+ax2b.set_xlabel("Human minus rodent median AP1S2 share (n = human donors vs. rodent animals)", fontsize=8.0)
 ax2b.set_title("Multi-class human-vs.-rodent shift across brain cell types",
                loc="left", fontsize=8.8, fontweight="bold", pad=8)
 style_nature_ax(ax2b)
@@ -341,13 +419,13 @@ style_nature_ax(ax2b)
 # Minimal Nature-style control note
 ax2b.text(
     0.99, 0.04,
-    "Within-study bulk control (GSE73721)\n"
+    "Within-study bulk astrocyte control (GSE73721)\n"
     "Uniform 0.1 FPKM floor; AP family P = 0.16\n"
     "Human (n = 10): AP1S1 37.4th < AP1S2 50.2nd\n"
     "Mouse (n = 4): AP1S1 57.7th > AP1S2 48.8th",
     transform=ax2b.transAxes, ha="right", va="bottom", fontsize=6.7,
-    color="#374151", linespacing=1.35,
-    bbox=dict(boxstyle="round,pad=0.35", facecolor="#F8FAFC", edgecolor="#CBD5E1", linewidth=0.6)
+    color="#37373E", linespacing=1.35,
+    bbox=dict(boxstyle="round,pad=0.35", facecolor="none", edgecolor="none")
 )
 add_panel_label(fig2, 0.365, 0.96, "b")
 
@@ -381,13 +459,13 @@ x_e = np.arange(3)
 w = 0.33
 ax3a.bar(x_e - w/2, hum_v, width=w, color=BLUE, alpha=0.90, label="Human (hg38)", zorder=3)
 ax3a.bar(x_e + w/2, mou_v, width=w, color=CORAL, alpha=0.90, label="Mouse (mm10)", zorder=3)
-ax3a.axhline(1.0, color="#888888", linestyle="--", linewidth=0.75, zorder=1)
+ax3a.axhline(1.0, color="#81818A", linestyle="--", linewidth=0.75, zorder=1)
 for xi, hv, mv in zip(x_e, hum_v, mou_v):
     ax3a.text(xi - w/2, hv + 0.12, f"{hv:.2f}", ha="center", va="bottom", fontsize=7.4, color=BLUE, fontweight="bold")
     ax3a.text(xi + w/2, mv + 0.12, f"{mv:.2f}", ha="center", va="bottom", fontsize=7.4, color=CORAL, fontweight="bold",
               bbox=dict(facecolor="white", edgecolor="none", pad=0.4))
-ax3a.text(0, 6.05, "spec 4.79\nvs. 3.58", ha="center", va="bottom", fontsize=6.9, color="#374151")
-ax3a.text(1, 2.05, "spec 1.60 vs. 1.14\n39.5% repeat", ha="center", va="bottom", fontsize=6.9, color="#374151")
+ax3a.text(0, 6.05, "spec 4.79\nvs. 3.58", ha="center", va="bottom", fontsize=6.9, color="#37373E")
+ax3a.text(1, 2.05, "spec 1.60 vs. 1.14\n39.5% repeat", ha="center", va="bottom", fontsize=6.9, color="#37373E")
 ax3a.text(2, 2.75, "spec 2.07\nvs. 0.67", ha="center", va="bottom", fontsize=7.0, color=AMBER, fontweight="bold")
 ax3a.set_xticks(x_e)
 ax3a.set_xticklabels(elems, fontsize=7.6)
@@ -450,39 +528,39 @@ ax3c.set_xlim(0, 100)
 ax3c.set_ylim(0, 10)
 ax3c.axis("off")
 ax3c.text(0.0, 10.15, "Element 2 (+168.3 kb): focal primate-present SRE-1 divergence inside STEAM-v1 ODC peak bin",
-          fontsize=8.8, fontweight="bold", ha="left", va="top", color="#111111")
+          fontsize=8.8, fontweight="bold", ha="left", va="top", color="#111114")
 
 # Genomic track line
-ax3c.plot([2, 47], [5.2, 5.2], color="#94A3B8", linewidth=2.2, solid_capstyle="round", zorder=1)
+ax3c.plot([2, 47], [5.2, 5.2], color="#81818A", linewidth=2.2, solid_capstyle="round", zorder=1)
 # DMR core rounded box
 dmr_box = FancyBboxPatch((6.5, 3.4), 14.5, 3.6, boxstyle="round,pad=0.25,rounding_size=0.45",
                          facecolor=BLUE_FILL, edgecolor=BLUE, linewidth=1.1, zorder=2)
 ax3c.add_patch(dmr_box)
 ax3c.text(13.75, 5.2, "DMR core\n(218 bp, 0% repeat)", ha="center", va="center",
-          fontsize=7.3, fontweight="bold", color="#1E3A5F", zorder=3)
+          fontsize=7.3, fontweight="bold", color="#1D4ED8", zorder=3)
 ax3c.text(13.75, 1.8, "BACH1 + NFE2L2 (NRF2)\npost = 0.875 (all 4 sp.)", ha="center", va="center",
-          fontsize=6.8, color="#374151")
+          fontsize=6.8, color="#37373E")
 
 # 248 bp arrow
 ax3c.annotate("", xy=(31.0, 7.2), xytext=(21.3, 7.2),
-              arrowprops=dict(arrowstyle="<->", color="#4B5563", lw=0.9))
-ax3c.text(26.15, 7.55, "248 bp", ha="center", va="bottom", fontsize=7.0, color="#4B5563")
+              arrowprops=dict(arrowstyle="<->", color="#62626B", lw=0.9))
+ax3c.text(26.15, 7.55, "248 bp", ha="center", va="bottom", fontsize=7.0, color="#62626B")
 
 # Human ODC ATAC peak box
 atac_box = FancyBboxPatch((31.2, 3.4), 13.0, 3.6, boxstyle="round,pad=0.25,rounding_size=0.45",
                           facecolor=AMBER_FILL, edgecolor=AMBER, linewidth=1.1, zorder=2)
 ax3c.add_patch(atac_box)
 ax3c.text(37.7, 5.2, "STEAM-v1 ODC\npeak bin", ha="center", va="center",
-          fontsize=7.3, fontweight="bold", color="#7C2D12", zorder=3)
+          fontsize=7.3, fontweight="bold", color="#884408", zorder=3)
 ax3c.text(37.7, 1.8, "SRE-1 motif\nchrX:16,024,750-759", ha="center", va="center",
-          fontsize=6.8, fontweight="bold", color="#9A3412")
+          fontsize=6.8, fontweight="bold", color="#884408")
 
 # Right panel: 4-species SRE-1 alignment card
 aln_bg = FancyBboxPatch((50.5, 0.6), 49.0, 7.7, boxstyle="round,pad=0.2,rounding_size=0.4",
-                        facecolor="#F8FAFC", edgecolor="#CBD5E1", linewidth=0.8, zorder=1)
+                        facecolor="#FAFAF8", edgecolor="#E4E4E4", linewidth=0.8, zorder=1)
 ax3c.add_patch(aln_bg)
 ax3c.text(52.2, 7.55, "4-species SRE-1 alignment (mismatches vs. human shaded coral)",
-          fontsize=7.3, fontweight="bold", color="#1F2937", ha="left", va="center")
+          fontsize=7.3, fontweight="bold", color="#111114", ha="left", va="center")
 
 sp_rows = [
     ("Human (hg38)",       "GTCACCCCAC", "0.376", "2/2 hs (14.89 b)", BLUE),
@@ -500,13 +578,13 @@ for ri, (sp_name, seq, post, sc, col) in enumerate(sp_rows):
         if is_mm:
             ax3c.add_patch(Rectangle((x_c - 0.56, y_r - 0.52), 1.12, 1.04,
                                      facecolor=CORAL_FILL, edgecolor="none", zorder=2))
-            tcol = "#B91C1C"
+            tcol = "#AE1939"
         elif ci in (1, 2, 3, 4, 6, 7, 8, 9) and ri < 2:
             ax3c.add_patch(Rectangle((x_c - 0.56, y_r - 0.52), 1.12, 1.04,
                                      facecolor=GREEN_FILL, edgecolor="none", alpha=0.65, zorder=2))
-            tcol = "#111827"
+            tcol = "#111114"
         else:
-            tcol = "#111827"
+            tcol = "#111114"
         ax3c.text(x_c, y_r, ch, fontsize=7.3, fontweight="bold", family="monospace",
                   color=tcol, ha="center", va="center", zorder=3)
     ax3c.text(81.6, y_r, f"post = {post}", fontsize=7.0, fontweight="bold", color=col, ha="left", va="center")
@@ -526,8 +604,8 @@ comp_map = {"A": "T", "T": "A", "C": "G", "G": "C"}
 pfm_fwd = {b: list(reversed(pfm_cat[comp_map[b]])) for b in "ACGT"}
 
 # Shaded half-site bands on logo axis (exact Nature panel i/j/k styling)
-ax3d_logo.axvspan(1.5, 5.5, color="#E0F2F1", alpha=0.75, zorder=0)   # hs1 (pos 2-5)
-ax3d_logo.axvspan(6.5, 10.5, color="#FDECE2", alpha=0.75, zorder=0)  # hs2 (pos 7-10)
+ax3d_logo.axvspan(1.5, 5.5, color="#E2EFEE", alpha=0.75, zorder=0)   # hs1 (pos 2-5)
+ax3d_logo.axvspan(6.5, 10.5, color="#F1E9E1", alpha=0.75, zorder=0)  # hs2 (pos 7-10)
 draw_sequence_logo(ax3d_logo, pfm_fwd)
 
 # Colored horizontal brackets & labels above the logo (exact Nature panel i/j/k!)
@@ -574,10 +652,10 @@ for ri, (name, seq, hs_txt, col) in enumerate(seq_rows):
     y_r = 8.6 - ri * 1.48
     if ri == 2:
         ax3d_seq.add_patch(FancyBboxPatch((0.5, y_r - 0.58), 99.0, 1.16, boxstyle="round,pad=0.05",
-                                          facecolor="#EFF6FF", edgecolor="none", zorder=0))
+                                          facecolor="#EBEFFB", edgecolor="none", zorder=0))
     elif ri == 5:
         ax3d_seq.add_patch(FancyBboxPatch((0.5, y_r - 0.58), 99.0, 1.16, boxstyle="round,pad=0.05",
-                                          facecolor="#FEF2F2", edgecolor="none", zorder=0))
+                                          facecolor="#F9EDEF", edgecolor="none", zorder=0))
     ax3d_seq.text(1.2, y_r, name, fontsize=7.2, fontweight="bold", color=col, ha="left", va="center")
     for ci, ch in enumerate(seq):
         xc = col_centers[ci]
@@ -587,13 +665,13 @@ for ri, (name, seq, hs_txt, col) in enumerate(seq_rows):
         if breaks_hs1 or breaks_hs2:
             ax3d_seq.add_patch(Rectangle((xc - 2.6, y_r - 0.50), 5.2, 1.00,
                                          facecolor=CORAL_FILL, edgecolor=CORAL, linewidth=0.55, zorder=2))
-            tcol = "#B91C1C"
+            tcol = "#AE1939"
         elif ci in (1, 2, 3, 4, 6, 7, 8, 9):
             ax3d_seq.add_patch(Rectangle((xc - 2.6, y_r - 0.50), 5.2, 1.00,
-                                         facecolor="#F0FDF4", edgecolor="#BBF7D0", linewidth=0.45, zorder=2))
-            tcol = "#111827"
+                                         facecolor="#E9F3F2", edgecolor="#C3DDDB", linewidth=0.45, zorder=2))
+            tcol = "#111114"
         else:
-            tcol = "#4B5563"
+            tcol = "#62626B"
         ax3d_seq.text(xc, y_r, ch, fontsize=7.4, fontweight="bold", family="monospace",
                       color=tcol, ha="center", va="center", zorder=3)
     ax3d_seq.text(98.8, y_r, hs_txt, fontsize=7.0, fontweight="bold", color=col, ha="right", va="center")
@@ -604,21 +682,26 @@ bar_scores = [16.40, 15.64, 14.89, 13.15, 5.47, 1.99]
 bar_cols   = [GREEN, GREEN, BLUE, AMBER, AMBER, CORAL]
 xb = np.arange(len(bar_scores))
 
-ax3d_bar.axhspan(0, 6.45, color="#F1F5F9", alpha=0.65, zorder=0)
-ax3d_bar.axhline(6.45, color="#64748B", linestyle="--", linewidth=0.9, zorder=1)
-ax3d_bar.axhline(12.28, color="#334155", linestyle=":", linewidth=1.05, zorder=1)
+# Composition-matched null at the element's own length (1,001 bp from v1.1.11)
+_null = pd.read_csv(os.path.join(STAGE, "data/cis_regulatory/sre1_ma0596_null_summary.csv"))
+_null = _null[_null["reported"] == 1].iloc[0]
+NULL_MED, NULL_P95, NULL_P99 = float(_null["median"]), float(_null["p95"]), float(_null["p99"])
+NULL_WIN, NULL_N, NULL_SEED = int(_null["window_bp"]), int(_null["n_draws"]), int(_null["seed"])
+ax3d_bar.axhspan(0, NULL_MED, color="#FAFAF8", alpha=0.65, zorder=0)
+ax3d_bar.axhline(NULL_MED, color="#62626B", linestyle="--", linewidth=0.9, zorder=1)
+ax3d_bar.axhline(NULL_P95, color="#37373E", linestyle=":", linewidth=1.05, zorder=1)
 ax3d_bar.bar(xb, bar_scores, width=0.56, color=bar_cols, alpha=0.90, edgecolor="none", zorder=3)
 for xi, sc, col in zip(xb, bar_scores, bar_cols):
     ax3d_bar.text(xi, sc + 0.35, f"{sc:.2f}", ha="center", va="bottom",
                   fontsize=7.2, fontweight="bold", color=col)
 
-ax3d_bar.text(5.48, 6.72, "Null median (6.45)", ha="right", va="bottom", fontsize=6.7, color="#475569")
-ax3d_bar.text(5.48, 12.52, "Null 95th (12.28)", ha="right", va="bottom", fontsize=6.7, color="#1E293B", fontweight="bold")
+ax3d_bar.text(5.48, NULL_MED + 0.27, f"Null median ({NULL_MED:.2f})", ha="right", va="bottom", fontsize=6.7, color="#62626B")
+ax3d_bar.text(5.48, NULL_P95 + 0.24, f"Null 95th ({NULL_P95:.2f})", ha="right", va="bottom", fontsize=6.7, color="#111114", fontweight="bold")
 ax3d_bar.text(
     5.45, 9.75,
     "Cyp51 vs. mouse Ap1s2\n\u0394 = -11.16 b (pos 1: -3.60;\npos 3 invariant: -7.56)",
-    ha="right", va="center", fontsize=6.5, color="#7C2D12",
-    bbox=dict(boxstyle="round,pad=0.28", facecolor="#FFFBEB", edgecolor=AMBER, linewidth=0.6)
+    ha="right", va="center", fontsize=6.5, color="#884408",
+    bbox=dict(boxstyle="round,pad=0.28", facecolor="none", edgecolor="none")
 )
 ax3d_bar.set_xticks(xb)
 ax3d_bar.set_xticklabels(bar_labels, fontsize=7.1)
@@ -626,7 +709,7 @@ ax3d_bar.set_xlim(-0.55, 5.58)
 ax3d_bar.set_ylim(0, 19.0)
 ax3d_bar.set_yticks([0, 4, 8, 12, 16])
 ax3d_bar.set_ylabel("MA0596.1 log-odds score (bits)", fontsize=7.8)
-ax3d_bar.set_title("SRE-1 motif score vs. Element 2 null (n = 100,000, seed 42)",
+ax3d_bar.set_title(f"SRE-1 motif score vs. Element 2 null (n = {NULL_N:,}, seed {NULL_SEED})",
                    loc="left", fontsize=8.3, fontweight="bold", pad=8)
 style_nature_ax(ax3d_bar)
 add_panel_label(fig3, 0.012, 0.458, "d")
@@ -635,12 +718,17 @@ add_panel_label(fig3, 0.012, 0.458, "d")
 fig3.text(
     0.04, 0.016,
     "MA0596.1 (47 sites; +0.25 pseudocount, uniform 0.25 background, better strand); asterisks mark invariant positions (2, 3, 4, 9).\n"
-    "Element 2 null: 100,000 random 750-bp windows at 42.8% GC, seed = 42 (median 6.45, 95th 12.28, 99th 14.43 bits); zero canonical CACGTG E-boxes.",
-    fontsize=6.6, color="#4B5563", ha="left", va="bottom"
+    f"Element 2 null: {NULL_N:,} random {NULL_WIN:,}-bp windows (the element's length) at 42.8% GC, seed = {NULL_SEED} "
+    f"(median {NULL_MED:.2f}, 95th {NULL_P95:.2f}, 99th {NULL_P99:.2f} bits); zero canonical CACGTG E-boxes.",
+    fontsize=6.6, color="#62626B", ha="left", va="bottom"
 )
 
-fig3.savefig(os.path.join(OUT, "Figure3_nature_style.png"), dpi=DPI, facecolor="white")
-fig3.savefig(os.path.join(OUT, "Figure3_nature_style.pdf"), facecolor="white")
+
+# Figure 3 of the manuscript is NOT built here. build_figure3_rev32.py is the sole writer
+# of figures/Figure3_nature_style.png; the fig3 below is the superseded SRE-1 half-site
+# panel and must keep a filename of its own.
+fig3.savefig(os.path.join(OUT, "Figure_SRE1_halfsite_superseded.png"), dpi=DPI, facecolor="white")
+fig3.savefig(os.path.join(OUT, "Figure_SRE1_halfsite_superseded.pdf"), facecolor="white")
 plt.close(fig3)
 
-print("SUCCESS: Built Figure1, Figure2, and Figure3 in Nature style.")
+print("SUCCESS: Built Figure1, Figure2, and the superseded SRE-1 half-site panel.\nNOTE: Figure 3 of the manuscript is built by scripts/figures/build_figure3_rev32.py,\n      which is the only script that writes figures/Figure3_nature_style.png.")

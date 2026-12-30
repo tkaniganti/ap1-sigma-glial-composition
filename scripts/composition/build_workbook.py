@@ -42,12 +42,12 @@ def sheet(name, df, title, note=None):
 # README
 ws=wb.active; ws.title='README'
 ws['A1']='AP1S1:AP1S2 composition across species — figure source data'; ws['A1'].font=Font(name='Arial',bold=True,size=14)
-readme=[('Purpose','Every number plotted in each figure of the preliminary data report, with the statistical test used.'),
+readme=[('Purpose','Every number plotted in each figure of the preliminary data report, with the statistical test used. Sheets Fig1A to Fig12 follow that report\'s figure numbers; sheets prefixed MS_ follow the manuscript\'s Figures 1 to 3.'),
         ('Quantity','AP1S2 / (AP1S1 + AP1S2), computed per (donor, cell type) from summed raw counts. Blank below a 20-count floor on the position.'),
-        ('Units','A row is one donor (or one gated replicate unit for the GSE330580 rat set, or one embryo-pool for zebrafish) in one cell type.'),
-        ('Sheet Fig1A','Oligodendrocyte share, every donor, five species. Plotted as Figure 1A.'),
-        ('Sheet Fig1B','OPC, astrocyte/radial glia and oligodendrocyte, every donor, five species. Figure 1B.'),
-        ('Sheet Fig2','Paired OPC and oligodendrocyte values per donor, with the within-donor difference. Figure 2.'),
+        ('Units','A row is one unit in one cell type: one donor in one dataset and one region (or one gated replicate unit for the GSE330580 rat set, or one embryo-pool for zebrafish). Human donors recur across datasets and regions, so the 13 human oligodendrocyte units are 4 donors; in every other species a unit is one individual. The MS_ sheets hold one value per individual.'),
+        ('Sheet Fig1A','Oligodendrocyte share, every unit, five species. Plotted as Figure 1A.'),
+        ('Sheet Fig1B','OPC, astrocyte/radial glia and oligodendrocyte, every unit, five species. Figure 1B.'),
+        ('Sheet Fig2','Paired OPC and oligodendrocyte values per unit, with the within-unit difference. Figure 2.'),
         ('Sheet Fig3','Human and rat amygdala, region matched. Figure 3.'),
         ('Sheet Fig4','CGE-derived and MGE-derived interneuron subclass medians. Figure 4.'),
         ('Sheet Fig5','Cell-type ordering within each species. Figure 5.'),
@@ -58,7 +58,11 @@ readme=[('Purpose','Every number plotted in each figure of the preliminary data 
         ('Sheet Fig4v2','Every donor-by-subclass value behind the second version of Figure 4, CGE against MGE.'),
         ('Sheet Fig10','Per-donor-by-subclass paralog counts divided by AP1B1, CGE against MGE, three species. Figure 10.'),
         ('Sheet Fig11','Per-donor VIP and Pvalb values for three measures, three species. Figure 11.'),
-        ('Sheet Fig12','Per-donor precursor and mature values for the adipose and brain maturation transitions. Figure 12.'),
+        ('Sheet Fig12','Precursor and mature values for the adipose and brain maturation transitions. Adipose rows are one per donor; the 12 human brain rows are units from 4 donors. Figure 12.'),
+        ('Sheet MS_Fig1a','Manuscript Figure 1a. Oligodendrocyte share, one value per individual (median of its units), five species.'),
+        ('Sheet MS_Fig1b','Manuscript Figure 1b. Paired OPC and oligodendrocyte share, one row per individual per paired set.'),
+        ('Sheet MS_Fig2b','Manuscript Figure 2b. Human donors against rodent animals for all 12 classes tested.'),
+        ('Sheet MS_Fig3d_null','Manuscript Figure 3d. MA0596.1 composition-matched null at the element length (1,001 bp, reported) and at 750 bp (releases up to v1.1.10).'),
         ('Sheet Statistics','One row per test: which figure, what was compared, n, the test, the statistic and p.'),
         ('p values','Computed in Python (scipy.stats), not in this workbook. Group medians on the Statistics sheet are live MEDIAN formulas over the data sheets.'),
         ('Source','Public single-cell datasets, listed on the Statistics sheet and in the report Methods.')]
@@ -69,15 +73,15 @@ ws.column_dimensions['A'].width=18; ws.column_dimensions['B'].width=110
 
 d1=pd.DataFrame([r for r in src['1'] if r['figure']=='1A'])[['species','value']]
 d1=d1.sort_values('species').reset_index(drop=True)
-_ws,_r=sheet('Fig1A',d1,'Figure 1A — AP1S2 share in oligodendrocytes, per donor',
-             'Sorted by species so each species occupies a contiguous block, which the Statistics sheet references.')
+_ws,_r=sheet('Fig1A',d1,'Figure 1A — AP1S2 share in oligodendrocytes, per unit',
+             'Sorted by species so each species occupies a contiguous block, which the Statistics sheet references. The 13 human rows are units from 4 donors; see MS_Fig1a for one value per individual.')
 SPAN={}
 for sp,g in d1.groupby('species', sort=True):
     SPAN[sp]=(_r+1+int(g.index.min()), _r+1+int(g.index.max()))
 d1b=pd.DataFrame([r for r in src['1'] if r['figure']=='1B'])[['species','cell_class','value']]
-sheet('Fig1B',d1b,'Figure 1B — AP1S2 share by glial class, per donor')
+sheet('Fig1B',d1b,'Figure 1B — AP1S2 share by glial class, per unit')
 d2=pd.DataFrame(src['2'])[['species','dataset','region','unit','OPC','oligodendrocyte','difference']]
-sheet('Fig2',d2,'Figure 2 — paired OPC and oligodendrocyte, per donor','Difference = oligodendrocyte minus OPC, computed within donor.')
+sheet('Fig2',d2,'Figure 2 — paired OPC and oligodendrocyte, per unit','Difference = oligodendrocyte minus OPC, computed within unit. The 9 human rows are units from 4 donors; see MS_Fig1b for one row per individual.')
 d3=pd.DataFrame(src['3'])[['cell_class','species','value']]
 sheet('Fig3',d3,'Figure 3 — amygdala, human against rat, per donor')
 d4=pd.DataFrame(src['4'])[['species','lineage','subclass','median']]
@@ -115,9 +119,24 @@ sheet('Fig11',d11,'Figure 11 — VIP against Pvalb, per donor',
 
 d12=pd.read_csv(B+'source_data_F12.csv')
 sheet('Fig12',d12[['figure','lineage','species','start','end','delta']],
-      'Figure 12 — AP1S2 share across two maturation transitions, per donor',
-      'Panels A and B give the paired start and end values; panel C gives the within-donor change. '
-      'Adipose is preadipocyte to adipocyte, brain is OPC to oligodendrocyte.')
+      'Figure 12 — AP1S2 share across two maturation transitions, per donor (adipose) and per unit (brain)',
+      'Panels A and B give the paired start and end values; panel C gives the within-row change. '
+      'Adipose is preadipocyte to adipocyte, brain is OPC to oligodendrocyte. The 12 human brain rows are units from 4 donors.')
+
+# ---- v1.1.11: manuscript Figures 1a, 1b, 2b and 3d, one value per individual ----
+DL=json.load(open(B+'donor_level_stats.json'))
+dA=pd.read_csv(B+'donor_level_F1a_values.csv')[['species','unit','n_units','share_AP1S2']]
+sheet('MS_Fig1a',dA,'Manuscript Figure 1a — oligodendrocyte AP1S2 share, one value per individual',
+      'Value = median of the individual\'s units; n_units counts them. Human: 13 units from 4 donors.')
+dB=pd.read_csv(B+'individual_level_paired_opc_oligo.csv')
+sheet('MS_Fig1b',dB,'Manuscript Figure 1b — paired OPC and oligodendrocyte, one row per individual per paired set',
+      'Figure 1b plots primate_all, mouse_BICCN_M1 and rat_amygdala. Difference = oligodendrocyte minus OPC, median over the individual\'s units.')
+dC=pd.read_csv(B+'donor_level_by_class.csv')
+sheet('MS_Fig2b',dC,'Manuscript Figure 2b — human donors against rodent animals, all 12 classes tested',
+      'Figure 2b shows six of the 12 classes. exact_p is the exact two-sided Mann-Whitney p and bh_q_12 its Benjamini-Hochberg q across the 12 classes.')
+dnull=pd.read_csv(B+'../../cis_regulatory/sre1_ma0596_null_summary.csv')
+sheet('MS_Fig3d_null',dnull,'Manuscript Figure 3d — MA0596.1 composition-matched null for human Element 2',
+      'One row per window length; reported = 1 marks the null on the figure. frac_ge columns give the fraction of null windows scoring at or above each 10-mer.')
 
 # Statistics sheet
 rows=[]
@@ -133,11 +152,11 @@ for _,r in F2.iterrows():
 k=S['F1_kruskal_across_species']
 rows.append(dict(figure='1A',comparison='Oligodendrocyte share across five species',
     n='; '.join(f"{a}={b}" for a,b in k['groups'].items()), test='Kruskal-Wallis', statistic=f"H={k['H']:.3f}", p=k['p'],
-    note='Donors pooled across datasets within a species. Pooling is stated as a limitation in the report.'))
+    note='Unit level: units pooled across datasets within a species, and the 13 human units are 4 donors, so this test overstates n. See the MS 1a rows for one value per individual.'))
 for r in S['F1_pairwise_mannwhitney']:
     rows.append(dict(figure='1A',comparison=f"Oligodendrocyte: {r['a']} vs {r['b']}", n=f"{r['n_a']} vs {r['n_b']}",
         test='Mann-Whitney U (two-sided), Benjamini-Hochberg across the 10 pairs',
-        statistic=f"U={r['U']:.1f}", p=r['p'], note=f"BH-adjusted q = {r['p_BH']:.3g}"))
+        statistic=f"U={r['U']:.1f}", p=r['p'], note=f"BH-adjusted q = {r['p_BH']:.3g}. Unit level, asymptotic p; see the MS 1a rows for one value per individual."))
 for _,r in F3.iterrows():
     rows.append(dict(figure='3',comparison=f"Amygdala {r.cell_class}: human vs rat", n=f"{int(r.n_human)} vs {int(r.n_rat)}",
         test='Mann-Whitney U (two-sided)', statistic=f"U={r.U:.1f}", p=r.mannwhitney_p,
@@ -212,13 +231,49 @@ for k,v in S11.items():
              f"donor count allows is {v['sign_p_floor']:.3f}."))
 for k,v in S12.items():
     lin,sp=k.split('_')
+    _hb=(lin=='brain' and sp=='human')   # the human brain rows are units, not donors
+    _hs={r['paired_set']:r for r in DL['F1b_paired_sets']}['human_all']
+    assert not _hb or (v['n_pairs']==_hs['n_units'] and _hs['n_individuals']==4)
     rows.append(dict(figure='12A' if lin=='adipose' else '12B',
-        comparison=f'{sp}: {lin} precursor against mature cell, paired within donor',
-        n=f"{v['n_pairs']} donors",test='Direction only, no test reported',
-        statistic=f"{v['n_down']}/{v['n_pairs']} donors down",p=None,
+        comparison=f"{sp}: {lin} precursor against mature cell, paired within {'unit' if _hb else 'donor'}",
+        n=(f"{v['n_pairs']} units from {_hs['n_individuals']} donors" if _hb else f"{v['n_pairs']} donors"),
+        test='Direction only, no test reported',
+        statistic=(f"{v['n_down']}/{v['n_pairs']} units down" if _hb else f"{v['n_down']}/{v['n_pairs']} donors down"),p=None,
         note=f"Medians {v['median_start']:.4f} to {v['median_end']:.4f}, median change "
              f"{v['median_delta']:+.4f}. Adipose and brain come from different studies, so the "
-             f"two lineages are compared on direction and not on magnitude."))
+             f"two lineages are compared on direction and not on magnitude."
+             + (f" Per donor, {_hs['individuals_up']} of {_hs['n_individuals']} go up." if _hb else "")))
+# ---- v1.1.11: individual-level tests behind manuscript Figures 1a, 1b, 2b and the Figure 3d null ----
+k=DL['F1a_kruskal_individual_level']
+rows.append(dict(figure='MS 1a',comparison='Oligodendrocyte share across five species, one value per individual',
+    n='; '.join(f"{a}={b}" for a,b in k['groups'].items()),test='Kruskal-Wallis',statistic=f"H={k['H']:.3f}",p=k['p'],
+    note='Individual = donor, animal or embryo pool; value = median of its units. Human: 13 units from 4 donors.'))
+for r in DL['F1a_pairwise_individual_level']:
+    rows.append(dict(figure='MS 1a',comparison=f"Oligodendrocyte: {r['a']} vs {r['b']}, one value per individual",
+        n=f"{r['n_a']} vs {r['n_b']}",test='Mann-Whitney U (two-sided, exact), Benjamini-Hochberg across the 10 pairs',
+        statistic=f"U={r['U']:.1f}",p=r['exact_p'],
+        note=f"BH-adjusted q = {r['bh_q_10']:.3g}. Smallest p these n can return is {r['min_possible_p']:.4g}."))
+for r in DL['F1b_paired_sets']:
+    rows.append(dict(figure='MS 1b',comparison=f"{r['paired_set']}: OPC vs oligodendrocyte, paired within individual",
+        n=f"{r['n_individuals']} individuals ({r['n_units']} units)",test='Wilcoxon signed-rank (two-sided, exact)',
+        statistic=f"{r['individuals_up']}/{r['n_individuals']} individuals up",p=r['wilcoxon_exact_p'],
+        note=f"Per-individual medians {r['individual_OPC_median']:.4f} to {r['individual_oligo_median']:.4f}, median change "
+             f"{r['individual_median_difference']:+.4f}. Unit-level medians {r['unit_OPC_median']:.4f} to {r['unit_oligo_median']:.4f}. "
+             f"Smallest p this n can return is {r['min_possible_p']:.4g}."))
+for r in DL['F2b_by_class']:
+    rows.append(dict(figure='MS 2b',comparison=f"{r['cell_class']}: human donors vs rodent animals",
+        n=f"{r['human_donors']} vs {r['rodent_individuals']}",
+        test='Mann-Whitney U (two-sided, exact), Benjamini-Hochberg across the 12 classes',
+        statistic=f"AUC={r['AUC']:.3f}",p=r['exact_p'],
+        note=f"BH-adjusted q = {r['bh_q_12']:.3g}. Human-donor median minus rodent median {r['gap']:+.4f}; "
+             f"{r['human_units']} human units from {r['human_donors']} donor{'' if r['human_donors']==1 else 's'}. Smallest p these n can return is {r['min_possible_p']:.4g}."))
+for _,r in dnull.iterrows():
+    rows.append(dict(figure='MS 3d',comparison=f"MA0596.1 composition-matched null, {int(r['window_bp'])}-bp windows"
+            + (' (reported)' if int(r['reported'])==1 else ' (releases up to v1.1.10)'),
+        n=f"{int(r['n_draws'])} windows, seed {int(r['seed'])}",test='Empirical null: best score per window, either strand',
+        statistic=f"median {r['median']:.2f}, 95th {r['p95']:.2f}, 99th {r['p99']:.2f} bits",
+        p=float(r['frac_ge_human_AP1S2_Element_2']),
+        note='The p column holds the fraction of null windows scoring at or above human AP1S2 Element 2 (14.89 bits).'))
 st=pd.DataFrame(rows)[['figure','comparison','n','test','statistic','p','note']]
 ws,r0=sheet('Statistics',st,'Statistical tests, one row per comparison',
             'p values were computed in Python with scipy.stats and are reported here. Columns I and J hold live MEDIAN formulas over the Fig1A sheet as a check.')

@@ -167,12 +167,12 @@ def composition_matched_null(lod, seq, n_draws=2000, seed=42, window=None, chunk
 
     # Scoring is chunked.  Scoring every draw at once would materialise an
     # n_draws x (length - width + 1) x width float array, which at 100,000
-    # draws over a 750 bp window is about 5.9 GB and exhausts memory on an
-    # ordinary machine.  Chunking gives bit-for-bit the same answer and brings
-    # the peak to roughly 1.1 GB at that setting, most of which is the single
-    # draw above: rng.choice returns int64, so the transient 100,000 x 750
-    # array costs 600 MB before the cast to int8.  That one call is kept whole
-    # on purpose, so the random stream does not depend on chunk.
+    # draws over a 1,001 bp window is about 7.9 GB and exhausts memory on an
+    # ordinary machine.  Chunking gives bit-for-bit the same answer.  Most of
+    # the remaining peak is the single draw above: rng.choice returns int64,
+    # so the transient 100,000 x 1,001 array costs about 800 MB before the
+    # cast to int8.  That one call is kept whole on purpose, so the random
+    # stream does not depend on chunk.
     out = np.empty(n_draws, dtype=float)
     for start in range(0, n_draws, chunk):
         stop = min(start + chunk, n_draws)
@@ -279,6 +279,14 @@ def run_controls():
         print("  [CACGTG] %s -> %d (want %d) %s" % (seq, got, want, "PASS" if ok else "FAIL"))
         failures += [] if ok else ["cacgtg %s" % seq]
 
+    # 6. the null on a uniform matrix is exactly zero in every window (zero case),
+    #    and a window shorter than the motif cannot be scored
+    z = composition_matched_null(np.zeros((4, 10)), "ACGT" * 30, n_draws=50, seed=1, window=40)
+    ok = float(np.abs(z).max()) == 0.0 and len(z) == 50
+    print("  [null] uniform matrix gives a null of %.1f bits in all %d windows (want 0) %s"
+          % (float(np.abs(z).max()), len(z), "PASS" if ok else "FAIL"))
+    failures += [] if ok else ["null zero case"]
+
     return failures
 
 
@@ -298,9 +306,15 @@ def main(argv=None):
     ap.add_argument("--chunk", type=int, default=2000,
                     help="draws scored per batch (default 2000); bounds peak memory "
                          "and does not change the result")
-    ap.add_argument("--sre1-null-window", type=int, default=750,
-                    help="window length for the MA0596.1 null, in bp (default 750, "
-                         "as reported in the Figure 3D legend)")
+    ap.add_argument("--sre1-null-window", type=int, default=None,
+                    help="window length for the MA0596.1 null, in bp (default: the length "
+                         "of the human interval, 1,001 bp, as reported in the Figure 3d "
+                         "legend from v1.1.11; releases up to v1.1.10 reported 750)")
+    ap.add_argument("--extra-null-window", type=int, action="append", default=[],
+                    help="also run the MA0596.1 null at this window length; repeatable. "
+                         "Used to keep the earlier 750-bp null beside the reported one")
+    ap.add_argument("--null-summary-out",
+                    help="write the MA0596.1 null summary (one row per window length) to this CSV")
     args = ap.parse_args(argv)
 
     print("Estimator controls")
@@ -323,14 +337,36 @@ def main(argv=None):
         name, human = read_fasta(args.human_fa, args.human_record)
         print("\nHuman Element 2 interval [%s]: %d bp, %.1f%% GC"
               % (name, len(human), gc_percent(human)))
-        # The Figure 3D null draws 750-bp windows at the base composition of
-        # this interval, so the draw length is set independently of its length.
-        null = composition_matched_null(lod596, human, args.draws, args.seed,
-                                        window=args.sre1_null_window, chunk=args.chunk)
-        print("  MA0596.1 composition-matched null (%d bp windows, n = %d, seed %d): "
-              "median %.2f, 95th %.2f, 99th %.2f"
-              % (args.sre1_null_window, args.draws, args.seed, np.median(null),
-                 np.percentile(null, 95), np.percentile(null, 99)))
+        # The Figure 3d null draws windows of the interval's own length (1,001 bp)
+        # at its base composition.  Releases up to v1.1.10 drew 750-bp windows;
+        # --extra-null-window 750 keeps that null beside the reported one.
+        reported = args.sre1_null_window or len(human)
+        ten = {label: score_kmer_best_strand(lod596, kmer) for label, kmer in TEN_MERS}
+        summary = []
+        for win in [reported] + [w for w in args.extra_null_window if w != reported]:
+            null = composition_matched_null(lod596, human, args.draws, args.seed,
+                                            window=win, chunk=args.chunk)
+            print("  MA0596.1 composition-matched null (%d bp windows, n = %d, seed %d): "
+                  "median %.2f, 95th %.2f, 99th %.2f"
+                  % (win, args.draws, args.seed, np.median(null),
+                     np.percentile(null, 95), np.percentile(null, 99)))
+            row = {"matrix": "MA0596.1", "window_bp": win, "reported": int(win == reported),
+                   "n_draws": args.draws, "seed": args.seed,
+                   "median": float(np.median(null)), "p95": float(np.percentile(null, 95)),
+                   "p99": float(np.percentile(null, 99))}
+            for label, sc in ten.items():
+                frac = float(np.mean(null >= sc - 1e-9))
+                row["frac_ge_" + label.replace(" ", "_")] = frac
+                print("    fraction of null windows at or above %s (%.2f b): %.5f" % (label, sc, frac))
+            summary.append(row)
+        if args.null_summary_out:
+            cols = list(summary[0])
+            with open(args.null_summary_out, "w") as fh:
+                fh.write(",".join(cols) + "\n")
+                for row in summary:
+                    fh.write(",".join(repr(row[c]) if isinstance(row[c], float) else str(row[c])
+                                      for c in cols) + "\n")
+            print("  wrote %s" % args.null_summary_out)
         lod828 = log_odds("MA0828.3")
         best, kmer, strand, _ = scan(lod828, human)
         null828 = composition_matched_null(lod828, human, args.draws, args.seed, chunk=args.chunk)

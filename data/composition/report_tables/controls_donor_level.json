@@ -1,0 +1,95 @@
+{
+  "mwu_complete_separation_4v14": {
+    "got": [
+      56.0,
+      0.00065359477124183
+    ],
+    "expected": [
+      56.0,
+      0.00065359477124183
+    ],
+    "passed": true
+  },
+  "mwu_zero_case_interleaved": {
+    "got": [
+      8.0,
+      1.0
+    ],
+    "expected": [
+      8.0,
+      1.0
+    ],
+    "passed": true
+  },
+  "wilcoxon_all_positive_n7": {
+    "got": 0.015625,
+    "expected": 0.015625,
+    "passed": true
+  },
+  "wilcoxon_zero_case_symmetric": {
+    "got": 1.0,
+    "expected": 1.0,
+    "passed": true
+  },
+  "bh_known_vector": {
+    "got": [
+      0.04,
+      0.04,
+      0.04,
+      0.04
+    ],
+    "expected": [
+      0.04,
+      0.04,
+      0.04,
+      0.04
+    ],
+    "passed": true
+  },
+  "bh_zero_case": {
+    "got": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "expected": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "passed": true
+  },
+  "collapse_known_medians": {
+    "got": [
+      0.4,
+      0.5,
+      2
+    ],
+    "expected": [
+      0.4,
+      0.5,
+      2
+    ],
+    "passed": true
+  },
+  "collapse_zero_case": {
+    "got": [
+      0.1,
+      0.2,
+      0.3,
+      0.4
+    ],
+    "expected": [
+      0.1,
+      0.2,
+      0.3,
+      0.4
+    ],
+    "passed": true
+  },
+  "unit_level_KW_matches_figure_stats": {
+    "got": 51.751836292480164,
+    "expected": 51.751836292480164,
+    "passed": true
+  }
+}

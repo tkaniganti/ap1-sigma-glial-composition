@@ -1,0 +1,50 @@
+claim_id,claim,printed_value,recomputed_value,source_file,filter_rule,agrees
+M01,"Mouse cerebellum, units passing floor",6,6,data/expression/mouse_census_10x_nuclear_odc.csv,dataset_id e0ed3c55; nuclei >= 100 and tot >= 20,yes
+M02,"Mouse cerebellum, median sigma1B share",0.3951,0.3951,data/expression/mouse_census_10x_nuclear_odc.csv,"dataset_id e0ed3c55; cell_type == oligodendrocyte, n_cells >= 100, AP1S1 + AP1S2 >= 20",yes
+M03,"Mouse cerebellum, minimum share",0.3153,0.3153,data/expression/mouse_census_10x_nuclear_odc.csv,dataset_id e0ed3c55,yes
+M04,"Mouse cerebellum, maximum share",0.4595,0.4595,data/expression/mouse_census_10x_nuclear_odc.csv,dataset_id e0ed3c55,yes
+M05,"Mouse whole brain, units",4,4,data/expression/mouse_census_10x_nuclear_odc.csv,dataset_id 3bbb6cf9,yes
+M06,"Mouse whole brain, median share",0.5589,0.5589,data/expression/mouse_census_10x_nuclear_odc.csv,"dataset_id 3bbb6cf9; cell_type == oligodendrocyte, n_cells >= 100, AP1S1 + AP1S2 >= 20",yes
+M07,"Mouse whole brain, minimum share",0.4521,0.4521,data/expression/mouse_census_10x_nuclear_odc.csv,dataset_id 3bbb6cf9,yes
+M08,"Mouse whole brain, maximum share",0.5951,0.5951,data/expression/mouse_census_10x_nuclear_odc.csv,dataset_id 3bbb6cf9,yes
+M09,"Mouse hypothalamus, pooled unit share",0.5585,0.5585,data/expression/mouse_census_10x_nuclear_odc.csv,dataset_id dbb4e1ed,yes
+M10,"Mouse cortical dataset 1229ecc2, units",10,10,data/expression/mouse_census_10x_nuclear_odc.csv,dataset_id 1229ecc2,yes
+M11,"Mouse cortical dataset 1229ecc2, median",0.3244,0.3244,data/expression/mouse_census_10x_nuclear_odc.csv,"dataset_id 1229ecc2; cell_type == oligodendrocyte, n_cells >= 100, AP1S1 + AP1S2 >= 20",yes
+M12,"Mouse cortical dataset 12990215, units",8,8,data/expression/mouse_census_10x_nuclear_odc.csv,dataset_id 12990215,yes
+M13,"Mouse cortical dataset 12990215, median",0.3054,0.3054,data/expression/mouse_census_10x_nuclear_odc.csv,"dataset_id 12990215; cell_type == oligodendrocyte, n_cells >= 100, AP1S1 + AP1S2 >= 20",yes
+M14,"Yao 2021 M1 clean 10x v3 constituent, units",12,12,data/expression/mouse_census_10x_nuclear_odc.csv,dataset_id 35081d47 (the manuscript cites the same 12 donors as a9affc92),yes
+M15,"Yao 2021 M1 clean 10x v3 constituent, median",0.3369,0.3369,data/expression/mouse_census_10x_nuclear_odc.csv,"dataset_id 35081d47; cell_type == oligodendrocyte, n_cells >= 100, AP1S1 + AP1S2 >= 20",yes
+S01,"Macaque temporal cortex ODC, donors",3,3,data/composition/report_tables/master_shares.csv,"species macaque, region temporal cortex; cell_type == oligodendrocyte, n_cells >= 100, AP1S1 + AP1S2 >= 20",yes
+S02,"Macaque temporal cortex ODC, median",0.8678,0.8678,data/composition/report_tables/master_shares.csv,"species macaque, region temporal cortex; cell_type == oligodendrocyte, n_cells >= 100, AP1S1 + AP1S2 >= 20",yes
+S03,"Rat amygdala ODC, units",19,19,data/composition/report_tables/master_shares.csv,"species rat, region amygdala; cell_type == oligodendrocyte, n_cells >= 100, AP1S1 + AP1S2 >= 20",yes
+S04,"Rat amygdala ODC, median",0.273,0.2730,data/composition/report_tables/master_shares.csv,"species rat, region amygdala; cell_type == oligodendrocyte, n_cells >= 100, AP1S1 + AP1S2 >= 20",yes
+S05,"Mouse primary motor cortex ODC, units",12,12,data/composition/report_tables/master_shares.csv,"species mouse, region primary motor cortex; cell_type == oligodendrocyte, n_cells >= 100, AP1S1 + AP1S2 >= 20",yes
+S06,"Mouse primary motor cortex ODC, median",0.3369,0.3369,data/composition/report_tables/master_shares.csv,"species mouse, region primary motor cortex; cell_type == oligodendrocyte, n_cells >= 100, AP1S1 + AP1S2 >= 20",yes
+X01,SEA-AD female donors,50,50,data/expression/sex_stratified_odc_summary.csv,"cohort Human SEA-AD aged, sex Female",yes
+X02,SEA-AD female median sigma1B,0.9102,0.9102,data/expression/sex_stratified_odc_summary.csv,"cohort Human SEA-AD aged, sex Female",yes
+X03,SEA-AD male donors,32,32,data/expression/sex_stratified_odc_summary.csv,"cohort Human SEA-AD aged, sex Male",yes
+X04,SEA-AD male median sigma1B,0.8988,0.8988,data/expression/sex_stratified_odc_summary.csv,"cohort Human SEA-AD aged, sex Male",yes
+X05,Macaque M1 female median,0.8512,0.8512,data/expression/sex_stratified_odc_summary.csv,"cohort Macaque M1, sex Female",yes
+X06,Macaque M1 male median,0.8451,0.8451,data/expression/sex_stratified_odc_summary.csv,"cohort Macaque M1, sex Male",yes
+X07,Mouse M1 female median,0.3176,0.3176,data/expression/sex_stratified_odc_summary.csv,"cohort Mouse BICCN M1, sex Female",yes
+X08,Mouse M1 male median,0.3509,0.3509,data/expression/sex_stratified_odc_summary.csv,"cohort Mouse BICCN M1, sex Male",yes
+T01,SEA-AD pooled two-way share,0.9023,0.9023,data/expression/threeway_ap1s3_and_per_ap1b1_summary.csv,cohort Human SEA-AD,yes
+T02,SEA-AD pooled three-way share,0.8272,0.8272,data/expression/threeway_ap1s3_and_per_ap1b1_summary.csv,cohort Human SEA-AD,yes
+T03,Allen MTG pooled two-way share,0.8414,0.8414,data/expression/threeway_ap1s3_and_per_ap1b1_summary.csv,cohort Human Allen MTG,yes
+T04,Allen MTG pooled three-way share,0.7802,0.7802,data/expression/threeway_ap1s3_and_per_ap1b1_summary.csv,cohort Human Allen MTG,yes
+T05,Allen MTG pooled sigma per AP1B1,4.755,4.755,data/expression/threeway_ap1s3_and_per_ap1b1_summary.csv,cohort Human Allen MTG,yes
+T06,Macaque M1 pooled two-way share,0.8621,0.8621,data/expression/threeway_ap1s3_and_per_ap1b1_summary.csv,cohort Macaque M1,yes
+T07,Macaque M1 pooled three-way share,0.8287,0.8287,data/expression/threeway_ap1s3_and_per_ap1b1_summary.csv,cohort Macaque M1,yes
+T08,Macaque M1 pooled sigma per AP1B1,3.914,3.914,data/expression/threeway_ap1s3_and_per_ap1b1_summary.csv,cohort Macaque M1,yes
+T09,Macaque M1 donors passing the floor,53,53,data/expression/threeway_ap1s3_and_per_ap1b1_summary.csv,cohort Macaque M1,yes
+T10,Mouse M1 pooled three-way share,0.3396,0.3396,data/expression/threeway_ap1s3_and_per_ap1b1_summary.csv,cohort Mouse M1,yes
+T11,Mouse M1 pooled sigma per AP1B1,1.87,1.870,data/expression/threeway_ap1s3_and_per_ap1b1_summary.csv,cohort Mouse M1,yes
+F01,Human nuclear ODC reference units,1982,1982,data/expression/census_nonseaad_nuclear_reference.csv,all rows of the cleaned reference,yes
+F02,Human reference datasets,134,134,data/expression/census_nonseaad_nuclear_reference.csv,distinct dataset_id,yes
+F03,Human cortical units,1676,1676,data/expression/census_nonseaad_nuclear_reference.csv,classify_human_tissue == Cortex,yes
+F04,Human cortical minimum (upper dotted line),0.576,0.576,data/expression/census_nonseaad_nuclear_reference.csv,classify_human_tissue == Cortex; minimum sigma1b_share,yes
+F05,Mouse 10x nuclear ODC units passing floors,41,41,data/expression/mouse_census_10x_nuclear_odc.csv,nuclei >= 100 and tot >= 20,yes
+F06,Mouse datasets,6,6,data/expression/mouse_census_10x_nuclear_odc.csv,nuclei >= 100 and tot >= 20; distinct dataset_id,yes
+F07,Mouse cortical units,30,30,data/expression/mouse_census_10x_nuclear_odc.csv,"classify_mouse_tissue == Cortex; cell_type == oligodendrocyte, n_cells >= 100, AP1S1 + AP1S2 >= 20",yes
+F08,Mouse cortical minimum,0.216,0.216,data/expression/mouse_census_10x_nuclear_odc.csv,classify_mouse_tissue == Cortex; minimum share,yes
+F09,Mouse cortical maximum (lower dotted line),0.449,0.449,data/expression/mouse_census_10x_nuclear_odc.csv,classify_mouse_tissue == Cortex; maximum share,yes
